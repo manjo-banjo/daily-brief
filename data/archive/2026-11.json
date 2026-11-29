@@ -4282,6 +4282,210 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "stories": [
+        {
+          "id": "s106979ea",
+          "topic": "ai_markets",
+          "headline": "Who will reap the riches of the AI Gilded Age?",
+          "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+          "source": "Guardian business"
+        },
+        {
+          "id": "sc915a8c4",
+          "topic": "ai_markets",
+          "headline": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+          "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s2ac3d2af",
+          "topic": "macro_markets",
+          "headline": "Harsh winter could drive energy bills ‘even higher’, warns energy chief",
+          "url": "https://www.cityam.com/harsh-winter-could-drive-energy-bills-even-higher-warns-energy-chief/",
+          "source": "City AM"
+        },
+        {
+          "id": "s593bca9f",
+          "topic": "macro_markets",
+          "headline": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
+          "url": "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "scfcee62c",
+          "topic": "geopolitics",
+          "headline": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+          "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+          "source": "France 24"
+        },
+        {
+          "id": "s4be7fe1b",
+          "topic": "geopolitics",
+          "headline": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+          "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+          "source": "Guardian world"
+        },
+        {
+          "id": "sb5fb1ce5",
+          "topic": "top_headlines",
+          "headline": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "source": "Guardian world"
+        },
+        {
+          "id": "s06fc2656",
+          "topic": "top_headlines",
+          "headline": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+          "source": "BBC top stories"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-11-29-s106979ea",
+          "story_id": "s106979ea",
+          "topic": "ai_markets",
+          "question": "Why does the payout of over $20bn each still not put Amodei among the very richest people?",
+          "options": [
+            "Many earlier-era tycoons hold even larger fortunes",
+            "The share sale was split among too many investors",
+            "Most of the payout was taxed away at sale",
+            "The shares were sold well below their market value"
+          ],
+          "answer": 0,
+          "explanation": "More than 100 billionaires, including Musk, Bezos and Gates, still hold more wealth than Amodei.",
+          "concept": {
+            "id": "ai_lab_economics",
+            "label": "How AI labs make money"
+          },
+          "headline": "Who will reap the riches of the AI Gilded Age?",
+          "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+          "source": "Guardian business"
+        },
+        {
+          "id": "2026-11-29-s2ac3d2af",
+          "story_id": "s2ac3d2af",
+          "topic": "macro_markets",
+          "question": "What does the IEA chief say future energy prices will depend on?",
+          "options": [
+            "Whether the Strait reopens convincingly to the market",
+            "Whether European winter demand falls below forecasts",
+            "Whether central banks cut interest rates soon",
+            "Whether Ofgem lifts its household price cap"
+          ],
+          "answer": 0,
+          "explanation": "Birol links prices to a market-convincing reopening of the Strait of Hormuz.",
+          "concept": {
+            "id": "commodities",
+            "label": "Commodities basics"
+          },
+          "headline": "Harsh winter could drive energy bills ‘even higher’, warns energy chief",
+          "url": "https://www.cityam.com/harsh-winter-could-drive-energy-bills-even-higher-warns-energy-chief/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-11-29-scfcee62c",
+          "story_id": "scfcee62c",
+          "topic": "geopolitics",
+          "question": "If the Houthi threats against ports along the Red Sea were carried out, which outcome would follow most directly for markets?",
+          "options": [
+            "Insurers would cut war-risk rates for vessels using Red Sea routes",
+            "Pakistan's troop presence would calm markets and cut risk premiums",
+            "Shipping and energy flows could be disrupted, lifting oil prices",
+            "Saudi crude output would rise, pushing oil prices lower"
+          ],
+          "answer": 2,
+          "explanation": "Attacks on Red Sea ports could interrupt the trade and fuel passing through the area, which tends to push oil prices up and unsettle investors.",
+          "concept": {
+            "id": "geopolitics_and_markets",
+            "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+          },
+          "headline": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+          "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+          "source": "France 24"
+        },
+        {
+          "id": "2026-11-29-s4be7fe1b",
+          "story_id": "s4be7fe1b",
+          "topic": "geopolitics",
+          "question": "What does Estonia's prime minister say Russia gains from taking part in sports events?",
+          "options": [
+            "Legitimacy for its aggression",
+            "Revenue to fund its military",
+            "Access to Western sponsors",
+            "Influence over EU sports bodies"
+          ],
+          "answer": 0,
+          "explanation": "Michal argues the Kremlin uses sport to legitimise its aggression.",
+          "concept": {
+            "id": "institutions",
+            "label": "The main institutions (EU, NATO, G7, UN)"
+          },
+          "headline": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+          "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-11-29-sb5fb1ce5",
+          "story_id": "sb5fb1ce5",
+          "topic": "top_headlines",
+          "question": "What has Netanyahu offered his main rival in the unity government talks?",
+          "options": [
+            "A rotation of the prime minister's job",
+            "Leadership of the Likud party",
+            "A fresh election in the new year",
+            "A permanent defence ministry role"
+          ],
+          "answer": 0,
+          "explanation": "Netanyahu proposed taking turns as prime minister with Eisenkot.",
+          "concept": null,
+          "headline": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-11-29-s06fc2656",
+          "story_id": "s06fc2656",
+          "topic": "top_headlines",
+          "question": "Under the change Switzerland appears to have backed, to how many countries could arms be sold even if at war?",
+          "options": [
+            "36 Western countries",
+            "30 European countries",
+            "46 Western countries",
+            "26 Western countries"
+          ],
+          "answer": 0,
+          "explanation": "The text says sales would be allowed to 36 Western countries.",
+          "concept": null,
+          "headline": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-11-29-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "Why would a small long oil position hedge a household's energy costs?",
+          "options": [
+            "Its income is fixed regardless of oil prices",
+            "Its gains offset extra spending when prices rise",
+            "Its value rises when the Strait reopens",
+            "Its leverage removes the risk of losses"
+          ],
+          "answer": 1,
+          "explanation": "When energy prices rise, the oil position gains while everyday costs rise, so one partly cancels the other.",
+          "concept": {
+            "id": "hedging",
+            "label": "Hedging"
+          },
+          "headline": "Oil exposure as a hedge against higher energy costs",
+          "url": "https://www.cityam.com/harsh-winter-could-drive-energy-bills-even-higher-warns-energy-chief/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

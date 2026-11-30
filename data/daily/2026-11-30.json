@@ -1,0 +1,435 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T17:25:38+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 7,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "sfb4f97b4",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "Shorter claims payment patterns could drive US casualty reinsurance hardening in 2027: Westfield Specialty",
+      "url": "https://www.reinsurancene.ws/shorter-claims-payment-patterns-could-drive-us-casualty-reinsurance-hardening-in-2027-westfield-specialty/",
+      "source": "Reinsurance News",
+      "published": "2026-11-30T14:00:01Z",
+      "headline_only": false,
+      "summary": "Westfield Specialty International says US casualty reinsurance could diverge from the wider reinsurance market in 2027. It points to shorter claims payment patterns, social inflation and historic under-reserving as the pressures. Christopher Gray, Divisional Director, Reinsurance, expects the broader market to keep softening, especially in property catastrophe, but sees possible pockets of rate hardening in US casualty, with an immediate market reversal unlikely.",
+      "why_it_matters": "Earlier settlements shorten the period reinsurers can invest premium, cutting the investment income built into casualty pricing and giving them reason to push rates up.",
+      "access_note": null,
+      "concept": {
+        "id": "insurer_economics",
+        "label": "How insurers make money (combined ratio, investment income)"
+      }
+    },
+    {
+      "id": "s2ff03521",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "Best of Artemis, week ending November 29th 2026",
+      "url": "https://www.artemis.bm/news/best-of-artemis-week-ending-november-29th-2026/",
+      "source": "Artemis",
+      "published": "2026-11-30T07:30:15Z",
+      "headline_only": false,
+      "summary": "Artemis lists its ten most read articles for the week ending November 29th 2026, covering catastrophe bonds, ILS and reinsurance capital. Hannover Re's Sven Althoff said reinsurance renewals are running later than usual in many areas, with the focus largely on price, and that there may be a need to start cycle managing. Rule 144A catastrophe bond issuance is tracking towards a new annual record in 2026, and Beazley is targeting $200 million or more for its fifth PoleStar Re cyber cat bond.",
+      "why_it_matters": "Late renewals, price pressure and record cat bond issuance show how much capital is competing for risk as the market heads into the new year.",
+      "access_note": null,
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "se08e88bf",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+      "source": "CNBC technology",
+      "published": "2026-11-30T16:01:13Z",
+      "headline_only": false,
+      "summary": "Nvidia is expanding security safeguards for its AI chips. This comes as scrutiny grows over Chinese access to the chips. Jensen Huang is heading to Congress, according to the headline.",
+      "why_it_matters": "Tighter controls on where Nvidia's AI chips can go raise regulatory risk for the supplier at the centre of the compute build-out.",
+      "access_note": null,
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "s55ddde73",
+      "topic": "ai_markets",
+      "subtopic": "market_implications",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T13:47:50Z",
+      "headline_only": false,
+      "summary": "Amazon Web Services (AWS) has launched Quick Docs, Quick Sheets and Quick Slides, announced on Monday. They are new AI-powered productivity apps within AWS Quick, its agentic AI workspace. They are designed as AI-native alternatives to traditional word processing and similar tools, putting AWS in competition with Microsoft and Google.",
+      "why_it_matters": "AWS moving into workplace software opens a new front against Microsoft and Google, where AI features increasingly drive competition for business customers.",
+      "access_note": null,
+      "concept": {
+        "id": "agents",
+        "label": "Agents"
+      }
+    },
+    {
+      "id": "se31b723b",
+      "topic": "macro_markets",
+      "subtopic": "rates",
+      "title": "Storm clouds gather amid year of change for Europe",
+      "url": "https://www.cityam.com/storm-clouds-gather-year-of-change-europe/",
+      "source": "City AM",
+      "published": "2026-11-30T13:56:41Z",
+      "headline_only": false,
+      "summary": "France formally entered recession after its economy shrank by 0.2 per cent between July and September, more than previously expected. On the same day S&P revised its outlook for France from stable to negative, citing subdued growth and larger-than-expected budget deficits. France still has marginally lower borrowing costs than the UK, but the yield spread has narrowed from more than 100 basis points in May to under 40 in November.",
+      "why_it_matters": "A shrinking gap between French and UK borrowing costs shows investors demanding more to hold French debt as growth weakens, deficits widen and political risk rises.",
+      "access_note": "UK retail investors can get exposure to French and UK government debt through bonds held directly, bond ETFs and funds, and through spread bets, CFDs and futures on government bond yields.",
+      "concept": {
+        "id": "relative_value",
+        "label": "Relative-value spreads"
+      }
+    },
+    {
+      "id": "sa1a64e3a",
+      "topic": "macro_markets",
+      "subtopic": "central_banks",
+      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+      "source": "CNBC economy",
+      "published": "2026-11-30T11:06:32Z",
+      "headline_only": false,
+      "summary": "India's economy expanded by 7.9%. A strong growth print gives the country's central bank more room to tighten monetary policy. The aim would be to curb rising inflation.",
+      "why_it_matters": "Strong growth lets the central bank prioritise fighting rising inflation, so higher Indian interest rates become more plausible, which bears on bond yields and the rupee.",
+      "access_note": "UK retail investors can get exposure to India through emerging-market or India-focused equity and bond ETFs and funds, rupee FX, and spread bets or CFDs.",
+      "concept": {
+        "id": "central_bank_policy",
+        "label": "Central bank policy"
+      }
+    },
+    {
+      "id": "s0104c394",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Merz warns Ukraine not to widen war with strikes on Russian ships",
+      "url": "https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/",
+      "source": "Politico Europe",
+      "published": "2026-11-30T15:50:48Z",
+      "headline_only": false,
+      "summary": "German Chancellor Friedrich Merz said Berlin does not want Ukraine to broaden its campaign by attacking Russian ships in places like the Mediterranean and the Baltic Sea. He was responding to drone strikes off Benghazi, Libya on Nov. 22, which Volodymyr Zelenskyy said sank the Russian corvette Merkury, and a separate drone hit on the cargo ship Sparta II in the Gulf of Finland. Italian Prime Minister Giorgia Meloni told Zelenskyy the Benghazi operation had \"violated Libya's sovereignty and risks extending the conflict to the Mediterranean\", and Zelenskyy said it was carried out \"without prior coordination with our European partners\".",
+      "why_it_matters": "Open European unease over strikes at sea shows limits to Western backing for Kyiv and raises concern about shipping lanes and freedom of navigation.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s554db7b3",
+      "topic": "geopolitics",
+      "subtopic": "elections",
+      "title": "Israel's Eisenkot, Netanyahu find no agreement at coalition talks",
+      "url": "https://www.france24.com/en/video/20261130-israel-s-eisenkot-netanyahu-find-no-agreement-at-coalition-talks",
+      "source": "France 24",
+      "published": "2026-11-30T13:59:17Z",
+      "headline_only": false,
+      "summary": "Gadi Eisenkot, leader of Israel's centre-right Yashar party, appeared to play down the prospects of a unity government with Prime Minister Benjamin Netanyahu. The two men held two-hour talks on Sunday in Tel Aviv. Political analysts say Eisenkot, a former military chief, seems more likely to form a coalition with parties seeking to oust Netanyahu following the inconclusive October 27 election.",
+      "why_it_matters": "Without a clear coalition, Israel's political direction and Netanyahu's hold on power stay uncertain, which feeds regional risk.",
+      "access_note": null,
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "s9c43f279",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+      "source": "BBC top stories",
+      "published": "2026-11-30T15:46:43Z",
+      "headline_only": false,
+      "summary": "Spain's right-wing parties are looking to form a coalition. Alberto Núñez Feijóo's People's Party can command a majority if it works with the anti-immigration Vox. The headline says Sánchez has quit the Socialist Party over the election loss, but no further detail is given.",
+      "why_it_matters": "A People's Party government relying on Vox would mark a shift in Spanish politics, with the Socialists losing power and their leader stepping back from the party.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s41eb839d",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+      "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+      "source": "Guardian world",
+      "published": "2026-11-30T12:03:53Z",
+      "headline_only": false,
+      "summary": "Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where he has pleaded not guilty to charges of crimes against humanity. The 81-year-old former Philippine president oversaw a 'war on drugs' of police and vigilante violence that killed thousands. He had been held in a detention cell in the Netherlands after being arrested by the government that replaced him in Manila last year and flown to The Hague.",
+      "why_it_matters": "It is the first time an Asian head of state has faced trial at the court, testing its reach over a former leader's domestic crackdown.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": {
+    "id": "idea",
+    "topic": "macro_markets",
+    "title": "France-UK government bond yield spread trade",
+    "based_on": "se31b723b",
+    "url": "https://www.cityam.com/storm-clouds-gather-year-of-change-europe/",
+    "source": "City AM",
+    "what_the_trade_is": "The view is that the narrowing gap between French and UK borrowing costs, from more than 100 basis points in May to under 40 in November, could continue. The story behind it is France's recession, S&P's negative outlook and political risk ahead of the April presidential election.",
+    "how_it_is_expressed": "It is a relative-value spread: holding French government bonds against UK gilts, or the reverse, so the position depends on the gap between the two yields rather than the overall level of rates.",
+    "retail_access": "A UK retail investor could use bond ETFs or funds covering each market, or spread bets and CFDs on government bond futures. Leverage in spread bets and CFDs magnifies losses as well as gains, and margin calls can force positions closed.",
+    "what_makes_it_work": "The yield gap between France and the UK has to move in the direction the position is built for, whether it keeps narrowing or reverses.",
+    "what_breaks_it": "A shift in either country's politics, deficits or rate outlook could move the spread against the position, and leverage would amplify the loss.",
+    "concept": {
+      "id": "relative_value",
+      "label": "Relative-value spreads"
+    },
+    "disclaimer": "An explanation of a trade in the news, not a recommendation."
+  },
+  "quiz": [
+    {
+      "id": "2026-11-30-sfb4f97b4",
+      "story_id": "sfb4f97b4",
+      "topic": "insurance",
+      "question": "Why would faster payment of casualty claims push reinsurers toward higher rates?",
+      "options": [
+        "Higher claim frequency forces larger reserve releases",
+        "Less time to invest premium, so less investment income",
+        "Property catastrophe losses spill into casualty pricing",
+        "Cedents shift more risk onto reinsurer balance sheets"
+      ],
+      "answer": 1,
+      "explanation": "Quicker settlements leave less time to earn investment returns on premium, so pricing needs higher rates to compensate.",
+      "evidence": "Earlier settlements shorten the period reinsurers can invest premium, cutting the investment income built into casualty pricing",
+      "tests": "why",
+      "concept": {
+        "id": "insurer_economics",
+        "label": "How insurers make money (combined ratio, investment income)"
+      }
+    },
+    {
+      "id": "2026-11-30-s2ff03521",
+      "story_id": "s2ff03521",
+      "topic": "insurance",
+      "question": "Which development in the week's coverage best shows that plenty of money is chasing insurance risk heading into the new year?",
+      "options": [
+        "Reinsurers pulling back from cyber coverage",
+        "Cat bond issuance on pace for a record",
+        "Hannover Re raising its renewal rate targets",
+        "Beazley cancelling its PoleStar Re program"
+      ],
+      "answer": 1,
+      "explanation": "Record cat bond issuance means investors are supplying large amounts of capital to take on risk, which adds competition for it.",
+      "evidence": "Rule 144A catastrophe bond issuance is tracking towards a new annual record in 2026",
+      "tests": "why",
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "2026-11-30-se08e88bf",
+      "story_id": "se08e88bf",
+      "topic": "ai_markets",
+      "question": "What is Nvidia doing as scrutiny grows over Chinese access to its AI chips?",
+      "options": [
+        "Handing chip oversight to a US agency",
+        "Opening new licensed sales channels in China",
+        "Cutting chip production for Asian markets",
+        "Expanding security safeguards on the chips"
+      ],
+      "answer": 3,
+      "explanation": "The item says Nvidia is expanding security safeguards for its chips amid scrutiny over Chinese access.",
+      "evidence": "Nvidia is expanding security safeguards for its AI chips.",
+      "tests": "fact",
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "2026-11-30-s55ddde73",
+      "story_id": "s55ddde73",
+      "topic": "ai_markets",
+      "question": "What are Quick Docs, Quick Sheets and Quick Slides?",
+      "options": [
+        "Add-ons built for Microsoft's Office suite",
+        "Developer tools for building chatbots",
+        "AI-native productivity apps inside AWS Quick",
+        "Cloud storage tiers for large documents"
+      ],
+      "answer": 2,
+      "explanation": "They are AI-powered productivity apps within AWS Quick, designed as alternatives to traditional word processing tools.",
+      "evidence": "They are new AI-powered productivity apps within AWS Quick, its agentic AI workspace.",
+      "tests": "fact",
+      "concept": {
+        "id": "agents",
+        "label": "Agents"
+      }
+    },
+    {
+      "id": "2026-11-30-se31b723b",
+      "story_id": "se31b723b",
+      "topic": "macro_markets",
+      "question": "What does the narrowing French-UK yield spread signal about French debt?",
+      "options": [
+        "Rating agencies upgraded French debt",
+        "Investors want more compensation to hold it",
+        "Investors see French growth as recovering",
+        "UK borrowing costs are falling faster"
+      ],
+      "answer": 1,
+      "explanation": "French yields are rising relative to UK yields, meaning investors demand more return to hold French bonds.",
+      "evidence": "A shrinking gap between French and UK borrowing costs shows investors demanding more to hold French debt",
+      "tests": "why",
+      "concept": {
+        "id": "relative_value",
+        "label": "Relative-value spreads"
+      }
+    },
+    {
+      "id": "2026-11-30-sa1a64e3a",
+      "story_id": "sa1a64e3a",
+      "topic": "macro_markets",
+      "question": "Why does India's 7.9% growth make a rate hike more plausible?",
+      "options": [
+        "Slow growth requires tighter credit conditions",
+        "Strong growth is weakening the rupee sharply",
+        "Foreign investors are demanding higher yields",
+        "Strong growth lets the bank focus on inflation"
+      ],
+      "answer": 3,
+      "explanation": "With growth strong, the central bank can tighten to curb rising inflation without much risk to the economy.",
+      "evidence": "Strong growth lets the central bank prioritise fighting rising inflation",
+      "tests": "why",
+      "concept": {
+        "id": "central_bank_policy",
+        "label": "Central bank policy"
+      }
+    },
+    {
+      "id": "2026-11-30-s0104c394",
+      "story_id": "s0104c394",
+      "topic": "geopolitics",
+      "question": "Why did Meloni object to the Ukrainian drone operation off Benghazi?",
+      "options": [
+        "It was coordinated too closely with Germany",
+        "It breached Libyan territory and might spread the fighting",
+        "It targeted a cargo ship rather than a warship",
+        "It disrupted Italian oil imports from Libya"
+      ],
+      "answer": 1,
+      "explanation": "Meloni said the strike infringed Libya's sovereignty and could carry the war into the Mediterranean.",
+      "evidence": "violated Libya's sovereignty and risks extending the conflict to the Mediterranean",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-11-30-s554db7b3",
+      "story_id": "s554db7b3",
+      "topic": "geopolitics",
+      "question": "Why do analysts see Eisenkot as unlikely to join Netanyahu's government?",
+      "options": [
+        "He lost his seat in the October election",
+        "He is demanding the defence ministry post",
+        "He seems likelier to join parties seeking Netanyahu's ouster",
+        "He opposes any coalition with centre-right parties"
+      ],
+      "answer": 2,
+      "explanation": "Analysts think Eisenkot is more likely to ally with parties trying to remove Netanyahu than join him.",
+      "evidence": "Eisenkot, a former military chief, seems more likely to form a coalition with parties seeking to oust Netanyahu",
+      "tests": "why",
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "2026-11-30-s9c43f279",
+      "story_id": "s9c43f279",
+      "topic": "top_headlines",
+      "question": "What would let Feijóo's People's Party command a majority?",
+      "options": [
+        "Winning a fresh national vote",
+        "Working together with Vox",
+        "Forming a minority government alone",
+        "Working together with the Socialists"
+      ],
+      "answer": 1,
+      "explanation": "The item says the People's Party reaches a majority only if it works with Vox.",
+      "evidence": "Alberto Núñez Feijóo's People's Party can command a majority if it works with the anti-immigration Vox.",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-11-30-s41eb839d",
+      "story_id": "s41eb839d",
+      "topic": "top_headlines",
+      "question": "What makes Duterte's ICC trial notable?",
+      "options": [
+        "He was arrested by a foreign court",
+        "He is the first Asian leader tried there",
+        "He is the youngest leader tried there",
+        "He pleaded guilty to the charges"
+      ],
+      "answer": 1,
+      "explanation": "He is the first Asian leader to stand trial at the ICC.",
+      "evidence": "Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-11-30-idea",
+      "story_id": "idea",
+      "topic": "macro_markets",
+      "question": "What must happen for the French-UK spread position to pay off?",
+      "options": [
+        "Leverage is raised after a margin call",
+        "The yield gap moves the way the position is built",
+        "Overall interest rates rise in both countries",
+        "Both countries' deficits shrink together"
+      ],
+      "answer": 1,
+      "explanation": "The trade depends on the gap between the two yields, not the overall level of rates.",
+      "evidence": "The yield gap between France and the UK has to move in the direction the position is built for",
+      "tests": "why",
+      "concept": {
+        "id": "relative_value",
+        "label": "Relative-value spreads"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 7
+  },
+  "issues": []
+}

@@ -4486,6 +4486,308 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "stories": [
+        {
+          "id": "sfb4f97b4",
+          "topic": "insurance",
+          "headline": "Shorter claims payment patterns could drive US casualty reinsurance hardening in 2027: Westfield Specialty",
+          "url": "https://www.reinsurancene.ws/shorter-claims-payment-patterns-could-drive-us-casualty-reinsurance-hardening-in-2027-westfield-specialty/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s2ff03521",
+          "topic": "insurance",
+          "headline": "Best of Artemis, week ending November 29th 2026",
+          "url": "https://www.artemis.bm/news/best-of-artemis-week-ending-november-29th-2026/",
+          "source": "Artemis"
+        },
+        {
+          "id": "se08e88bf",
+          "topic": "ai_markets",
+          "headline": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "s55ddde73",
+          "topic": "ai_markets",
+          "headline": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "se31b723b",
+          "topic": "macro_markets",
+          "headline": "Storm clouds gather amid year of change for Europe",
+          "url": "https://www.cityam.com/storm-clouds-gather-year-of-change-europe/",
+          "source": "City AM"
+        },
+        {
+          "id": "sa1a64e3a",
+          "topic": "macro_markets",
+          "headline": "India’s economy expands 7.9%, making room for a central bank rate hike",
+          "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+          "source": "CNBC economy"
+        },
+        {
+          "id": "s0104c394",
+          "topic": "geopolitics",
+          "headline": "Merz warns Ukraine not to widen war with strikes on Russian ships",
+          "url": "https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "s554db7b3",
+          "topic": "geopolitics",
+          "headline": "Israel's Eisenkot, Netanyahu find no agreement at coalition talks",
+          "url": "https://www.france24.com/en/video/20261130-israel-s-eisenkot-netanyahu-find-no-agreement-at-coalition-talks",
+          "source": "France 24"
+        },
+        {
+          "id": "s9c43f279",
+          "topic": "top_headlines",
+          "headline": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s41eb839d",
+          "topic": "top_headlines",
+          "headline": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+          "source": "Guardian world"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-11-30-sfb4f97b4",
+          "story_id": "sfb4f97b4",
+          "topic": "insurance",
+          "question": "Why would faster payment of casualty claims push reinsurers toward higher rates?",
+          "options": [
+            "Higher claim frequency forces larger reserve releases",
+            "Less time to invest premium, so less investment income",
+            "Property catastrophe losses spill into casualty pricing",
+            "Cedents shift more risk onto reinsurer balance sheets"
+          ],
+          "answer": 1,
+          "explanation": "Quicker settlements leave less time to earn investment returns on premium, so pricing needs higher rates to compensate.",
+          "concept": {
+            "id": "insurer_economics",
+            "label": "How insurers make money (combined ratio, investment income)"
+          },
+          "headline": "Shorter claims payment patterns could drive US casualty reinsurance hardening in 2027: Westfield Specialty",
+          "url": "https://www.reinsurancene.ws/shorter-claims-payment-patterns-could-drive-us-casualty-reinsurance-hardening-in-2027-westfield-specialty/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-11-30-s2ff03521",
+          "story_id": "s2ff03521",
+          "topic": "insurance",
+          "question": "Which development in the week's coverage best shows that plenty of money is chasing insurance risk heading into the new year?",
+          "options": [
+            "Reinsurers pulling back from cyber coverage",
+            "Cat bond issuance on pace for a record",
+            "Hannover Re raising its renewal rate targets",
+            "Beazley cancelling its PoleStar Re program"
+          ],
+          "answer": 1,
+          "explanation": "Record cat bond issuance means investors are supplying large amounts of capital to take on risk, which adds competition for it.",
+          "concept": {
+            "id": "reinsurance_renewals",
+            "label": "Reinsurance and the 1/1 renewals"
+          },
+          "headline": "Best of Artemis, week ending November 29th 2026",
+          "url": "https://www.artemis.bm/news/best-of-artemis-week-ending-november-29th-2026/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-11-30-se08e88bf",
+          "story_id": "se08e88bf",
+          "topic": "ai_markets",
+          "question": "What is Nvidia doing as scrutiny grows over Chinese access to its AI chips?",
+          "options": [
+            "Handing chip oversight to a US agency",
+            "Opening new licensed sales channels in China",
+            "Cutting chip production for Asian markets",
+            "Expanding security safeguards on the chips"
+          ],
+          "answer": 3,
+          "explanation": "The item says Nvidia is expanding security safeguards for its chips amid scrutiny over Chinese access.",
+          "concept": {
+            "id": "chip_supply_chain",
+            "label": "The chip and compute supply chain"
+          },
+          "headline": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "2026-11-30-s55ddde73",
+          "story_id": "s55ddde73",
+          "topic": "ai_markets",
+          "question": "What are Quick Docs, Quick Sheets and Quick Slides?",
+          "options": [
+            "Add-ons built for Microsoft's Office suite",
+            "Developer tools for building chatbots",
+            "AI-native productivity apps inside AWS Quick",
+            "Cloud storage tiers for large documents"
+          ],
+          "answer": 2,
+          "explanation": "They are AI-powered productivity apps within AWS Quick, designed as alternatives to traditional word processing tools.",
+          "concept": {
+            "id": "agents",
+            "label": "Agents"
+          },
+          "headline": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "2026-11-30-se31b723b",
+          "story_id": "se31b723b",
+          "topic": "macro_markets",
+          "question": "What does the narrowing French-UK yield spread signal about French debt?",
+          "options": [
+            "Rating agencies upgraded French debt",
+            "Investors want more compensation to hold it",
+            "Investors see French growth as recovering",
+            "UK borrowing costs are falling faster"
+          ],
+          "answer": 1,
+          "explanation": "French yields are rising relative to UK yields, meaning investors demand more return to hold French bonds.",
+          "concept": {
+            "id": "relative_value",
+            "label": "Relative-value spreads"
+          },
+          "headline": "Storm clouds gather amid year of change for Europe",
+          "url": "https://www.cityam.com/storm-clouds-gather-year-of-change-europe/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-11-30-sa1a64e3a",
+          "story_id": "sa1a64e3a",
+          "topic": "macro_markets",
+          "question": "Why does India's 7.9% growth make a rate hike more plausible?",
+          "options": [
+            "Slow growth requires tighter credit conditions",
+            "Strong growth is weakening the rupee sharply",
+            "Foreign investors are demanding higher yields",
+            "Strong growth lets the bank focus on inflation"
+          ],
+          "answer": 3,
+          "explanation": "With growth strong, the central bank can tighten to curb rising inflation without much risk to the economy.",
+          "concept": {
+            "id": "central_bank_policy",
+            "label": "Central bank policy"
+          },
+          "headline": "India’s economy expands 7.9%, making room for a central bank rate hike",
+          "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+          "source": "CNBC economy"
+        },
+        {
+          "id": "2026-11-30-s0104c394",
+          "story_id": "s0104c394",
+          "topic": "geopolitics",
+          "question": "Why did Meloni object to the Ukrainian drone operation off Benghazi?",
+          "options": [
+            "It was coordinated too closely with Germany",
+            "It breached Libyan territory and might spread the fighting",
+            "It targeted a cargo ship rather than a warship",
+            "It disrupted Italian oil imports from Libya"
+          ],
+          "answer": 1,
+          "explanation": "Meloni said the strike infringed Libya's sovereignty and could carry the war into the Mediterranean.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Merz warns Ukraine not to widen war with strikes on Russian ships",
+          "url": "https://www.politico.eu/article/friedrich-merz-warns-ukraine-not-to-widen-war-with-strikes-on-russian-ships/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-11-30-s554db7b3",
+          "story_id": "s554db7b3",
+          "topic": "geopolitics",
+          "question": "Why do analysts see Eisenkot as unlikely to join Netanyahu's government?",
+          "options": [
+            "He lost his seat in the October election",
+            "He is demanding the defence ministry post",
+            "He seems likelier to join parties seeking Netanyahu's ouster",
+            "He opposes any coalition with centre-right parties"
+          ],
+          "answer": 2,
+          "explanation": "Analysts think Eisenkot is more likely to ally with parties trying to remove Netanyahu than join him.",
+          "concept": {
+            "id": "geopolitics_and_markets",
+            "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+          },
+          "headline": "Israel's Eisenkot, Netanyahu find no agreement at coalition talks",
+          "url": "https://www.france24.com/en/video/20261130-israel-s-eisenkot-netanyahu-find-no-agreement-at-coalition-talks",
+          "source": "France 24"
+        },
+        {
+          "id": "2026-11-30-s9c43f279",
+          "story_id": "s9c43f279",
+          "topic": "top_headlines",
+          "question": "What would let Feijóo's People's Party command a majority?",
+          "options": [
+            "Winning a fresh national vote",
+            "Working together with Vox",
+            "Forming a minority government alone",
+            "Working together with the Socialists"
+          ],
+          "answer": 1,
+          "explanation": "The item says the People's Party reaches a majority only if it works with Vox.",
+          "concept": null,
+          "headline": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-11-30-s41eb839d",
+          "story_id": "s41eb839d",
+          "topic": "top_headlines",
+          "question": "What makes Duterte's ICC trial notable?",
+          "options": [
+            "He was arrested by a foreign court",
+            "He is the first Asian leader tried there",
+            "He is the youngest leader tried there",
+            "He pleaded guilty to the charges"
+          ],
+          "answer": 1,
+          "explanation": "He is the first Asian leader to stand trial at the ICC.",
+          "concept": null,
+          "headline": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-11-30-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "What must happen for the French-UK spread position to pay off?",
+          "options": [
+            "Leverage is raised after a margin call",
+            "The yield gap moves the way the position is built",
+            "Overall interest rates rise in both countries",
+            "Both countries' deficits shrink together"
+          ],
+          "answer": 1,
+          "explanation": "The trade depends on the gap between the two yields, not the overall level of rates.",
+          "concept": {
+            "id": "relative_value",
+            "label": "Relative-value spreads"
+          },
+          "headline": "France-UK government bond yield spread trade",
+          "url": "https://www.cityam.com/storm-clouds-gather-year-of-change-europe/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

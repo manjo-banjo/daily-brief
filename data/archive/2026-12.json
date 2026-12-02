@@ -1,0 +1,280 @@
+{
+  "month": "2026-12",
+  "days": [
+    {
+      "date": "2026-12-02",
+      "stories": [
+        {
+          "id": "s60fe4889",
+          "topic": "insurance",
+          "headline": "Marsh and Ministry of Defence launch UK Defence Insurance Forum",
+          "url": "https://www.reinsurancene.ws/marsh-and-ministry-of-defence-launch-uk-defence-insurance-forum/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "sf35b458b",
+          "topic": "insurance",
+          "headline": "Swiss Re enters its largest longevity transaction to date with €6bn a.s.r. deal",
+          "url": "https://www.artemis.bm/news/swiss-re-enters-its-largest-longevity-transaction-to-date-with-e6bn-a-s-r-deal/",
+          "source": "Artemis"
+        },
+        {
+          "id": "s54892e83",
+          "topic": "ai_markets",
+          "headline": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "s530f6c09",
+          "topic": "ai_markets",
+          "headline": "Analysts weigh bumper AJ Bell customer growth against valuation risks",
+          "url": "https://www.cityam.com/analysts-weigh-bumper-aj-bell-customer-growth-against-valuation-risks/",
+          "source": "City AM"
+        },
+        {
+          "id": "sdfb0fa73",
+          "topic": "macro_markets",
+          "headline": "Bank of England’s Breeden warns second rate hike is ‘in play’",
+          "url": "https://www.cityam.com/bank-of-englands-breeden-warns-second-rate-hike-is-in-play/",
+          "source": "City AM"
+        },
+        {
+          "id": "s3c8a862f",
+          "topic": "macro_markets",
+          "headline": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+          "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s3ad00a10",
+          "topic": "geopolitics",
+          "headline": "Russian strikes kill at least 5 in Kyiv",
+          "url": "https://www.politico.eu/article/russia-strikes-kill-at-least-5-kyiv-ukraine/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "s92a5574b",
+          "topic": "geopolitics",
+          "headline": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+          "source": "BBC World"
+        },
+        {
+          "id": "s019e22ab",
+          "topic": "top_headlines",
+          "headline": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "sa4f1b8d9",
+          "topic": "top_headlines",
+          "headline": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+          "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+          "source": "Guardian world"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-02-s60fe4889",
+          "story_id": "s60fe4889",
+          "topic": "insurance",
+          "question": "What is the main aim of the new forum for the defence supply chain's insurance needs?",
+          "options": [
+            "Set common premium rates across member insurers",
+            "Pool insurers' underwriting into one shared decision process",
+            "Close cover gaps for smaller defence suppliers",
+            "Replace government-backed cover with private cover"
+          ],
+          "answer": 2,
+          "explanation": "The forum assesses insurance gaps and aims to widen affordable cover for defence SMEs and critical suppliers, while insurers keep their own decisions.",
+          "concept": null,
+          "headline": "Marsh and Ministry of Defence launch UK Defence Insurance Forum",
+          "url": "https://www.reinsurancene.ws/marsh-and-ministry-of-defence-launch-uk-defence-insurance-forum/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-02-sf35b458b",
+          "story_id": "sf35b458b",
+          "topic": "insurance",
+          "question": "What does a.s.r. gain by passing its pension longevity exposure to Swiss Re?",
+          "options": [
+            "Higher investment returns on pension assets",
+            "Lower exposure to interest rate swings",
+            "More predictable future pension payout costs",
+            "Relief from regulatory capital reporting duties"
+          ],
+          "answer": 2,
+          "explanation": "Moving longevity risk to the reinsurer means a.s.r. can better predict what its pension obligations will cost.",
+          "concept": {
+            "id": "reinsurance_renewals",
+            "label": "Reinsurance and the 1/1 renewals"
+          },
+          "headline": "Swiss Re enters its largest longevity transaction to date with €6bn a.s.r. deal",
+          "url": "https://www.artemis.bm/news/swiss-re-enters-its-largest-longevity-transaction-to-date-with-e6bn-a-s-r-deal/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-02-s54892e83",
+          "story_id": "s54892e83",
+          "topic": "ai_markets",
+          "question": "Why might the test results affect the revenue of AI labs?",
+          "options": [
+            "Cheaper models may win on price alone",
+            "Customers may favor the more dependable agents",
+            "Cheating agents may be banned from enterprise use",
+            "Regulators may cap fees for weaker agents"
+          ],
+          "answer": 1,
+          "explanation": "Companies deploying autonomous systems at scale care about reliability, so labs with less cheating can attract more business.",
+          "concept": {
+            "id": "agents",
+            "label": "Agents"
+          },
+          "headline": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "2026-12-02-s530f6c09",
+          "story_id": "s530f6c09",
+          "topic": "ai_markets",
+          "question": "What concern do brokers have about AJ Bell's heavy spending on customer growth?",
+          "options": [
+            "It may slow platform customer numbers",
+            "It may squeeze profit margins",
+            "It may reduce assets under administration",
+            "It may force a dividend cut"
+          ],
+          "answer": 1,
+          "explanation": "Brokers worry the marketing spend will squeeze margins, shown by Peel Hunt's forecast of slightly lower pre-tax margin.",
+          "concept": null,
+          "headline": "Analysts weigh bumper AJ Bell customer growth against valuation risks",
+          "url": "https://www.cityam.com/analysts-weigh-bumper-aj-bell-customer-growth-against-valuation-risks/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-02-sdfb0fa73",
+          "story_id": "sdfb0fa73",
+          "topic": "macro_markets",
+          "question": "What would most likely make a second Bank Rate rise happen, based on Breeden's comments?",
+          "options": [
+            "Another split vote among rate-setters",
+            "A further fall in the labour market",
+            "Energy costs spreading into pay and prices",
+            "A weaker pound against the dollar"
+          ],
+          "answer": 2,
+          "explanation": "Breeden sees no second-round effects yet, so a hike would depend on the energy shock spreading into wages and prices.",
+          "concept": {
+            "id": "central_bank_policy",
+            "label": "Central bank policy"
+          },
+          "headline": "Bank of England’s Breeden warns second rate hike is ‘in play’",
+          "url": "https://www.cityam.com/bank-of-englands-breeden-warns-second-rate-hike-is-in-play/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-02-s3ad00a10",
+          "story_id": "s3ad00a10",
+          "topic": "geopolitics",
+          "question": "What was the stated effect of the strikes on Kyiv's hospitals?",
+          "options": [
+            "Eleven city-run hospitals ran on generators",
+            "Fifty hospital patients were killed",
+            "Five hospitals lost water supply permanently",
+            "Eleven hospitals were destroyed outright"
+          ],
+          "answer": 0,
+          "explanation": "The mayor said 11 city-run hospitals temporarily ran on generators after power and water were disrupted.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Russian strikes kill at least 5 in Kyiv",
+          "url": "https://www.politico.eu/article/russia-strikes-kill-at-least-5-kyiv-ukraine/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-02-s92a5574b",
+          "story_id": "s92a5574b",
+          "topic": "geopolitics",
+          "question": "How did Israel respond to the UN human rights office's report?",
+          "options": [
+            "It rejected the report as biased",
+            "It accepted the findings and promised an inquiry",
+            "It asked the UN to delay publication",
+            "It blamed Hezbollah for the report's timing"
+          ],
+          "answer": 0,
+          "explanation": "Israel dismissed the report as biased and said it sends the message that terrorism pays.",
+          "concept": {
+            "id": "institutions",
+            "label": "The main institutions (EU, NATO, G7, UN)"
+          },
+          "headline": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+          "source": "BBC World"
+        },
+        {
+          "id": "2026-12-02-s019e22ab",
+          "story_id": "s019e22ab",
+          "topic": "top_headlines",
+          "question": "Why might the questioning of Jensen Huang matter to Nvidia investors?",
+          "options": [
+            "It signals an imminent Nvidia leadership change",
+            "It raises questions about Nvidia's China exposure",
+            "It points to weaker Nvidia quarterly earnings",
+            "It suggests chip export rules will be loosened"
+          ],
+          "answer": 1,
+          "explanation": "Scrutiny by two congressional committees draws attention to Nvidia's China-related exposure.",
+          "concept": null,
+          "headline": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-02-sa4f1b8d9",
+          "story_id": "sa4f1b8d9",
+          "topic": "top_headlines",
+          "question": "Who announced Warren Buffett's death?",
+          "options": [
+            "Berkshire's board, after a vote",
+            "Berkshire Hathaway, in a statement",
+            "His son Howard Buffett, in a press call",
+            "The US Treasury, in a notice"
+          ],
+          "answer": 1,
+          "explanation": "Berkshire Hathaway announced the death in a statement on Tuesday.",
+          "concept": null,
+          "headline": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+          "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-02-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "Under the trade idea, what would cause the short short-dated gilt position to lose money?",
+          "options": [
+            "Wages and prices rise on the energy shock",
+            "The Bank holds rates and yields fall",
+            "Short-dated gilt yields climb sharply",
+            "The Bank signals more tightening than expected"
+          ],
+          "answer": 1,
+          "explanation": "A weaker energy shock and a Bank on hold would push yields down, raising bond prices and hurting a short position.",
+          "concept": {
+            "id": "bond_prices_yields",
+            "label": "Bond prices versus yields"
+          },
+          "headline": "Positioning for a possible second Bank of England hike",
+          "url": "https://www.cityam.com/bank-of-englands-breeden-warns-second-rate-hike-is-in-play/",
+          "source": "City AM"
+        }
+      ]
+    }
+  ]
+}

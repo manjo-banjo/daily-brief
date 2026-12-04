@@ -577,6 +577,281 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "stories": [
+        {
+          "id": "s00e4ba72",
+          "topic": "insurance",
+          "headline": "US carrier Nationwide to acquire Lloyd’s insurer Dale",
+          "url": "https://www.commercialriskonline.com/us-carrier-nationwide-to-acquire-lloyds-insurer-dale/",
+          "source": "Commercial Risk"
+        },
+        {
+          "id": "s36546c75",
+          "topic": "insurance",
+          "headline": "SCOR announces Group Executive Committee changes ahead of 27-29 strategic plan",
+          "url": "https://www.reinsurancene.ws/scor-announces-group-executive-committee-changes-ahead-of-27-29-strategic-plan/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s68be1147",
+          "topic": "ai_markets",
+          "headline": "Huang admits Nvidia chips are being smuggled into China as senators accuse him of lying to investors",
+          "url": "https://www.cityam.com/nvidia-chips-are-being-smuggled-into-china-huang-admits/",
+          "source": "City AM"
+        },
+        {
+          "id": "sd695008e",
+          "topic": "ai_markets",
+          "headline": "The Download: A renewables power couple and encryption alarm bells",
+          "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "sf3c896fb",
+          "topic": "macro_markets",
+          "headline": "London to return as ‘engine of growth’ due to AI boom",
+          "url": "https://www.cityam.com/london-to-return-as-engine-of-growth-due-to-ai-boom/",
+          "source": "City AM"
+        },
+        {
+          "id": "sa1afbe49",
+          "topic": "macro_markets",
+          "headline": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
+          "url": "https://www.wsj.com/finance/currencies/yen-again-facing-intervention-risk-ahead-of-fed-boj-meetings-586336a4?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s1924bcaa",
+          "topic": "geopolitics",
+          "headline": "Fake call between Macron and Burnham feeds Putin’s propaganda pantomime",
+          "url": "https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "s327b2dab",
+          "topic": "geopolitics",
+          "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+          "source": "BBC World"
+        },
+        {
+          "id": "s3ffe86eb",
+          "topic": "top_headlines",
+          "headline": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "sc476c368",
+          "topic": "top_headlines",
+          "headline": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+          "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+          "source": "Guardian world"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-04-s00e4ba72",
+          "story_id": "s00e4ba72",
+          "topic": "insurance",
+          "question": "How is Nationwide entering the Lloyd's of London market?",
+          "options": [
+            "Launching a new Lloyd's syndicate from scratch",
+            "Taking a minority stake alongside CVC",
+            "Buying an established Lloyd's platform outright",
+            "Partnering with Dale through a reinsurance treaty"
+          ],
+          "answer": 2,
+          "explanation": "Nationwide is acquiring Dale, an existing Lloyd's insurer, rather than starting its own operation.",
+          "concept": {
+            "id": "lloyds",
+            "label": "How Lloyd's works"
+          },
+          "headline": "US carrier Nationwide to acquire Lloyd’s insurer Dale",
+          "url": "https://www.commercialriskonline.com/us-carrier-nationwide-to-acquire-lloyds-insurer-dale/",
+          "source": "Commercial Risk"
+        },
+        {
+          "id": "2026-12-04-s36546c75",
+          "story_id": "s36546c75",
+          "topic": "insurance",
+          "question": "What does SCOR's below-87% combined ratio target assume about the market it faces?",
+          "options": [
+            "Growth will come from shrinking its P&C book",
+            "Margins can hold even as pricing weakens",
+            "Claims will fall sharply after a quiet year",
+            "Pricing power will return across reinsurance"
+          ],
+          "answer": 1,
+          "explanation": "The target is set despite tougher competition, so SCOR expects to keep strong margins in a softer market.",
+          "concept": {
+            "id": "insurer_economics",
+            "label": "How insurers make money (combined ratio, investment income)"
+          },
+          "headline": "SCOR announces Group Executive Committee changes ahead of 27-29 strategic plan",
+          "url": "https://www.reinsurancene.ws/scor-announces-group-executive-committee-changes-ahead-of-27-29-strategic-plan/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-04-s68be1147",
+          "story_id": "s68be1147",
+          "topic": "ai_markets",
+          "question": "How much in Nvidia chips has Megaspeed reportedly purchased?",
+          "options": [
+            "More than $5.6bn",
+            "More than $6.4bn",
+            "More than $3.6bn",
+            "More than $4.6bn"
+          ],
+          "answer": 3,
+          "explanation": "The text states Megaspeed reportedly bought more than $4.6bn of chips and is under investigation.",
+          "concept": {
+            "id": "chip_supply_chain",
+            "label": "The chip and compute supply chain"
+          },
+          "headline": "Huang admits Nvidia chips are being smuggled into China as senators accuse him of lying to investors",
+          "url": "https://www.cityam.com/nvidia-chips-are-being-smuggled-into-china-huang-admits/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-04-sd695008e",
+          "story_id": "sd695008e",
+          "topic": "ai_markets",
+          "question": "What prompted the NSA and Big Tech firms to urge an immediate encryption upgrade?",
+          "options": [
+            "Confirmed theft from crypto wallets by hackers",
+            "A breach at one of the eight signing firms",
+            "Weaknesses flagged privately by AI labs",
+            "New rules issued by financial regulators"
+          ],
+          "answer": 2,
+          "explanation": "The call for an upgrade came because AI labs privately reported new weaknesses in current encryption.",
+          "concept": null,
+          "headline": "The Download: A renewables power couple and encryption alarm bells",
+          "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "2026-12-04-sf3c896fb",
+          "story_id": "sf3c896fb",
+          "topic": "macro_markets",
+          "question": "What is the weak point in London's AI-led growth?",
+          "options": [
+            "Output gains are concentrated outside London",
+            "ICT's share of national output is falling",
+            "Hiring is rising faster than ICT output",
+            "Output is rising faster than ICT hiring"
+          ],
+          "answer": 3,
+          "explanation": "ICT output is growing but jobs in the sector are not keeping pace, so growth leans on a sector not adding employment.",
+          "concept": null,
+          "headline": "London to return as ‘engine of growth’ due to AI boom",
+          "url": "https://www.cityam.com/london-to-return-as-engine-of-growth-due-to-ai-boom/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-04-s1924bcaa",
+          "story_id": "s1924bcaa",
+          "topic": "geopolitics",
+          "question": "If the Kremlin acts as though the forged call transcript were authentic, what is the most likely consequence?",
+          "options": [
+            "It could justify new covert pressure",
+            "Moscow would withdraw its ambassadors from both capitals",
+            "Western capitals would pause weapons deliveries to Kyiv",
+            "Baltic tensions would ease once denials circulate"
+          ],
+          "answer": 0,
+          "explanation": "Treating the fake as real would let Russia claim a justification for further hostile actions, which raises tension around Kaliningrad and the Baltic.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Fake call between Macron and Burnham feeds Putin’s propaganda pantomime",
+          "url": "https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-04-s327b2dab",
+          "story_id": "s327b2dab",
+          "topic": "geopolitics",
+          "question": "Why is the reported strike a risk to watch for oil markets?",
+          "options": [
+            "The bases guard Red Sea shipping lanes",
+            "Syria supplies much of the regional crude",
+            "The Houthis control key Gulf export terminals",
+            "Saudi Arabia is a major energy producer"
+          ],
+          "answer": 3,
+          "explanation": "A strike on Saudi bases matters for oil because Saudi Arabia is a major energy producer.",
+          "concept": {
+            "id": "geopolitics_and_markets",
+            "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+          },
+          "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+          "source": "BBC World"
+        },
+        {
+          "id": "2026-12-04-s3ffe86eb",
+          "story_id": "s3ffe86eb",
+          "topic": "top_headlines",
+          "question": "What does Edmundo González's return to Venezuela bring back into focus?",
+          "options": [
+            "Negotiations over Maduro stepping down",
+            "A plan for fresh presidential elections",
+            "Talks on lifting sanctions on Venezuela",
+            "The argument over who really won in 2024"
+          ],
+          "answer": 3,
+          "explanation": "González is seen by many as the rightful 2024 winner, so his return revives the unresolved dispute over that result.",
+          "concept": null,
+          "headline": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-04-sc476c368",
+          "story_id": "sc476c368",
+          "topic": "top_headlines",
+          "question": "What was notable about the strike on the Oasis mall?",
+          "options": [
+            "Sirens sounded hours before the impact",
+            "No air raid warning came beforehand",
+            "It was the first strike on Kyiv that week",
+            "It happened during an evening curfew"
+          ],
+          "answer": 1,
+          "explanation": "The text says the strike on the mall came without any air raid warning.",
+          "concept": null,
+          "headline": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+          "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-04-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "Which development would undermine the sterling trade idea?",
+          "options": [
+            "UK equities outperform peers abroad",
+            "Growth stays narrow, tied to one sector",
+            "AI investment keeps lifting output growth",
+            "Hiring broadens across the wider economy"
+          ],
+          "answer": 1,
+          "explanation": "The trade needs benefits to spread widely, so growth that stays confined to one sector would break it.",
+          "concept": {
+            "id": "relative_value",
+            "label": "Relative-value spreads"
+          },
+          "headline": "Sterling exposure when growth outpaces jobs",
+          "url": "https://www.cityam.com/london-to-return-as-engine-of-growth-due-to-ai-boom/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

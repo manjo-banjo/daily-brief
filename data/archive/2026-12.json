@@ -852,6 +852,305 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "stories": [
+        {
+          "id": "scf8cde89",
+          "topic": "insurance",
+          "headline": "Fitch expects resilient insurance markets across emerging EMEA in 2027",
+          "url": "https://www.reinsurancene.ws/fitch-expects-resilient-insurance-markets-across-emerging-emea-in-2027/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "sb0a5c2d3",
+          "topic": "insurance",
+          "headline": "GIC Re targets first cat bond for its Lloyd’s syndicate, $125m 1947 Re Ltd. Series 2026-1",
+          "url": "https://www.artemis.bm/news/gic-re-targets-first-cat-bond-for-its-lloyds-syndicate-125m-1947-re-ltd-series-2026-1/",
+          "source": "Artemis"
+        },
+        {
+          "id": "s8b9275e5",
+          "topic": "ai_markets",
+          "headline": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+          "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "s4601e255",
+          "topic": "ai_markets",
+          "headline": "Football’s investment paradox: Why scarcity is a two-way street",
+          "url": "https://www.cityam.com/footballs-investment-paradox-why-scarcity-is-a-two-way-street/",
+          "source": "City AM"
+        },
+        {
+          "id": "s5df18293",
+          "topic": "macro_markets",
+          "headline": "FTSE 100 reaches 11,000 points for first time ever",
+          "url": "https://www.cityam.com/ftse-100-reaches-11000-points-for-first-time-ever/",
+          "source": "City AM"
+        },
+        {
+          "id": "sa92d1981",
+          "topic": "macro_markets",
+          "headline": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+          "source": "CNBC economy"
+        },
+        {
+          "id": "se1f78662",
+          "topic": "geopolitics",
+          "headline": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "s7d7ecf59",
+          "topic": "geopolitics",
+          "headline": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech",
+          "url": "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "sddaa843c",
+          "topic": "top_headlines",
+          "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s5f93eb2a",
+          "topic": "top_headlines",
+          "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+          "source": "BBC top stories"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-05-scf8cde89",
+          "story_id": "scf8cde89",
+          "topic": "insurance",
+          "question": "Why does Fitch expect insurers' profit improvement in emerging EMEA to lag even once pricing becomes more rational?",
+          "options": [
+            "Capped motor premiums will be lifted at once",
+            "Geopolitical risk will cut premium volumes",
+            "Investment income is expected to rise sharply",
+            "Better pricing takes time to feed into results"
+          ],
+          "answer": 3,
+          "explanation": "Fitch says improvements from more rational pricing are likely to take time to affect financial results.",
+          "concept": {
+            "id": "underwriting_cycle",
+            "label": "The underwriting cycle"
+          },
+          "headline": "Fitch expects resilient insurance markets across emerging EMEA in 2027",
+          "url": "https://www.reinsurancene.ws/fitch-expects-resilient-insurance-markets-across-emerging-emea-in-2027/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-05-sb0a5c2d3",
+          "story_id": "sb0a5c2d3",
+          "topic": "insurance",
+          "question": "What is the term of the cover sought through GIC Re's debut cat bond for its Lloyd's syndicate?",
+          "options": [
+            "Five years, through the end of 2030",
+            "Four years, through the end of 2030",
+            "Five years, through the end of 2031",
+            "Three years, through the end of 2029"
+          ],
+          "answer": 2,
+          "explanation": "The item states a five year term running to the end of 2031.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "GIC Re targets first cat bond for its Lloyd’s syndicate, $125m 1947 Re Ltd. Series 2026-1",
+          "url": "https://www.artemis.bm/news/gic-re-targets-first-cat-bond-for-its-lloyds-syndicate-125m-1947-re-ltd-series-2026-1/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-05-s8b9275e5",
+          "story_id": "s8b9275e5",
+          "topic": "ai_markets",
+          "question": "What did the hearing reveal about the US debate over AI chip sales to China?",
+          "options": [
+            "Nvidia admitted it cannot track chips",
+            "Senators agreed to ban all sales outright",
+            "Nvidia's board asked to be subpoenaed",
+            "Senators are divided on selling the chips"
+          ],
+          "answer": 3,
+          "explanation": "The item says the hearing exposed divisions over selling AI chips to China.",
+          "concept": {
+            "id": "chip_supply_chain",
+            "label": "The chip and compute supply chain"
+          },
+          "headline": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+          "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "2026-12-05-s4601e255",
+          "story_id": "s4601e255",
+          "topic": "ai_markets",
+          "question": "Who is quoted as saying a lot of money is chasing a limited number of top-tier sports assets?",
+          "options": [
+            "Jensen Huang of Nvidia",
+            "A Fitch Ratings analyst",
+            "Tim Self of JPMorgan",
+            "Blaise Metreweli of MI6"
+          ],
+          "answer": 2,
+          "explanation": "The item attributes the quote to JPMorgan executive Tim Self.",
+          "concept": null,
+          "headline": "Football’s investment paradox: Why scarcity is a two-way street",
+          "url": "https://www.cityam.com/footballs-investment-paradox-why-scarcity-is-a-two-way-street/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-05-s5df18293",
+          "story_id": "s5df18293",
+          "topic": "macro_markets",
+          "question": "Why has the FTSE 100 held up while tech and crypto stocks sold off?",
+          "options": [
+            "It is dominated by crypto-linked firms",
+            "Banks in the index gained on rate cuts",
+            "Software stocks were hit hardest in London",
+            "It has little exposure to tech and AI"
+          ],
+          "answer": 3,
+          "explanation": "The index is light on tech and AI, so it sheltered from the sell-off.",
+          "concept": {
+            "id": "hedging",
+            "label": "Hedging"
+          },
+          "headline": "FTSE 100 reaches 11,000 points for first time ever",
+          "url": "https://www.cityam.com/ftse-100-reaches-11000-points-for-first-time-ever/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-05-sa92d1981",
+          "story_id": "sa92d1981",
+          "topic": "macro_markets",
+          "question": "What does the OECD warn could happen despite raising its global growth forecast?",
+          "options": [
+            "Debt will fall and weaken bond demand",
+            "Growth will fall below last year's forecast",
+            "Thin buffers leave growth exposed to shocks",
+            "Central banks will be forced to cut rates"
+          ],
+          "answer": 2,
+          "explanation": "The OECD says inflation, debt and market risks could test a thin cushion, so shocks could hit growth.",
+          "concept": {
+            "id": "inflation",
+            "label": "Inflation"
+          },
+          "headline": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+          "source": "CNBC economy"
+        },
+        {
+          "id": "2026-12-05-se1f78662",
+          "story_id": "se1f78662",
+          "topic": "geopolitics",
+          "question": "Why could Houthi drone attacks on a Saudi Red Sea port matter for markets?",
+          "options": [
+            "They end the coalition's bombing of Sanaa",
+            "They cut Saudi oil output by a set amount",
+            "They may disrupt energy and shipping routes",
+            "They have caused heavy confirmed port damage"
+          ],
+          "answer": 2,
+          "explanation": "Red Sea infrastructure attacks threaten energy and shipping routes, which can move oil prices.",
+          "concept": {
+            "id": "geopolitics_and_markets",
+            "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+          },
+          "headline": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "2026-12-05-s7d7ecf59",
+          "story_id": "s7d7ecf59",
+          "topic": "geopolitics",
+          "question": "What did the MI6 chief call the transcript circulated by Russian officials?",
+          "options": [
+            "Taken out of context",
+            "Deliberately leaked",
+            "Partly accurate",
+            "Completely fake"
+          ],
+          "answer": 3,
+          "explanation": "She described the transcript as completely fake.",
+          "concept": {
+            "id": "institutions",
+            "label": "The main institutions (EU, NATO, G7, UN)"
+          },
+          "headline": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech",
+          "url": "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-05-sddaa843c",
+          "story_id": "sddaa843c",
+          "topic": "top_headlines",
+          "question": "If attacks like this one at the Balochistan site continue, who is most directly affected, and how?",
+          "options": [
+            "Commodity traders, which face disrupted shipping routes",
+            "Overseas companies, which face higher risk for their personnel",
+            "Local miners, which face tighter export licensing rules",
+            "Pakistani banks, which face higher sovereign funding costs"
+          ],
+          "answer": 1,
+          "explanation": "Killing workers and seizing foreigners makes the site riskier for foreign firms and the people they send there.",
+          "concept": null,
+          "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-05-s5f93eb2a",
+          "story_id": "s5f93eb2a",
+          "topic": "top_headlines",
+          "question": "What is still unexplained about the US fighter jet downed in the Strait of Hormuz?",
+          "options": [
+            "Who rescued the pilot",
+            "What caused the plane's loss",
+            "Whether the pilot survived",
+            "Where the jet was flying"
+          ],
+          "answer": 1,
+          "explanation": "Trump said nobody knows exactly what happened to the plane.",
+          "concept": null,
+          "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-05-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "Why is the FTSE 100 versus Nasdaq pairing described as relative value?",
+          "options": [
+            "Profit depends on UK interest rates falling steadily",
+            "Profit depends on the gap between the two indices",
+            "Profit depends on the FTSE 100 rising in absolute terms",
+            "Profit depends on both indices moving together higher"
+          ],
+          "answer": 1,
+          "explanation": "The pairing offsets market direction, so only the performance difference between the two indices drives the result.",
+          "concept": {
+            "id": "relative_value",
+            "label": "Relative-value spreads"
+          },
+          "headline": "Using UK large caps as a hedge against tech sell-offs",
+          "url": "https://www.cityam.com/ftse-100-reaches-11000-points-for-first-time-ever/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

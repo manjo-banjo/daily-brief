@@ -1151,6 +1151,253 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "stories": [
+        {
+          "id": "sb1cd350f",
+          "topic": "insurance",
+          "headline": "What Is an Insurance AI Policy and Why Does Your Carrier Need One?",
+          "url": "https://www.carriermanagement.com/features/2026/12/05/294579.htm",
+          "source": "Carrier Management"
+        },
+        {
+          "id": "s2f602dc6",
+          "topic": "ai_markets",
+          "headline": "OpenAI and Anthropic refuse to halt AI advances despite encryption warnings",
+          "url": "https://www.cityam.com/openai-and-anthropic-refuse-to-halt-ai-advances-despite-encryption-warnings/",
+          "source": "City AM"
+        },
+        {
+          "id": "sf0db4aff",
+          "topic": "ai_markets",
+          "headline": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "sf1e0dee7",
+          "topic": "macro_markets",
+          "headline": "Wall Street gears up for round-the-clock trading",
+          "url": "https://www.cityam.com/wall-street-gears-up-for-round-the-clock-trading/",
+          "source": "City AM"
+        },
+        {
+          "id": "sfb15f228",
+          "topic": "macro_markets",
+          "headline": "Experienced Workers Are Winning in America’s AI Economy",
+          "url": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s187160f7",
+          "topic": "geopolitics",
+          "headline": "Ukraine peace talks plan includes path to ease sanctions on Russia",
+          "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "s61ac242d",
+          "topic": "geopolitics",
+          "headline": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "s821459b9",
+          "topic": "top_headlines",
+          "headline": "One year on from Bondi Beach shooting, Australia remembers",
+          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s89d699cd",
+          "topic": "top_headlines",
+          "headline": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+          "source": "Guardian world"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-06-sb1cd350f",
+          "story_id": "sb1cd350f",
+          "topic": "insurance",
+          "question": "Why does a carrier's AI use call for a formal policy rather than just a note about public chatbots?",
+          "options": [
+            "Insurance law bans staff from using public chatbots",
+            "Policyholders must approve each AI use in writing",
+            "AI tools cost insurers more than they do other sectors",
+            "Its data and decisions face legal and regulatory scrutiny"
+          ],
+          "answer": 3,
+          "explanation": "Carriers hold sensitive data with legal duties and use AI in decisions regulators watch, so a formal policy is needed.",
+          "concept": null,
+          "headline": "What Is an Insurance AI Policy and Why Does Your Carrier Need One?",
+          "url": "https://www.carriermanagement.com/features/2026/12/05/294579.htm",
+          "source": "Carrier Management"
+        },
+        {
+          "id": "2026-12-06-s2f602dc6",
+          "story_id": "s2f602dc6",
+          "topic": "ai_markets",
+          "question": "What reason did the two AI labs give for refusing to slow their research?",
+          "options": [
+            "Slowing would cost them their cloud provider partnerships",
+            "Hostile actors would still reach the same findings",
+            "Their encryption migration was already complete",
+            "The NSA asked them to keep building new models"
+          ],
+          "answer": 1,
+          "explanation": "The labs argued that adversaries would make similar discoveries anyway, so slowing down would not help.",
+          "concept": {
+            "id": "ai_lab_economics",
+            "label": "How AI labs make money"
+          },
+          "headline": "OpenAI and Anthropic refuse to halt AI advances despite encryption warnings",
+          "url": "https://www.cityam.com/openai-and-anthropic-refuse-to-halt-ai-advances-despite-encryption-warnings/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-06-sf0db4aff",
+          "story_id": "sf0db4aff",
+          "topic": "ai_markets",
+          "question": "What did Business Secretary Jonathan Reynolds say the government is committed to regarding the BBC?",
+          "options": [
+            "Freezing the licence fee for the next five years",
+            "A long-term sustainable funding model for it",
+            "Abolishing the licence fee at the coming decision",
+            "Funding the broadcaster wholly from general taxation"
+          ],
+          "answer": 1,
+          "explanation": "Reynolds said the government is committed to finding a long-term sustainable model for the BBC.",
+          "concept": null,
+          "headline": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-06-sf1e0dee7",
+          "story_id": "sf1e0dee7",
+          "topic": "macro_markets",
+          "question": "Why might prices swing more when trading happens late at night under the new extended schedule?",
+          "options": [
+            "Overseas investors face higher trading fees",
+            "Fewer buyers and sellers are active then",
+            "Maintenance pauses cut off price updates",
+            "Brokers widen spreads on every order"
+          ],
+          "answer": 1,
+          "explanation": "With fewer participants trading outside regular hours, each order moves prices more, so volatility rises.",
+          "concept": {
+            "id": "retail_instruments",
+            "label": "Instruments a UK retail investor can use (leverage, margin, tax)"
+          },
+          "headline": "Wall Street gears up for round-the-clock trading",
+          "url": "https://www.cityam.com/wall-street-gears-up-for-round-the-clock-trading/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-06-s187160f7",
+          "story_id": "s187160f7",
+          "topic": "geopolitics",
+          "question": "Why does the framework let sanctions be reimposed immediately after being eased?",
+          "options": [
+            "It removes the need for ceasefire monitoring",
+            "It lets Europe act without US agreement",
+            "It shortens the time sanctions stay in place",
+            "It gives Russia a reason to keep its commitments"
+          ],
+          "answer": 3,
+          "explanation": "Easing is tied to Putin signing a deal, and the ability to snap sanctions back keeps pressure on Russia to comply.",
+          "concept": {
+            "id": "sanctions",
+            "label": "How sanctions work"
+          },
+          "headline": "Ukraine peace talks plan includes path to ease sanctions on Russia",
+          "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-06-s61ac242d",
+          "story_id": "s61ac242d",
+          "topic": "geopolitics",
+          "question": "What does the text say Israel is using the Gaza truce for?",
+          "options": [
+            "Rearming its forces and pressing for hostage returns",
+            "Negotiating prisoner swaps and easing the blockade",
+            "Hunting Hamas leaders and influencing domestic politics",
+            "Rebuilding Gaza and winning regional backing"
+          ],
+          "answer": 2,
+          "explanation": "The text says Israel uses the truce both to target Hamas leaders and to influence politics at home.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "2026-12-06-s821459b9",
+          "story_id": "s821459b9",
+          "topic": "top_headlines",
+          "question": "Which Jewish festival coincided with the Bondi Beach anniversary gathering?",
+          "options": [
+            "Rosh Hashanah",
+            "Hanukkah",
+            "Yom Kippur",
+            "Passover"
+          ],
+          "answer": 1,
+          "explanation": "The text states the gathering took place during Hanukkah.",
+          "concept": null,
+          "headline": "One year on from Bondi Beach shooting, Australia remembers",
+          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-06-s89d699cd",
+          "story_id": "s89d699cd",
+          "topic": "top_headlines",
+          "question": "How many Pakistani nationals were among those killed in the Reko Diq attack?",
+          "options": [
+            "Three",
+            "Four",
+            "Five",
+            "Six"
+          ],
+          "answer": 2,
+          "explanation": "The text says five Pakistani nationals were killed, alongside two South Africans and the Australian.",
+          "concept": null,
+          "headline": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-06-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "In which situation does the overnight hedge end up costing the investor money overall?",
+          "options": [
+            "The options expire before US markets reopen",
+            "Out-of-hours prices stay calm",
+            "Overnight liquidity dries up entirely",
+            "Prices fall sharply in a thin session"
+          ],
+          "answer": 1,
+          "explanation": "If prices stay calm, the hedge's cost is paid but there is no loss for it to offset.",
+          "concept": {
+            "id": "hedging",
+            "label": "Hedging"
+          },
+          "headline": "Hedging overnight risk in US shares held by UK investors",
+          "url": "https://www.cityam.com/wall-street-gears-up-for-round-the-clock-trading/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

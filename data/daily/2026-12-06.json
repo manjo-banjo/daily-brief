@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T14:41:19+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 6,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "sb1cd350f",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "What Is an Insurance AI Policy and Why Does Your Carrier Need One?",
+      "url": "https://www.carriermanagement.com/features/2026/12/05/294579.htm",
+      "source": "Carrier Management",
+      "published": "2026-12-05T22:15:50Z",
+      "headline_only": false,
+      "summary": "An insurance AI policy is described as going further than a quick note about what not to share with public chatbots. That note is called a common and fine start. The text says carriers handle policyholder health and financial data that carry legal duties, and their AI touches decisions regulators watch closely, such as who gets coverage and how claims are handled.",
+      "why_it_matters": "Carriers' AI use sits in areas regulators scrutinise, so a formal policy covering data and coverage and claims decisions is a compliance matter, not just an IT one.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s2f602dc6",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "OpenAI and Anthropic refuse to halt AI advances despite encryption warnings",
+      "url": "https://www.cityam.com/openai-and-anthropic-refuse-to-halt-ai-advances-despite-encryption-warnings/",
+      "source": "City AM",
+      "published": "2026-12-06T10:38:28Z",
+      "headline_only": false,
+      "summary": "OpenAI and Anthropic have ruled out slowing AI advancement, saying in a rare joint statement that \"slowing legitimate research will not prevent adversaries from making similar discoveries\". Researchers at both companies had told the US government earlier this week that their unreleased models \"found weaknesses\" in the encryption that underpins much of the internet, and the US National Security Agency (NSA) urged organisations to upgrade their encryption rapidly. The two labs now plan to move to post-quantum cryptography by the \"first half of 2027\", having previously aimed to do so over \"several years\".",
+      "why_it_matters": "Frontier models finding encryption weaknesses turns post-quantum migration from a post-2030 task into an urgent one, adding security spending pressure for companies and the cloud providers they rely on.",
+      "access_note": null,
+      "concept": {
+        "id": "ai_lab_economics",
+        "label": "How AI labs make money"
+      }
+    },
+    {
+      "id": "sf0db4aff",
+      "topic": "ai_markets",
+      "subtopic": "market_implications",
+      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o",
+      "source": "BBC top stories",
+      "published": "2026-12-06T13:17:16Z",
+      "headline_only": false,
+      "summary": "Criticism is growing of a potential funding proposal for the BBC as a decision on the licence fee approaches. Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster. The text gives no detail on the proposal itself.",
+      "why_it_matters": "The story has no clear link to AI or markets in the supplied text, so it has little direct relevance to this section.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sf1e0dee7",
+      "topic": "macro_markets",
+      "subtopic": "equities",
+      "title": "Wall Street gears up for round-the-clock trading",
+      "url": "https://www.cityam.com/wall-street-gears-up-for-round-the-clock-trading/",
+      "source": "City AM",
+      "published": "2026-12-06T12:47:28Z",
+      "headline_only": false,
+      "summary": "US stock markets will launch round-the-clock trading on Sunday, in one of the biggest changes to trading in decades. Investors will be able to trade shares in some of the world's biggest companies 23 hours a day, five days a week, with the Nasdaq pausing only for one hour each night at 8pm for maintenance. NYSE Arca, Cboe EDGX, MEMX and 24X will also adopt the extended hours, aiming to attract more overseas capital.",
+      "why_it_matters": "UK investors could trade US shares during their own working day, though thinner liquidity outside regular hours can make prices more volatile.",
+      "access_note": "A UK retail investor can get exposure to US equities through shares held via a broker, equity ETFs, spread bets, CFDs and options, depending on the platform.",
+      "concept": {
+        "id": "retail_instruments",
+        "label": "Instruments a UK retail investor can use (leverage, margin, tax)"
+      }
+    },
+    {
+      "id": "sfb15f228",
+      "topic": "macro_markets",
+      "subtopic": "economy",
+      "title": "Experienced Workers Are Winning in America’s AI Economy",
+      "url": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-06T11:52:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s187160f7",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Ukraine peace talks plan includes path to ease sanctions on Russia",
+      "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/",
+      "source": "Politico Europe",
+      "published": "2026-12-06T13:15:05Z",
+      "headline_only": false,
+      "summary": "Ukraine's European allies have agreed a framework for negotiating peace with Russian leader Vladimir Putin, including a potential route to easing sanctions if he signs a deal that ends the war. European national security advisors finalised the structure over several rounds of meetings with U.S. envoys Steve Witkoff and Jared Kushner, most recently in Washington last week. Talks would bring together Ukraine, Russia, the U.S., France, Germany, the U.K., Italy, Poland, NATO and the European Union, with working groups on ceasefire monitoring, territory, security guarantees and Europe's future security architecture.",
+      "why_it_matters": "A planned route for lifting sanctions, with power to reimpose them at once, shapes how long Russia-related restrictions on energy and trade may last, though Europe and the U.S. are not yet aligned.",
+      "access_note": null,
+      "concept": {
+        "id": "sanctions",
+        "label": "How sanctions work"
+      }
+    },
+    {
+      "id": "s61ac242d",
+      "topic": "geopolitics",
+      "subtopic": "middle_east_energy",
+      "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T13:05:38Z",
+      "headline_only": false,
+      "summary": "Israel has killed a fifth Hamas commander, Nafez Sabih. His assassination took place during the Gaza truce. The text says Israel is using the truce to hunt Hamas leaders and to sway domestic politics.",
+      "why_it_matters": "Continued targeted killings during the truce put the Gaza ceasefire under strain, adding to Middle East risk that can feed into energy and safe-haven pricing.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s821459b9",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo",
+      "source": "BBC top stories",
+      "published": "2026-12-06T13:04:25Z",
+      "headline_only": false,
+      "summary": "Australia is marking one year since the Bondi Beach shooting. Thousands of people gathered at Bondi Beach in Sydney. The gathering took place during the Jewish festival of Hanukkah.",
+      "why_it_matters": "The size of the turnout shows how strongly the shooting still resonates a year on, particularly as it coincides with a major Jewish festival.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s89d699cd",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+      "source": "Guardian world",
+      "published": "2026-12-06T09:43:22Z",
+      "headline_only": false,
+      "summary": "Former Australian Army soldier Shane Hudson has been identified by a federal MP as one of eight people killed when armed militants attacked Barrick Mining's Reko Diq copper-gold project in Pakistan. Pakistan's foreign ministry confirmed that three foreign nationals were among the dead, and two South Africans and five Pakistani nationals were also killed. A second Australian hostage is believed to have survived.",
+      "why_it_matters": "A deadly attack on a Barrick Mining project with foreign workers raises questions about security at large overseas mining operations in Pakistan.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": {
+    "id": "idea",
+    "topic": "macro_markets",
+    "title": "Hedging overnight risk in US shares held by UK investors",
+    "based_on": "sf1e0dee7",
+    "url": "https://www.cityam.com/wall-street-gears-up-for-round-the-clock-trading/",
+    "source": "City AM",
+    "what_the_trade_is": "With US exchanges trading 23 hours a day, five days a week, a UK holder of US shares can see prices move at times when they would previously have been closed. The text notes that trading outside regular hours brings thinner liquidity and can make prices more volatile.",
+    "how_it_is_expressed": "The structure is a hedge: an investor holding a US share position adds a protective position, such as a put option or a stop-loss order, to limit losses from large moves in out-of-hours trading.",
+    "retail_access": "A UK retail investor could use listed options, spread bets or CFDs through a broker. Spread bets and CFDs are leveraged, so losses can exceed the initial margin, and tax treatment differs between products.",
+    "what_makes_it_work": "The hedge pays off if the share price falls sharply during a thinly traded session and the protective position gains enough to offset the loss on the shares.",
+    "what_breaks_it": "If prices stay calm, the cost of the hedge, such as an option premium or financing charges, is a drag with nothing to offset it.",
+    "concept": {
+      "id": "hedging",
+      "label": "Hedging"
+    },
+    "disclaimer": "An explanation of a trade in the news, not a recommendation."
+  },
+  "quiz": [
+    {
+      "id": "2026-12-06-sb1cd350f",
+      "story_id": "sb1cd350f",
+      "topic": "insurance",
+      "question": "Why does a carrier's AI use call for a formal policy rather than just a note about public chatbots?",
+      "options": [
+        "Insurance law bans staff from using public chatbots",
+        "Policyholders must approve each AI use in writing",
+        "AI tools cost insurers more than they do other sectors",
+        "Its data and decisions face legal and regulatory scrutiny"
+      ],
+      "answer": 3,
+      "explanation": "Carriers hold sensitive data with legal duties and use AI in decisions regulators watch, so a formal policy is needed.",
+      "evidence": "carriers handle policyholder health and financial data that carry legal duties, and their AI touches decisions regulators watch closely",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-06-s2f602dc6",
+      "story_id": "s2f602dc6",
+      "topic": "ai_markets",
+      "question": "What reason did the two AI labs give for refusing to slow their research?",
+      "options": [
+        "Slowing would cost them their cloud provider partnerships",
+        "Hostile actors would still reach the same findings",
+        "Their encryption migration was already complete",
+        "The NSA asked them to keep building new models"
+      ],
+      "answer": 1,
+      "explanation": "The labs argued that adversaries would make similar discoveries anyway, so slowing down would not help.",
+      "evidence": "slowing legitimate research will not prevent adversaries from making similar discoveries",
+      "tests": "why",
+      "concept": {
+        "id": "ai_lab_economics",
+        "label": "How AI labs make money"
+      }
+    },
+    {
+      "id": "2026-12-06-sf0db4aff",
+      "story_id": "sf0db4aff",
+      "topic": "ai_markets",
+      "question": "What did Business Secretary Jonathan Reynolds say the government is committed to regarding the BBC?",
+      "options": [
+        "Freezing the licence fee for the next five years",
+        "A long-term sustainable funding model for it",
+        "Abolishing the licence fee at the coming decision",
+        "Funding the broadcaster wholly from general taxation"
+      ],
+      "answer": 1,
+      "explanation": "Reynolds said the government is committed to finding a long-term sustainable model for the BBC.",
+      "evidence": "the government is committed to finding a long-term sustainable model for the broadcaster",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-06-sf1e0dee7",
+      "story_id": "sf1e0dee7",
+      "topic": "macro_markets",
+      "question": "Why might prices swing more when trading happens late at night under the new extended schedule?",
+      "options": [
+        "Overseas investors face higher trading fees",
+        "Fewer buyers and sellers are active then",
+        "Maintenance pauses cut off price updates",
+        "Brokers widen spreads on every order"
+      ],
+      "answer": 1,
+      "explanation": "With fewer participants trading outside regular hours, each order moves prices more, so volatility rises.",
+      "evidence": "thinner liquidity outside regular hours can make prices more volatile",
+      "tests": "why",
+      "concept": {
+        "id": "retail_instruments",
+        "label": "Instruments a UK retail investor can use (leverage, margin, tax)"
+      }
+    },
+    {
+      "id": "2026-12-06-s187160f7",
+      "story_id": "s187160f7",
+      "topic": "geopolitics",
+      "question": "Why does the framework let sanctions be reimposed immediately after being eased?",
+      "options": [
+        "It removes the need for ceasefire monitoring",
+        "It lets Europe act without US agreement",
+        "It shortens the time sanctions stay in place",
+        "It gives Russia a reason to keep its commitments"
+      ],
+      "answer": 3,
+      "explanation": "Easing is tied to Putin signing a deal, and the ability to snap sanctions back keeps pressure on Russia to comply.",
+      "evidence": "A planned route for lifting sanctions, with power to reimpose them at once, shapes how long Russia-related restrictions on energy and trade may last",
+      "tests": "why",
+      "concept": {
+        "id": "sanctions",
+        "label": "How sanctions work"
+      }
+    },
+    {
+      "id": "2026-12-06-s61ac242d",
+      "story_id": "s61ac242d",
+      "topic": "geopolitics",
+      "question": "What does the text say Israel is using the Gaza truce for?",
+      "options": [
+        "Rearming its forces and pressing for hostage returns",
+        "Negotiating prisoner swaps and easing the blockade",
+        "Hunting Hamas leaders and influencing domestic politics",
+        "Rebuilding Gaza and winning regional backing"
+      ],
+      "answer": 2,
+      "explanation": "The text says Israel uses the truce both to target Hamas leaders and to influence politics at home.",
+      "evidence": "Israel is using the truce to hunt Hamas leaders and to sway domestic politics",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-06-s821459b9",
+      "story_id": "s821459b9",
+      "topic": "top_headlines",
+      "question": "Which Jewish festival coincided with the Bondi Beach anniversary gathering?",
+      "options": [
+        "Rosh Hashanah",
+        "Hanukkah",
+        "Yom Kippur",
+        "Passover"
+      ],
+      "answer": 1,
+      "explanation": "The text states the gathering took place during Hanukkah.",
+      "evidence": "The gathering took place during the Jewish festival of Hanukkah.",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-06-s89d699cd",
+      "story_id": "s89d699cd",
+      "topic": "top_headlines",
+      "question": "How many Pakistani nationals were among those killed in the Reko Diq attack?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "answer": 2,
+      "explanation": "The text says five Pakistani nationals were killed, alongside two South Africans and the Australian.",
+      "evidence": "two South Africans and five Pakistani nationals were also killed",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-06-idea",
+      "story_id": "idea",
+      "topic": "macro_markets",
+      "question": "In which situation does the overnight hedge end up costing the investor money overall?",
+      "options": [
+        "The options expire before US markets reopen",
+        "Out-of-hours prices stay calm",
+        "Overnight liquidity dries up entirely",
+        "Prices fall sharply in a thin session"
+      ],
+      "answer": 1,
+      "explanation": "If prices stay calm, the hedge's cost is paid but there is no loss for it to offset.",
+      "evidence": "If prices stay calm, the cost of the hedge, such as an option premium or financing charges, is a drag with nothing to offset it.",
+      "tests": "why",
+      "concept": {
+        "id": "hedging",
+        "label": "Hedging"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 7
+  },
+  "issues": []
+}

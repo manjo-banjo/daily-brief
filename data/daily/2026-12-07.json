@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T17:31:12+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 6,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "s885047f9",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "Downside risk to P&C reinsurance rates at 1/1 2027: RBC Capital Markets",
+      "url": "https://www.reinsurancene.ws/downside-risk-to-pc-reinsurance-rates-at-1-1-2027-rbc-capital-markets/",
+      "source": "Reinsurance News",
+      "published": "2026-12-07T16:00:00Z",
+      "headline_only": false,
+      "summary": "RBC Capital Markets said its investor meetings with global insurers in London pointed to some risk of downside to property and casualty pricing at the 1 January 2027 reinsurance renewals. Several companies discussed 1/1 property catastrophe reinsurance price reductions of 10–15%, following significant declines in 2025 and 2026, while some were more bearish at 15–20%. On casualty, the market has softened globally, although US rates have held up in the high-single-digit to low-double-digit range.",
+      "why_it_matters": "Falling reinsurance prices cut the income of reinsurers and ease costs for buyers, and the casualty middle layers, cited as $25 million to $100 million, are seen as most exposed to social inflation.",
+      "access_note": null,
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "sc0823dac",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "Lancashire now targets up to $250m of aggregate retro from debut S6 Re cat bond",
+      "url": "https://www.artemis.bm/news/lancashire-now-targets-up-to-250m-of-aggregate-retro-from-debut-s6-re-cat-bond/",
+      "source": "Artemis",
+      "published": "2026-12-07T08:30:04Z",
+      "headline_only": false,
+      "summary": "Lancashire Holdings has raised the target size of its debut catastrophe bond, S6 Re Limited (Series 2027-1), to between $225 million and $250 million of Class A notes, from an initial $175 million. The notes provide annual aggregate and weighted industry loss index trigger retrocessional protection for North America named storm, North America earthquake, Japan earthquake, Japan typhoon and European windstorm, across five annual calendar year risk periods from January 2027 to the end of December 2031. They carry an initial base expected loss of 2.41%, and price guidance for the spread has been lowered to 4.5% to 4.75% from 4.75% to 5.5%.",
+      "why_it_matters": "Investor demand allowed a lower spread on a larger deal, showing cat bond conditions favour sponsors seeking multi-year retrocession protection.",
+      "access_note": null,
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "s7b05698c",
+      "topic": "ai_markets",
+      "subtopic": "market_implications",
+      "title": "Revealed: Fractile and Wayve among Britain’s 100 fastest-growing startups",
+      "url": "https://www.cityam.com/revealed-fractile-and-wayve-among-britains-100-fastest-growing-startups/",
+      "source": "City AM",
+      "published": "2026-12-07T15:09:11Z",
+      "headline_only": false,
+      "summary": "Britain's 100 fastest-growing startups are now worth a combined £24.7bn, up from just £600m less than five and a half years ago, according to a City AM report compiled with Syndicateroom. British AI chipmaker Fractile, which is developing chips designed to challenge Nvidia's dominance of AI hardware, increased its valuation 657-fold, ahead of Oxford Quantum Circuits at 175-fold. Four firms, Wayve, Fractile, Synthesia and Open Cosmos, have valuations above £1bn, and British companies raised £2bn in venture rounds of £50m or more in the third quarter of 2026.",
+      "why_it_matters": "Venture money is shifting from consumer tech to the infrastructure underpinning AI, which is lifting UK private-market valuations and reviving a funding market that had been in a prolonged slump.",
+      "access_note": null,
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "s99b71e99",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-07T13:10:00Z",
+      "headline_only": false,
+      "summary": "OpenAI's chief scientist, Jakub Pachocki, has called for an enforced slowdown in AI development between rival labs. He says the scenario that worries him most is an arms race on AI, which could produce systems that are generally smarter than people and that people cannot really control. He argues that cooperation and coordination between companies, at home and abroad, is needed, and has a new idea for how a slowdown would be enforced.",
+      "why_it_matters": "A leading lab's top scientist backing limits on development points to possible constraints on the pace of model building, which underpins the compute spending that markets are pricing in.",
+      "access_note": null,
+      "concept": {
+        "id": "ai_and_markets",
+        "label": "How AI moves markets"
+      }
+    },
+    {
+      "id": "s25ce7a70",
+      "topic": "macro_markets",
+      "subtopic": "equities",
+      "title": "New York stock market starts trading 23 hours a day as London looks on",
+      "url": "https://www.cityam.com/new-york-stock-market-23-hour-trading/",
+      "source": "City AM",
+      "published": "2026-12-07T12:51:29Z",
+      "headline_only": false,
+      "summary": "Major US exchanges, including Nasdaq and NYSE Arca, began trading 23 hours a day, five days a week, at 9pm New York time, or 2am in London. There is a daily pause for maintenance from 8pm to 9pm in New York, or 1am to 2am London time, which is also when closing prices for the day are taken. The change means investors can trade full orders on the main US exchanges during the UK morning.",
+      "why_it_matters": "Longer US trading hours could draw liquidity away from London towards New York, and UK-based investors can now deal in US stocks during the UK morning.",
+      "access_note": "A UK retail investor can get exposure to US equities through shares held via a broker, equity ETFs, spread bets and CFDs, options and index futures.",
+      "concept": null
+    },
+    {
+      "id": "sc29f709a",
+      "topic": "macro_markets",
+      "subtopic": "commodities",
+      "title": "Natural Gas Falls as Traders Evaluate Weather Outlook",
+      "url": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-07T15:29:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s4b1dcaa9",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
+      "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-07T15:05:55Z",
+      "headline_only": false,
+      "summary": "Ukraine's President Zelenskyy met British Prime Minister Andy Burnham in London. He told Burnham that Russia 'hates' the UK. The headline says he warned of Russian attacks on European financial systems, but no further detail is given.",
+      "why_it_matters": "A warning from Kyiv about Russian threats to European financial systems, if borne out, would bear directly on banks and markets in London and across the continent.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s066d6eb0",
+      "topic": "geopolitics",
+      "subtopic": "elections",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+      "source": "BBC top stories",
+      "published": "2026-12-07T15:21:07Z",
+      "headline_only": false,
+      "summary": "Gadi Eisenkot is in talks to broaden a coalition ahead of a vote that would unseat Benjamin Netanyahu as Israel's prime minister. He has been negotiating with Netanyahu's former coalition partners for weeks. No vote date or seat numbers are given.",
+      "why_it_matters": "A change of Israeli prime minister would alter the political direction of a key Middle East government, which matters for regional risk and energy-market sentiment.",
+      "access_note": null,
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "s39ef6abe",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+      "source": "BBC top stories",
+      "published": "2026-12-07T14:50:45Z",
+      "headline_only": false,
+      "summary": "Tesla and SpaceX, both led by Elon Musk, have called off talks over a merger. A combination of the two companies would have marked one of the largest mergers in history. No further detail on the reasons or next steps is given.",
+      "why_it_matters": "A deal of this scale would have reshaped the listed and private market landscape, so its collapse removes a potential major transaction from the market.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s9933db9b",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
+      "source": "BBC World",
+      "published": "2026-12-07T11:56:44Z",
+      "headline_only": false,
+      "summary": "Trading of US shares on Wall Street has begun running for 23 hours a day. Investors in key Asian financial hubs can now more easily trade US shares during their own working day. No further detail on the rollout is given.",
+      "why_it_matters": "Longer trading hours let Asian investors react to US stocks in their own time zone, which may shift when trading activity and price moves occur.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": {
+    "id": "idea",
+    "topic": "macro_markets",
+    "title": "Hedging US share exposure during extended trading hours",
+    "based_on": "s25ce7a70",
+    "url": "https://www.cityam.com/new-york-stock-market-23-hour-trading/",
+    "source": "City AM",
+    "what_the_trade_is": "US exchanges now trade 23 hours a day, five days a week, so US share prices can move while London is open. A holder of US equities may want protection against moves that happen during the UK morning.",
+    "how_it_is_expressed": "A hedge is a position that gains when the existing holding loses, such as a short index position sized against a portfolio of US shares. It is held for the period of concern and then removed.",
+    "retail_access": "A UK retail investor could use spread bets or CFDs on US indices, or options, to take the opposite side. Spread bets and CFDs are leveraged and need margin, so losses can exceed the initial deposit, and tax treatment differs between products.",
+    "what_makes_it_work": "The hedge pays off if US share prices fall while the hedge is in place, offsetting losses on the shares held.",
+    "what_breaks_it": "If US prices rise, the hedge loses money and cancels out gains on the holding, and leveraged margin calls can add further cost.",
+    "concept": {
+      "id": "hedging",
+      "label": "Hedging"
+    },
+    "disclaimer": "An explanation of a trade in the news, not a recommendation."
+  },
+  "quiz": [
+    {
+      "id": "2026-12-07-s885047f9",
+      "story_id": "s885047f9",
+      "topic": "insurance",
+      "question": "While the global casualty market has softened, how have US casualty reinsurance rates behaved?",
+      "options": [
+        "Slid to low single digits",
+        "Fell 10–15%, in line with property",
+        "Rose above 20% on social inflation",
+        "Held in high-single to low-double digits"
+      ],
+      "answer": 3,
+      "explanation": "The text says US casualty rates have held up in the high-single to low-double-digit range despite global softening.",
+      "evidence": "US rates have held up in the high-single-digit to low-double-digit range.",
+      "tests": "fact",
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "2026-12-07-sc0823dac",
+      "story_id": "sc0823dac",
+      "topic": "insurance",
+      "question": "Lancashire raised its deal size and also lowered the spread guidance. What does that combination suggest?",
+      "options": [
+        "Sponsors had few other options available",
+        "Investors wanted the notes more than expected",
+        "Lancashire had to pay more for protection",
+        "Expected loss was cut to attract buyers"
+      ],
+      "answer": 1,
+      "explanation": "A bigger deal at a cheaper spread only works when buyers are keen, so demand was strong.",
+      "evidence": "Investor demand allowed a lower spread on a larger deal",
+      "tests": "why",
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "2026-12-07-s7b05698c",
+      "story_id": "s7b05698c",
+      "topic": "ai_markets",
+      "question": "What is driving the rise in valuations among Britain's fastest-growing private companies, and the recovery in funding?",
+      "options": [
+        "Government subsidies for quantum computing research",
+        "Investors backing AI infrastructure over consumer apps",
+        "Public listings of startups on London's main market",
+        "Investors rotating from AI hardware into consumer apps"
+      ],
+      "answer": 1,
+      "explanation": "Funding is moving toward the foundations of AI, which is lifting valuations and reviving a market that had been weak.",
+      "evidence": "Venture money is shifting from consumer tech to the infrastructure underpinning AI",
+      "tests": "why",
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "2026-12-07-s99b71e99",
+      "story_id": "s99b71e99",
+      "topic": "ai_markets",
+      "question": "Why does OpenAI's chief scientist want rival labs to enforce a slowdown?",
+      "options": [
+        "Rivalry could yield AI humans fail to govern",
+        "Compute costs may become unaffordable for labs",
+        "Regulators have already capped model sizes",
+        "Overseas labs are overtaking domestic ones"
+      ],
+      "answer": 0,
+      "explanation": "He fears a race between labs could create systems smarter than people that cannot be controlled.",
+      "evidence": "an arms race on AI, which could produce systems that are generally smarter than people and that people cannot really control",
+      "tests": "why",
+      "concept": {
+        "id": "ai_and_markets",
+        "label": "How AI moves markets"
+      }
+    },
+    {
+      "id": "2026-12-07-s25ce7a70",
+      "story_id": "s25ce7a70",
+      "topic": "macro_markets",
+      "question": "When are the daily closing prices taken under the new US exchange schedule?",
+      "options": [
+        "At midnight New York time",
+        "When trading resumes at 9pm New York",
+        "At the final London morning trade",
+        "During the nightly pause for maintenance"
+      ],
+      "answer": 3,
+      "explanation": "Closing prices are taken during the one-hour maintenance pause.",
+      "evidence": "There is a daily pause for maintenance from 8pm to 9pm in New York, or 1am to 2am London time, which is also when closing prices for the day are taken.",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-07-s4b1dcaa9",
+      "story_id": "s4b1dcaa9",
+      "topic": "geopolitics",
+      "question": "Why might Zelenskyy's warning to the British prime minister matter to people working in finance?",
+      "options": [
+        "Sanctions on Russian banks might be eased across Europe",
+        "Energy prices could fall if Russian supply resumes",
+        "Ukraine may request new loans from London lenders",
+        "Banks and markets could become targets of Russian hostility"
+      ],
+      "answer": 3,
+      "explanation": "If Russia did attack European financial systems, banks and markets in London and elsewhere would be directly exposed.",
+      "evidence": "A warning from Kyiv about Russian threats to European financial systems, if borne out, would bear directly on banks and markets in London and across the continent.",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-07-s066d6eb0",
+      "story_id": "s066d6eb0",
+      "topic": "geopolitics",
+      "question": "With whom has Gadi Eisenkot been negotiating for weeks to broaden his coalition?",
+      "options": [
+        "Netanyahu's current Likud ministers",
+        "Arab-led parties outside government",
+        "Opposition parties in the Knesset",
+        "Netanyahu's former coalition partners"
+      ],
+      "answer": 3,
+      "explanation": "The text says the talks are with Netanyahu's former coalition partners.",
+      "evidence": "He has been negotiating with Netanyahu's former coalition partners for weeks.",
+      "tests": "fact",
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "2026-12-07-s39ef6abe",
+      "story_id": "s39ef6abe",
+      "topic": "top_headlines",
+      "question": "What is the market consequence of Tesla and SpaceX ending their merger talks?",
+      "options": [
+        "Delays the deal until next year",
+        "Takes a possible giant deal off the table",
+        "Shifts the merger to another Musk company",
+        "Forces Tesla to seek capital elsewhere"
+      ],
+      "answer": 1,
+      "explanation": "The talks would have produced one of the largest mergers ever, so ending them removes that deal from the market.",
+      "evidence": "so its collapse removes a potential major transaction from the market",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-07-s9933db9b",
+      "story_id": "s9933db9b",
+      "topic": "top_headlines",
+      "question": "What does 23-hour Wall Street trading change for investors in Asian financial hubs?",
+      "options": [
+        "They face higher fees on overnight US orders",
+        "They can trade only through locally listed shares",
+        "They must still wait for the New York open",
+        "They can react to US stocks within local business hours"
+      ],
+      "answer": 3,
+      "explanation": "Longer hours let Asian investors trade US shares while they are at work rather than waiting.",
+      "evidence": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-07-idea",
+      "story_id": "idea",
+      "topic": "macro_markets",
+      "question": "When does a short index hedge on a US share portfolio pay off?",
+      "options": [
+        "Prices stay flat until the hedge closes",
+        "US shares rally during the hedging period",
+        "US shares drop during the hedging period",
+        "Margin calls arrive before the period ends"
+      ],
+      "answer": 2,
+      "explanation": "The hedge gains when prices fall, offsetting the losses on the shares held.",
+      "evidence": "The hedge pays off if US share prices fall while the hedge is in place, offsetting losses on the shares held.",
+      "tests": "why",
+      "concept": {
+        "id": "hedging",
+        "label": "Hedging"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 7
+  },
+  "issues": []
+}

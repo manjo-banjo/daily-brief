@@ -1398,6 +1398,284 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "stories": [
+        {
+          "id": "s885047f9",
+          "topic": "insurance",
+          "headline": "Downside risk to P&C reinsurance rates at 1/1 2027: RBC Capital Markets",
+          "url": "https://www.reinsurancene.ws/downside-risk-to-pc-reinsurance-rates-at-1-1-2027-rbc-capital-markets/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "sc0823dac",
+          "topic": "insurance",
+          "headline": "Lancashire now targets up to $250m of aggregate retro from debut S6 Re cat bond",
+          "url": "https://www.artemis.bm/news/lancashire-now-targets-up-to-250m-of-aggregate-retro-from-debut-s6-re-cat-bond/",
+          "source": "Artemis"
+        },
+        {
+          "id": "s7b05698c",
+          "topic": "ai_markets",
+          "headline": "Revealed: Fractile and Wayve among Britain’s 100 fastest-growing startups",
+          "url": "https://www.cityam.com/revealed-fractile-and-wayve-among-britains-100-fastest-growing-startups/",
+          "source": "City AM"
+        },
+        {
+          "id": "s99b71e99",
+          "topic": "ai_markets",
+          "headline": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+          "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "s25ce7a70",
+          "topic": "macro_markets",
+          "headline": "New York stock market starts trading 23 hours a day as London looks on",
+          "url": "https://www.cityam.com/new-york-stock-market-23-hour-trading/",
+          "source": "City AM"
+        },
+        {
+          "id": "sc29f709a",
+          "topic": "macro_markets",
+          "headline": "Natural Gas Falls as Traders Evaluate Weather Outlook",
+          "url": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s4b1dcaa9",
+          "topic": "geopolitics",
+          "headline": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
+          "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "s066d6eb0",
+          "topic": "geopolitics",
+          "headline": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s39ef6abe",
+          "topic": "top_headlines",
+          "headline": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s9933db9b",
+          "topic": "top_headlines",
+          "headline": "New 23-hour-a-day Wall Street trading kicks off",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
+          "source": "BBC World"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-07-s885047f9",
+          "story_id": "s885047f9",
+          "topic": "insurance",
+          "question": "While the global casualty market has softened, how have US casualty reinsurance rates behaved?",
+          "options": [
+            "Slid to low single digits",
+            "Fell 10–15%, in line with property",
+            "Rose above 20% on social inflation",
+            "Held in high-single to low-double digits"
+          ],
+          "answer": 3,
+          "explanation": "The text says US casualty rates have held up in the high-single to low-double-digit range despite global softening.",
+          "concept": {
+            "id": "reinsurance_renewals",
+            "label": "Reinsurance and the 1/1 renewals"
+          },
+          "headline": "Downside risk to P&C reinsurance rates at 1/1 2027: RBC Capital Markets",
+          "url": "https://www.reinsurancene.ws/downside-risk-to-pc-reinsurance-rates-at-1-1-2027-rbc-capital-markets/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-07-sc0823dac",
+          "story_id": "sc0823dac",
+          "topic": "insurance",
+          "question": "Lancashire raised its deal size and also lowered the spread guidance. What does that combination suggest?",
+          "options": [
+            "Sponsors had few other options available",
+            "Investors wanted the notes more than expected",
+            "Lancashire had to pay more for protection",
+            "Expected loss was cut to attract buyers"
+          ],
+          "answer": 1,
+          "explanation": "A bigger deal at a cheaper spread only works when buyers are keen, so demand was strong.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "Lancashire now targets up to $250m of aggregate retro from debut S6 Re cat bond",
+          "url": "https://www.artemis.bm/news/lancashire-now-targets-up-to-250m-of-aggregate-retro-from-debut-s6-re-cat-bond/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-07-s7b05698c",
+          "story_id": "s7b05698c",
+          "topic": "ai_markets",
+          "question": "What is driving the rise in valuations among Britain's fastest-growing private companies, and the recovery in funding?",
+          "options": [
+            "Government subsidies for quantum computing research",
+            "Investors backing AI infrastructure over consumer apps",
+            "Public listings of startups on London's main market",
+            "Investors rotating from AI hardware into consumer apps"
+          ],
+          "answer": 1,
+          "explanation": "Funding is moving toward the foundations of AI, which is lifting valuations and reviving a market that had been weak.",
+          "concept": {
+            "id": "chip_supply_chain",
+            "label": "The chip and compute supply chain"
+          },
+          "headline": "Revealed: Fractile and Wayve among Britain’s 100 fastest-growing startups",
+          "url": "https://www.cityam.com/revealed-fractile-and-wayve-among-britains-100-fastest-growing-startups/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-07-s99b71e99",
+          "story_id": "s99b71e99",
+          "topic": "ai_markets",
+          "question": "Why does OpenAI's chief scientist want rival labs to enforce a slowdown?",
+          "options": [
+            "Rivalry could yield AI humans fail to govern",
+            "Compute costs may become unaffordable for labs",
+            "Regulators have already capped model sizes",
+            "Overseas labs are overtaking domestic ones"
+          ],
+          "answer": 0,
+          "explanation": "He fears a race between labs could create systems smarter than people that cannot be controlled.",
+          "concept": {
+            "id": "ai_and_markets",
+            "label": "How AI moves markets"
+          },
+          "headline": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+          "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "2026-12-07-s25ce7a70",
+          "story_id": "s25ce7a70",
+          "topic": "macro_markets",
+          "question": "When are the daily closing prices taken under the new US exchange schedule?",
+          "options": [
+            "At midnight New York time",
+            "When trading resumes at 9pm New York",
+            "At the final London morning trade",
+            "During the nightly pause for maintenance"
+          ],
+          "answer": 3,
+          "explanation": "Closing prices are taken during the one-hour maintenance pause.",
+          "concept": null,
+          "headline": "New York stock market starts trading 23 hours a day as London looks on",
+          "url": "https://www.cityam.com/new-york-stock-market-23-hour-trading/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-07-s4b1dcaa9",
+          "story_id": "s4b1dcaa9",
+          "topic": "geopolitics",
+          "question": "Why might Zelenskyy's warning to the British prime minister matter to people working in finance?",
+          "options": [
+            "Sanctions on Russian banks might be eased across Europe",
+            "Energy prices could fall if Russian supply resumes",
+            "Ukraine may request new loans from London lenders",
+            "Banks and markets could become targets of Russian hostility"
+          ],
+          "answer": 3,
+          "explanation": "If Russia did attack European financial systems, banks and markets in London and elsewhere would be directly exposed.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
+          "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "2026-12-07-s066d6eb0",
+          "story_id": "s066d6eb0",
+          "topic": "geopolitics",
+          "question": "With whom has Gadi Eisenkot been negotiating for weeks to broaden his coalition?",
+          "options": [
+            "Netanyahu's current Likud ministers",
+            "Arab-led parties outside government",
+            "Opposition parties in the Knesset",
+            "Netanyahu's former coalition partners"
+          ],
+          "answer": 3,
+          "explanation": "The text says the talks are with Netanyahu's former coalition partners.",
+          "concept": {
+            "id": "geopolitics_and_markets",
+            "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+          },
+          "headline": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-07-s39ef6abe",
+          "story_id": "s39ef6abe",
+          "topic": "top_headlines",
+          "question": "What is the market consequence of Tesla and SpaceX ending their merger talks?",
+          "options": [
+            "Delays the deal until next year",
+            "Takes a possible giant deal off the table",
+            "Shifts the merger to another Musk company",
+            "Forces Tesla to seek capital elsewhere"
+          ],
+          "answer": 1,
+          "explanation": "The talks would have produced one of the largest mergers ever, so ending them removes that deal from the market.",
+          "concept": null,
+          "headline": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-07-s9933db9b",
+          "story_id": "s9933db9b",
+          "topic": "top_headlines",
+          "question": "What does 23-hour Wall Street trading change for investors in Asian financial hubs?",
+          "options": [
+            "They face higher fees on overnight US orders",
+            "They can trade only through locally listed shares",
+            "They must still wait for the New York open",
+            "They can react to US stocks within local business hours"
+          ],
+          "answer": 3,
+          "explanation": "Longer hours let Asian investors trade US shares while they are at work rather than waiting.",
+          "concept": null,
+          "headline": "New 23-hour-a-day Wall Street trading kicks off",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
+          "source": "BBC World"
+        },
+        {
+          "id": "2026-12-07-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "When does a short index hedge on a US share portfolio pay off?",
+          "options": [
+            "Prices stay flat until the hedge closes",
+            "US shares rally during the hedging period",
+            "US shares drop during the hedging period",
+            "Margin calls arrive before the period ends"
+          ],
+          "answer": 2,
+          "explanation": "The hedge gains when prices fall, offsetting the losses on the shares held.",
+          "concept": {
+            "id": "hedging",
+            "label": "Hedging"
+          },
+          "headline": "Hedging US share exposure during extended trading hours",
+          "url": "https://www.cityam.com/new-york-stock-market-23-hour-trading/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

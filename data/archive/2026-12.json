@@ -1676,6 +1676,308 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "stories": [
+        {
+          "id": "se1f63fde",
+          "topic": "insurance",
+          "headline": "AI development presents growing challenges for the cyber re/insurance market, Barclays warns",
+          "url": "https://www.reinsurancene.ws/ai-development-presents-growing-challenges-for-the-cyber-re-insurance-market-barclays-warns/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s02b19261",
+          "topic": "insurance",
+          "headline": "GIC Re targets $125m in cat bond cover for Lloyd’s syndicate",
+          "url": "https://www.commercialriskonline.com/gic-re-targets-125m-in-cat-bond-cover-for-lloyds-syndicate/",
+          "source": "Commercial Risk"
+        },
+        {
+          "id": "s0f4a5437",
+          "topic": "ai_markets",
+          "headline": "The Download: The retro tech revival and AI’s communication problem",
+          "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "sec9e0070",
+          "topic": "ai_markets",
+          "headline": "‘We are a shareholder of Nvidia, not Jensen’: Top stockpicker backs chipmaker after Huang crisis",
+          "url": "https://www.cityam.com/we-are-a-shareholder-of-nvidia-not-jensen-top-stockpicker-warns-of/",
+          "source": "City AM"
+        },
+        {
+          "id": "sca46665e",
+          "topic": "macro_markets",
+          "headline": "Mortgage lending at four-year high as borrowers rush to beat interest rate hike",
+          "url": "https://www.cityam.com/mortgage-lending-at-four-year-high-as-borrowers-rush-to-beat-interest-rate-hike/",
+          "source": "City AM"
+        },
+        {
+          "id": "s24a677b2",
+          "topic": "macro_markets",
+          "headline": "Kemi Badenoch: Fiscal rules mean I can’t cut FTSE 100 stamp duty",
+          "url": "https://www.cityam.com/kemi-badenoch-fiscal-rules-ftse-100-stamp-duty/",
+          "source": "City AM"
+        },
+        {
+          "id": "sd2e55cce",
+          "topic": "geopolitics",
+          "headline": "All eyes on Le Pen as French government triggers budget ultimatum in parliament",
+          "url": "https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "s6b61fcea",
+          "topic": "geopolitics",
+          "headline": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+          "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
+          "source": "France 24"
+        },
+        {
+          "id": "s9ee7fcb7",
+          "topic": "top_headlines",
+          "headline": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s56ea6087",
+          "topic": "top_headlines",
+          "headline": "How AfD's Ulrich Siegmund made history in Germany after election win",
+          "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o",
+          "source": "BBC top stories"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-08-se1f63fde",
+          "story_id": "se1f63fde",
+          "topic": "insurance",
+          "question": "Barclays sees the cyber market's combined operating ratio nearing a level that earlier preceded a market shift. What was that shift, and in which years?",
+          "options": [
+            "Significant repricing in 2020 and 2021",
+            "Sharp capacity withdrawal in 2022 and 2023",
+            "Major regulatory tightening in 2019 and 2020",
+            "Widespread softening of rates in 2020 and 2021"
+          ],
+          "answer": 0,
+          "explanation": "The text says a combined operating ratio near 100% came before significant repricing in 2020 and 2021.",
+          "concept": {
+            "id": "insurer_economics",
+            "label": "How insurers make money (combined ratio, investment income)"
+          },
+          "headline": "AI development presents growing challenges for the cyber re/insurance market, Barclays warns",
+          "url": "https://www.reinsurancene.ws/ai-development-presents-growing-challenges-for-the-cyber-re-insurance-market-barclays-warns/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-08-s02b19261",
+          "story_id": "s02b19261",
+          "topic": "insurance",
+          "question": "How much catastrophe bond cover is GIC Re seeking for Lloyd's Syndicate 1947?",
+          "options": [
+            "US$100m or more",
+            "US$250m or more",
+            "US$125m or more",
+            "US$150m or more"
+          ],
+          "answer": 2,
+          "explanation": "The item states GIC Re wants US$125m or more of cat bond protection for the syndicate.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "GIC Re targets $125m in cat bond cover for Lloyd’s syndicate",
+          "url": "https://www.commercialriskonline.com/gic-re-targets-125m-in-cat-bond-cover-for-lloyds-syndicate/",
+          "source": "Commercial Risk"
+        },
+        {
+          "id": "2026-12-08-s0f4a5437",
+          "story_id": "s0f4a5437",
+          "topic": "ai_markets",
+          "question": "What made official messaging on the AI cryptography breakthroughs confusing?",
+          "options": [
+            "Banks reported live attacks on encrypted payment systems",
+            "The NSA downplayed the risk yet urged swift upgrades",
+            "Researchers published no details of the breakthroughs",
+            "The NSA confirmed that cryptocurrencies were already compromised"
+          ],
+          "answer": 1,
+          "explanation": "The NSA said there was no immediate risk but still advised an immediate move to stronger encryption, which sent mixed signals.",
+          "concept": {
+            "id": "ai_and_markets",
+            "label": "How AI moves markets"
+          },
+          "headline": "The Download: The retro tech revival and AI’s communication problem",
+          "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "2026-12-08-sec9e0070",
+          "story_id": "sec9e0070",
+          "topic": "ai_markets",
+          "question": "Which argument did Yiu give for staying invested in Nvidia?",
+          "options": [
+            "Shares look cheap relative to expected earnings",
+            "Export control scrutiny of Huang has now ended",
+            "The delayed SEC filing was a purely technical matter",
+            "Software holdings such as Adobe offer better upside"
+          ],
+          "answer": 0,
+          "explanation": "Yiu pointed to a low valuation against forward earnings as the reason to keep holding the stock.",
+          "concept": {
+            "id": "ai_and_markets",
+            "label": "How AI moves markets"
+          },
+          "headline": "‘We are a shareholder of Nvidia, not Jensen’: Top stockpicker backs chipmaker after Huang crisis",
+          "url": "https://www.cityam.com/we-are-a-shareholder-of-nvidia-not-jensen-top-stockpicker-warns-of/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-08-sca46665e",
+          "story_id": "sca46665e",
+          "topic": "macro_markets",
+          "question": "By how much did UK mortgage lending rise in the third quarter?",
+          "options": [
+            "4.1 per cent",
+            "6.1 per cent",
+            "5.1 per cent",
+            "3.8 per cent"
+          ],
+          "answer": 2,
+          "explanation": "The Bank of England data show lending up 5.1 per cent to £81.2bn.",
+          "concept": {
+            "id": "central_bank_policy",
+            "label": "Central bank policy"
+          },
+          "headline": "Mortgage lending at four-year high as borrowers rush to beat interest rate hike",
+          "url": "https://www.cityam.com/mortgage-lending-at-four-year-high-as-borrowers-rush-to-beat-interest-rate-hike/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-08-s24a677b2",
+          "story_id": "s24a677b2",
+          "topic": "macro_markets",
+          "question": "Why can't Badenoch extend the stamp duty break to the FTSE 100 for now?",
+          "options": [
+            "Those shares supply most of the duty receipts",
+            "A cut would mainly benefit overseas investors",
+            "Fund managers lobbied to keep the charge on large caps",
+            "The levy raises little revenue from FTSE 100 trading"
+          ],
+          "answer": 0,
+          "explanation": "FTSE 100 shares bring in most of the stamp duty revenue, so exempting them would need large offsetting savings.",
+          "concept": {
+            "id": "retail_instruments",
+            "label": "Instruments a UK retail investor can use (leverage, margin, tax)"
+          },
+          "headline": "Kemi Badenoch: Fiscal rules mean I can’t cut FTSE 100 stamp duty",
+          "url": "https://www.cityam.com/kemi-badenoch-fiscal-rules-ftse-100-stamp-duty/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-08-sd2e55cce",
+          "story_id": "sd2e55cce",
+          "topic": "geopolitics",
+          "question": "Why does Lecornu's survival largely rest with the National Rally?",
+          "options": [
+            "It drafted the €43 billion savings plan",
+            "Its abstention could defeat a no-confidence motion",
+            "It controls whether Article 49.3 can be used",
+            "It has pledged to back France Unbowed's motion"
+          ],
+          "answer": 1,
+          "explanation": "The National Rally has hinted it could spare the government, which would decide whether the censure vote succeeds.",
+          "concept": {
+            "id": "geopolitics_and_markets",
+            "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+          },
+          "headline": "All eyes on Le Pen as French government triggers budget ultimatum in parliament",
+          "url": "https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-08-s6b61fcea",
+          "story_id": "s6b61fcea",
+          "topic": "geopolitics",
+          "question": "What did Trump make his threat to cut aid to Kyiv conditional on?",
+          "options": [
+            "Zelensky skipping a summit with Europeans",
+            "Russian strikes hitting Ukraine's energy grid",
+            "Congress failing to avert a shutdown",
+            "Kyiv rejecting a ceasefire proposal"
+          ],
+          "answer": 2,
+          "explanation": "Trump tied Ukraine's aid to whether Congress heads off a US government shutdown by Friday.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+          "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
+          "source": "France 24"
+        },
+        {
+          "id": "2026-12-08-s9ee7fcb7",
+          "story_id": "s9ee7fcb7",
+          "topic": "top_headlines",
+          "question": "How has Germany's chancellor characterised the AfD's takeover in Saxony-Anhalt?",
+          "options": [
+            "As a profound turning-point",
+            "As a failure of coalition talks",
+            "As a purely regional development",
+            "As a short-lived protest vote"
+          ],
+          "answer": 0,
+          "explanation": "The chancellor called the far-right win a profound turning-point.",
+          "concept": null,
+          "headline": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-08-s56ea6087",
+          "story_id": "s56ea6087",
+          "topic": "top_headlines",
+          "question": "What was Ulrich Siegmund's previous job?",
+          "options": [
+            "Car showroom salesman",
+            "Insurance broker",
+            "Air freshener salesman",
+            "Estate agent"
+          ],
+          "answer": 2,
+          "explanation": "The item says Siegmund used to sell air fresheners.",
+          "concept": null,
+          "headline": "How AfD's Ulrich Siegmund made history in Germany after election win",
+          "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-08-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "What is the cost of fixing a mortgage early as protection?",
+          "options": [
+            "Losing gilt exposure when yields rise",
+            "Being unable to gain from lower rates",
+            "Paying margin that can exceed the initial deposit",
+            "Higher payments if the Bank raises rates again"
+          ],
+          "answer": 1,
+          "explanation": "Fixing locks in today's rate, so the borrower cannot benefit if rates later fall.",
+          "concept": {
+            "id": "hedging",
+            "label": "Hedging"
+          },
+          "headline": "Hedging mortgage-rate risk with a fixed-rate deal",
+          "url": "https://www.cityam.com/mortgage-lending-at-four-year-high-as-borrowers-rush-to-beat-interest-rate-hike/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

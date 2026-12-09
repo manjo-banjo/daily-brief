@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T19:25:49+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 7,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "sc267cf93",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "Demex reports growing demand for SCS agg reinsurance among US insurers",
+      "url": "https://www.reinsurancene.ws/demex-reports-growing-demand-for-scs-agg-reinsurance-among-us-insurers/",
+      "source": "Reinsurance News",
+      "published": "2026-12-09T17:00:58Z",
+      "headline_only": false,
+      "summary": "Seven in ten US insurers are considering additional reinsurance protection against severe convective storm (SCS) losses, with annual aggregate cover emerging as an option for their next renewal. The research from Demex surveyed National Association of Mutual Insurance Companies members in August 2026, covering insurers in 47 of the 50 US states with USD $7.9 billion in direct written premium. Almost half said attachment points on their catastrophe reinsurance programmes had risen by more than 50% over the previous three years, and 70% are likely to assess annual aggregate protection for working-layer SCS losses at their next renewal.",
+      "why_it_matters": "Rising attachment points leave insurers retaining more catastrophe losses, which pushes demand towards aggregate covers and shapes what reinsurers are asked to write at renewal.",
+      "access_note": null,
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "s6825a7de",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "Cat bond market has demonstrated “robust liquidity” over past 30 years: Plenum’s Grieger",
+      "url": "https://www.artemis.bm/news/cat-bond-market-has-demonstrated-robust-liquidity-over-past-30-years-plenums-grieger/",
+      "source": "Artemis",
+      "published": "2026-12-09T14:00:51Z",
+      "headline_only": false,
+      "summary": "Daniel Grieger of Plenum Investments says the catastrophe bond market has shown robust liquidity over the past 30 years. In a recent paper, he attributes this to the buy-and-hold nature of the asset class and the structure of the underlying reinsurance model, which focuses on probabilities of occurrence and expected loss severity rather than tradable news flow. The investor base has widened since the late 1990s, when hedge funds and a small number of large opportunistic investors dominated, and the market kept expanding after the premium cycle entered a soft phase following 2013.",
+      "why_it_matters": "Evidence of liquidity through stress and soft markets supports the case for cat bonds as a durable source of reinsurance capital alongside traditional reinsurers.",
+      "access_note": null,
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "sdf960ef5",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+      "source": "CNBC technology",
+      "published": "2026-12-09T17:40:51Z",
+      "headline_only": false,
+      "summary": "Google is launching Gemini AI \"minis\" agents that act as virtual co-workers. They work across Microsoft 365 and Slack. Google will support models from OpenAI and Anthropic alongside its own models.",
+      "why_it_matters": "Supporting rival models and working inside Microsoft 365 and Slack suggests Google is competing for AI agents on workplace reach rather than on its own models alone.",
+      "access_note": null,
+      "concept": {
+        "id": "agents",
+        "label": "Agents"
+      }
+    },
+    {
+      "id": "s5781026f",
+      "topic": "ai_markets",
+      "subtopic": "market_implications",
+      "title": "$8.8bn legal AI platform Legora quietly prepares for mega IPO",
+      "url": "https://www.cityam.com/8-8bn-legal-ai-platform-legora-quietly-prepares-for-mega-ipo/",
+      "source": "City AM",
+      "published": "2026-12-09T16:16:11Z",
+      "headline_only": false,
+      "summary": "Legora, the Stockholm-based legal AI platform valued at $8.8bn (£6.74bn), is quietly preparing for a possible stock market flotation. It is hiring a New York-based head of corporate legal to build disclosure controls and earnings processes, \"as we prepare to operate as a public company\", and last month appointed Erika Fisher as its first chief legal officer. Legora says it does not comment on IPO speculation and that it is too soon to say when it might list, while PitchBook puts annual recurring revenue above $200m and gives a 90 per cent IPO exit probability.",
+      "why_it_matters": "A listing would give public investors direct exposure to AI applications for professional services, with its valuation tested against revenue of more than $200m.",
+      "access_note": null,
+      "concept": {
+        "id": "ai_lab_economics",
+        "label": "How AI labs make money"
+      }
+    },
+    {
+      "id": "s6602629b",
+      "topic": "macro_markets",
+      "subtopic": "central_banks",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "source": "Federal Reserve press releases",
+      "published": "2026-12-09T19:00:00Z",
+      "headline_only": false,
+      "summary": "The Federal Reserve Board and Federal Open Market Committee have released economic projections from the December 8-9 FOMC meeting. The supplied text gives no figures for growth, inflation, unemployment or interest rates. The detail of the projections is not stated.",
+      "why_it_matters": "Fed projections guide expectations for US interest rates, which feed into global bond yields, the dollar and equity valuations that affect UK investors' portfolios.",
+      "access_note": "UK retail investors can get exposure to US rate expectations through bond ETFs, FX, futures, options, spread bets and CFDs, or gilts and other bonds held directly.",
+      "concept": {
+        "id": "central_bank_policy",
+        "label": "Central bank policy"
+      }
+    },
+    {
+      "id": "s73639220",
+      "topic": "macro_markets",
+      "subtopic": "equities",
+      "title": "Latest FTSE 100 exit lays bare the crisis facing London’s public markets",
+      "url": "https://www.cityam.com/latest-ftse-100-exit-lays-bare-the-crisis-facing-londons-public-markets/",
+      "source": "City AM",
+      "published": "2026-12-09T12:39:42Z",
+      "headline_only": false,
+      "summary": "Melrose Industries received a £8.8bn conditional bid from a consortium backed by Advent International and Bain Capital, at 705p per share. The offer is only a three per cent premium to where the shares traded as recently as February, and the stock closed at 537.4p yesterday before rising by over a fifth to just over 658p in late-morning trading. The Melrose board said it \"would be minded to recommend unanimously\" the offer, with terms to be formalised once due diligence is done, and the deal would end a 14-year spell on the FTSE 100.",
+      "why_it_matters": "Another FTSE 100 departure, following Compass's plan to leave London for New York, adds to worries about the shrinking London market, while bid premiums can lift individual share prices sharply.",
+      "access_note": "UK retail investors can get exposure to UK-listed shares through shares held directly, FTSE 100 index funds and ETFs, options, spread bets and CFDs.",
+      "concept": {
+        "id": "retail_instruments",
+        "label": "Instruments a UK retail investor can use (leverage, margin, tax)"
+      }
+    },
+    {
+      "id": "sc40f1adf",
+      "topic": "geopolitics",
+      "subtopic": "elections",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+      "source": "BBC top stories",
+      "published": "2026-12-09T18:53:01Z",
+      "headline_only": false,
+      "summary": "Israel's opposition leader, Eisenkot, has expanded his coalition after agreeing a deal with an ultra-Orthodox party. He needs a simple majority in a confidence vote to succeed Prime Minister Benjamin Netanyahu. The vote is currently scheduled for Thursday.",
+      "why_it_matters": "A change of prime minister in Israel would reshape the government that sets policy on regional security, which feeds into Middle East risk pricing.",
+      "access_note": null,
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "sbd6b70d8",
+      "topic": "geopolitics",
+      "subtopic": "us_china",
+      "title": "EU moves to loosen China’s grip on its supply chains",
+      "url": "https://www.politico.eu/article/eu-trade-diversify-supply-chains-loosen-china-grip/",
+      "source": "Politico Europe",
+      "published": "2026-12-09T13:49:45Z",
+      "headline_only": false,
+      "summary": "The European Union unveiled new trade defences on Wednesday to reduce its reliance on critical foreign suppliers and to hit back at countries that weaponise its economic dependencies. The DiversifyEU proposal would let the Commission act where a supply chain is more than 50% dependent on a single source, or is projected to reach that level within three years, using tools from tariffs and safeguards to stockpiling and joint purchasing. A second initiative, ReadyEU, would make it easier to retaliate against economic coercion, and the European Parliament and the Council of the EU will scrutinise both in a process running into 2027.",
+      "why_it_matters": "Chinese exports to the EU rose 25% in November, and the bloc is building tools to counter dependence, which could mean tariffs and supply-chain costs for European firms.",
+      "access_note": null,
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "s95f3f347",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "source": "Guardian world",
+      "published": "2026-12-09T19:00:14Z",
+      "headline_only": false,
+      "summary": "The Houthis have hit Saudi Arabia's Kingdom Tower in Riyadh, one of the city's most distinctive skyscrapers. Thirteen people were injured when a projectile launched by the Iran-aligned Yemeni group struck the tower, Saudi Arabia's civil defence authority said in the early hours of Wednesday. It is the second strike on a skyscraper in the Saudi capital in a week.",
+      "why_it_matters": "Repeated Houthi strikes on prominent buildings in the Saudi capital raise the security risk for Riyadh and the wider region.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s7c8ddb9e",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
+      "source": "BBC top stories",
+      "published": "2026-12-09T15:45:58Z",
+      "headline_only": false,
+      "summary": "Germany's far-right AfD has won a vote to take control of Saxony-Anhalt, an eastern state. Opponents have accused Chancellor Friedrich Merz of a failure of leadership over the outcome. No further detail is given on what happens next.",
+      "why_it_matters": "A far-right party taking control of a German state puts political pressure on Merz and tests his leadership.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": {
+    "id": "idea",
+    "topic": "macro_markets",
+    "title": "Takeover target share price versus offer price gap",
+    "based_on": "s73639220",
+    "url": "https://www.cityam.com/latest-ftse-100-exit-lays-bare-the-crisis-facing-londons-public-markets/",
+    "source": "City AM",
+    "what_the_trade_is": "Melrose shares trade at just over 658p against a 705p conditional offer, after closing at 537.4p the previous day. The view is that the deal is likely to complete, so the gap between market price and offer price could narrow.",
+    "how_it_is_expressed": "This is an outright long position in the target's shares, held for the gap between the trading price and the offer price. The return is the difference between the purchase price and the final offer price.",
+    "retail_access": "A UK retail investor could hold the shares directly, or use spread bets or CFDs, which add leverage and margin requirements that magnify losses as well as gains. Shares held in an ISA are free of UK capital gains tax, and spread bets are treated differently for tax from CFDs.",
+    "what_makes_it_work": "The due diligence is completed, terms are formalised and the offer goes through at around 705p per share.",
+    "what_breaks_it": "The bid is withdrawn or not formalised, as it is only conditional, which could send the shares back toward pre-bid levels.",
+    "concept": {
+      "id": "relative_value",
+      "label": "Relative-value spreads"
+    },
+    "disclaimer": "An explanation of a trade in the news, not a recommendation."
+  },
+  "quiz": [
+    {
+      "id": "2026-12-09-sc267cf93",
+      "story_id": "sc267cf93",
+      "topic": "insurance",
+      "question": "Why are US insurers looking at annual aggregate cover for severe convective storm losses?",
+      "options": [
+        "Their direct written premium has fallen sharply",
+        "Regulators now require aggregate protection for storms",
+        "They retain more losses as attachment points climb",
+        "Reinsurers have cut prices on working-layer cover"
+      ],
+      "answer": 2,
+      "explanation": "Higher attachment points mean insurers bear more of the losses themselves, which pushes them toward aggregate protection.",
+      "evidence": "Almost half said attachment points on their catastrophe reinsurance programmes had risen by more than 50% over the previous three years",
+      "tests": "why",
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "2026-12-09-s6825a7de",
+      "story_id": "s6825a7de",
+      "topic": "insurance",
+      "question": "According to Grieger, what helps explain the cat bond market's liquidity over 30 years?",
+      "options": [
+        "Buy-and-hold investors and a probability-based model",
+        "Hard market pricing that lasted after 2013",
+        "Frequent trading driven by daily news flow",
+        "Dominance of hedge funds and opportunistic investors"
+      ],
+      "answer": 0,
+      "explanation": "He credits buy-and-hold holders and a model built on occurrence probabilities and expected loss, not news-driven trading.",
+      "evidence": "he attributes this to the buy-and-hold nature of the asset class and the structure of the underlying reinsurance model",
+      "tests": "why",
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "2026-12-09-sdf960ef5",
+      "story_id": "sdf960ef5",
+      "topic": "ai_markets",
+      "question": "What does Google's Gemini minis plan suggest about its competitive approach to AI agents?",
+      "options": [
+        "It competes on workplace reach, not only its models",
+        "It is avoiding rivals' software platforms",
+        "It is focusing on consumer rather than office use",
+        "It is limiting agents to its own models"
+      ],
+      "answer": 0,
+      "explanation": "Working inside Microsoft 365 and Slack and supporting rival models shows Google is competing on where agents operate.",
+      "evidence": "Google is competing for AI agents on workplace reach rather than on its own models alone.",
+      "tests": "why",
+      "concept": {
+        "id": "agents",
+        "label": "Agents"
+      }
+    },
+    {
+      "id": "2026-12-09-s5781026f",
+      "story_id": "s5781026f",
+      "topic": "ai_markets",
+      "question": "What is Legora doing that points to a possible flotation?",
+      "options": [
+        "Acquiring a listed legal software company",
+        "Raising a new private round at a higher valuation",
+        "Confirming a listing date with its bankers",
+        "Hiring a head of corporate legal for disclosure controls"
+      ],
+      "answer": 3,
+      "explanation": "The hire is aimed at building the processes needed to operate as a public company.",
+      "evidence": "It is hiring a New York-based head of corporate legal to build disclosure controls and earnings processes",
+      "tests": "fact",
+      "concept": {
+        "id": "ai_lab_economics",
+        "label": "How AI labs make money"
+      }
+    },
+    {
+      "id": "2026-12-09-s6602629b",
+      "story_id": "s6602629b",
+      "topic": "macro_markets",
+      "question": "Why might a UK investor with no US holdings still care about the Fed's projections?",
+      "options": [
+        "They publish the exact inflation figures for 2027",
+        "They determine the Bank of England's next move",
+        "US rate outlook spills into other markets' pricing",
+        "They fix the dollar's value against sterling"
+      ],
+      "answer": 2,
+      "explanation": "Expectations for US rates carry over into bond yields, the dollar and equity valuations worldwide, so they reach UK portfolios too.",
+      "evidence": "Fed projections guide expectations for US interest rates, which feed into global bond yields, the dollar and equity valuations that affect UK investors' portfolios.",
+      "tests": "why",
+      "concept": {
+        "id": "central_bank_policy",
+        "label": "Central bank policy"
+      }
+    },
+    {
+      "id": "2026-12-09-s73639220",
+      "story_id": "s73639220",
+      "topic": "macro_markets",
+      "question": "Why is the Melrose bid notable despite a share price jump of over a fifth?",
+      "options": [
+        "The board has rejected it unanimously",
+        "Its premium is only three per cent to February levels",
+        "It comes from a rival listed industrial group",
+        "It values the firm below its book value"
+      ],
+      "answer": 1,
+      "explanation": "The shares had fallen well below February levels, so the 705p offer is only slightly above where they traded then.",
+      "evidence": "The offer is only a three per cent premium to where the shares traded as recently as February",
+      "tests": "why",
+      "concept": {
+        "id": "retail_instruments",
+        "label": "Instruments a UK retail investor can use (leverage, margin, tax)"
+      }
+    },
+    {
+      "id": "2026-12-09-sc40f1adf",
+      "story_id": "sc40f1adf",
+      "topic": "geopolitics",
+      "question": "Why does the deal with the ultra-Orthodox party matter for Eisenkot's bid?",
+      "options": [
+        "It pushes the vote to a later date",
+        "It brings him closer to the votes required",
+        "It lets him bypass a parliamentary vote",
+        "It forces Netanyahu to step down immediately"
+      ],
+      "answer": 1,
+      "explanation": "Eisenkot must win a majority in a confidence vote, and a bigger coalition moves him nearer to that majority.",
+      "evidence": "He needs a simple majority in a confidence vote to succeed Prime Minister Benjamin Netanyahu.",
+      "tests": "why",
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "2026-12-09-sbd6b70d8",
+      "story_id": "sbd6b70d8",
+      "topic": "geopolitics",
+      "question": "What would allow the Commission to act under the DiversifyEU proposal?",
+      "options": [
+        "A stockpile falling below a set threshold",
+        "Any retaliation against economic coercion",
+        "A supply chain over 50% reliant on one source",
+        "Chinese exports rising more than 25% in a month"
+      ],
+      "answer": 2,
+      "explanation": "The trigger is heavy dependence on a single source, now or projected within three years.",
+      "evidence": "where a supply chain is more than 50% dependent on a single source, or is projected to reach that level within three years",
+      "tests": "why",
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "2026-12-09-s95f3f347",
+      "story_id": "s95f3f347",
+      "topic": "top_headlines",
+      "question": "What makes the Kingdom Tower strike part of a pattern?",
+      "options": [
+        "It caused the highest casualties of the conflict",
+        "It is the first Houthi attack on Saudi territory",
+        "It followed an attack on a Saudi oil facility",
+        "It is the second skyscraper strike in Riyadh in a week"
+      ],
+      "answer": 3,
+      "explanation": "The item says this was the second skyscraper hit in Riyadh within a week.",
+      "evidence": "It is the second strike on a skyscraper in the Saudi capital in a week.",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-09-s7c8ddb9e",
+      "story_id": "s7c8ddb9e",
+      "topic": "top_headlines",
+      "question": "Why is Merz facing pressure after the Saxony-Anhalt vote?",
+      "options": [
+        "Opponents blame his leadership for the AfD's win",
+        "He lost a confidence vote in parliament",
+        "His party formed a coalition with the AfD",
+        "He called the state vote himself"
+      ],
+      "answer": 0,
+      "explanation": "Critics hold him responsible for the outcome, which tests his leadership.",
+      "evidence": "Opponents have accused Chancellor Friedrich Merz of a failure of leadership over the outcome.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-09-idea",
+      "story_id": "idea",
+      "topic": "macro_markets",
+      "question": "What would most likely push Melrose shares back toward their pre-bid price?",
+      "options": [
+        "The bidder walking away from the offer",
+        "Shareholders approving the 705p offer price",
+        "Due diligence finishing with terms agreed",
+        "Margin requirements rising for leveraged holders"
+      ],
+      "answer": 0,
+      "explanation": "The offer is only conditional, so if the bidder drops it, the premium built into the share price disappears.",
+      "evidence": "The bid is withdrawn or not formalised, as it is only conditional, which could send the shares back toward pre-bid levels.",
+      "tests": "why",
+      "concept": {
+        "id": "relative_value",
+        "label": "Relative-value spreads"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 8
+  },
+  "issues": []
+}

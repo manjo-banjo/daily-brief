@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T21:20:11+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 4,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "s3c66559d",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "RiverStone International builds on 2026 legacy momentum with another LPT agreement",
+      "url": "https://www.reinsurancene.ws/riverstone-international-builds-on-2026-legacy-momentum-with-another-lpt-agreement/",
+      "source": "Reinsurance News",
+      "published": "2026-12-10T17:00:39Z",
+      "headline_only": false,
+      "summary": "The Bermuda-based entity of legacy insurance specialist RiverStone International has signed a further loss portfolio transfer (LPT) agreement. It involves a diversified US portfolio with reserves exceeding $125 million. Earlier deals this year include a $1.6 billion LPT with QBE Insurance Group, a roughly $400 million LPT with SiriusPoint and a roughly $325 million LPT with Clear Spring Property and Casualty Company.",
+      "why_it_matters": "Steady LPT deals show insurers and reinsurers are passing old liabilities to run-off specialists, and RiverStone is raising capital, including a $400 million RT1 issue, to take on more.",
+      "access_note": null,
+      "concept": {
+        "id": "capital_rules",
+        "label": "Capital rules"
+      }
+    },
+    {
+      "id": "s0ac55ec1",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "Lancashire prices debut S6 Re cat bond, secures upsized $250m of aggregate retro",
+      "url": "https://www.artemis.bm/news/lancashire-prices-debut-s6-re-cat-bond-secures-upsized-250m-of-aggregate-retro/",
+      "source": "Artemis",
+      "published": "2026-12-10T08:00:18Z",
+      "headline_only": false,
+      "summary": "Lancashire Holdings has priced its debut catastrophe bond, the S6 Re Limited Series 2027-1, securing an upsized $250 million of multi-year collateralised aggregate peak peril retrocession. The initial target was $175 million, and the single tranche of Class A notes carries an initial base expected loss of 2.41%. Pricing landed at the low end of the revised range, at an initial risk interest spread of 4.5%, against first guidance of 4.75% to 5.5%.",
+      "why_it_matters": "Strong investor demand let Lancashire raise its cover by 43% at a tighter spread than first offered, giving it five years of aggregate protection from January 2027 to December 2031.",
+      "access_note": null,
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "sb3ecc40d",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-10T13:10:00Z",
+      "headline_only": false,
+      "summary": "The AI Futures Project released \"AI 2027\" in April 2025, a report that tried to predict in extreme detail how AI might develop. Its lead author is a former OpenAI researcher who had previously anticipated the rise of chatbots and AI agents before ChatGPT existed. The report makes specific predictions about AI capabilities in coding, bioweapons and robotics, and ends with two scenarios: a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence ends all human life.",
+      "why_it_matters": "A widely read forecast is now being checked against what has actually happened, which shows how far its predictions about AI capabilities have held up.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s55818196",
+      "topic": "ai_markets",
+      "subtopic": "market_implications",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T13:00:00Z",
+      "headline_only": false,
+      "summary": "Conduct, a company founded by Palantir alumni, has reached a $1.35B valuation. Its valuation has jumped 4.5-fold in less than six months. Investors are doubling down on AI-driven software modernization for enterprises.",
+      "why_it_matters": "Rapid valuation gains for a young firm show investor money moving towards AI tools for modernising enterprise software, an area where coding tools may fall short.",
+      "access_note": null,
+      "concept": {
+        "id": "ai_and_markets",
+        "label": "How AI moves markets"
+      }
+    },
+    {
+      "id": "s57dfa2d1",
+      "topic": "macro_markets",
+      "subtopic": "central_banks",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "Federal Reserve press releases",
+      "published": "2026-12-09T19:00:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sdb8ccc4c",
+      "topic": "macro_markets",
+      "subtopic": "equities",
+      "title": "Wall Street Fears Markets’ Rally Will Be Collateral Damage in Fed Inflation Fight",
+      "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-10T21:00:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s821e95e4",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Zelenskyy on losing faith in Trump, arguing with Kushner and resisting Putin",
+      "url": "https://www.politico.eu/article/zelenskyy-trump-kushner-putin-relations/",
+      "source": "Politico Europe",
+      "published": "2026-12-10T21:02:50Z",
+      "headline_only": false,
+      "summary": "Ukrainian President Volodymyr Zelenskyy told POLITICO in Helsinki that he is losing faith in US President Donald Trump but still sees America as an institutional ally. He said Ukraine faces the winter more vulnerable than ever, without critical air defence systems and interceptors, as Russian forces hit cities with missiles and drones. He argued that peace envoys Jared Kushner and Steve Witkoff have got it wrong with Vladimir Putin, urged tougher sanctions on Russia, and said no peace deal can ignore Kyiv's interests.",
+      "why_it_matters": "Strained Kyiv-Washington relations and depleted air defences raise doubts over the path to a Russia-Ukraine settlement and the strength of Western pressure on Moscow.",
+      "access_note": null,
+      "concept": {
+        "id": "sanctions",
+        "label": "How sanctions work"
+      }
+    },
+    {
+      "id": "s77eeea6e",
+      "topic": "geopolitics",
+      "subtopic": "elections",
+      "title": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
+      "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
+      "source": "France 24",
+      "published": "2026-12-10T20:54:44Z",
+      "headline_only": false,
+      "summary": "Israeli lawmakers voted on Thursday to approve the government of former general Gadi Eisenkot, making him the country's next prime minister. He replaces veteran leader Benjamin Netanyahu. The vote was 58 in favour and 50 against, with 12 lawmakers abstaining or absent, and Eisenkot has promised to heal Israel's internal divisions and rehabilitate its international image.",
+      "why_it_matters": "A change of prime minister in Israel after a long-serving leader could shift the country's regional and international posture, a key variable for Middle East risk pricing.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s7e0a6b7d",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
+      "source": "BBC top stories",
+      "published": "2026-12-10T21:05:53Z",
+      "headline_only": false,
+      "summary": "The buyer of the dress Princess Diana wore in 1994 has been revealed. The dress is known as her 'revenge dress' and was sold for $5.8m. The buyer plans to display it as part of an exhibit in Paris next summer.",
+      "why_it_matters": "The price shows how much value royal memorabilia can hold at auction, and the planned Paris exhibit will put the dress in front of the public.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sc1799e60",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+      "source": "BBC World",
+      "published": "2026-12-10T10:10:25Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": null,
+  "quiz": [
+    {
+      "id": "2026-12-10-s3c66559d",
+      "story_id": "s3c66559d",
+      "topic": "insurance",
+      "question": "What is RiverStone's repeated LPT business a sign of in the insurance market?",
+      "options": [
+        "Carriers are shrinking their new underwriting books",
+        "Carriers are moving old claims into cat bonds",
+        "Carriers are offloading old claims to run-off specialists",
+        "Carriers are buying back reserves from specialists"
+      ],
+      "answer": 2,
+      "explanation": "Each LPT moves legacy liabilities from the original insurer to a run-off specialist like RiverStone.",
+      "evidence": "Steady LPT deals show insurers and reinsurers are passing old liabilities to run-off specialists",
+      "tests": "why",
+      "concept": {
+        "id": "capital_rules",
+        "label": "Capital rules"
+      }
+    },
+    {
+      "id": "2026-12-10-s0ac55ec1",
+      "story_id": "s0ac55ec1",
+      "topic": "insurance",
+      "question": "What does the final pricing of Lancashire's S6 Re deal suggest about investor appetite?",
+      "options": [
+        "Demand was flat, so the size was cut",
+        "Demand was strong enough to tighten pricing",
+        "Demand was mixed, so the loss was raised",
+        "Demand was weak, so the spread was widened"
+      ],
+      "answer": 1,
+      "explanation": "The deal was upsized and priced at the low end of guidance, so investors wanted it.",
+      "evidence": "Strong investor demand let Lancashire raise its cover by 43% at a tighter spread than first offered",
+      "tests": "why",
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "2026-12-10-sb3ecc40d",
+      "story_id": "sb3ecc40d",
+      "topic": "ai_markets",
+      "question": "Why is the lead author's track record cited when describing the \"AI 2027\" report?",
+      "options": [
+        "He built the first large language model at OpenAI",
+        "He foresaw chatbots and agents before ChatGPT existed",
+        "He predicted earlier AI timelines that proved too slow",
+        "He led a government review of AI bioweapon risks"
+      ],
+      "answer": 1,
+      "explanation": "His earlier forecasts of chatbots and agents, made before ChatGPT, give weight to the new predictions.",
+      "evidence": "a former OpenAI researcher who had previously anticipated the rise of chatbots and AI agents before ChatGPT existed",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-10-s55818196",
+      "story_id": "s55818196",
+      "topic": "ai_markets",
+      "question": "Why are investors backing Conduct at a sharply higher valuation?",
+      "options": [
+        "They want exposure to defence data analytics",
+        "They expect coding tools to replace its product",
+        "They see demand for modernising enterprise software",
+        "They value its founders' prior exit proceeds"
+      ],
+      "answer": 2,
+      "explanation": "The valuation jump reflects investor interest in AI tools for modernising enterprise software.",
+      "evidence": "Investors are doubling down on AI-driven software modernization for enterprises.",
+      "tests": "why",
+      "concept": {
+        "id": "ai_and_markets",
+        "label": "How AI moves markets"
+      }
+    },
+    {
+      "id": "2026-12-10-s821e95e4",
+      "story_id": "s821e95e4",
+      "topic": "geopolitics",
+      "question": "What makes Ukraine's position going into winter especially precarious, according to Zelenskyy?",
+      "options": [
+        "It cannot afford to keep producing its own drones",
+        "It has lost the support of every Western institution",
+        "It lacks the interceptors needed to stop Russian strikes",
+        "It has run out of troops to hold frontline cities"
+      ],
+      "answer": 2,
+      "explanation": "Zelenskyy said Ukraine is without critical air defence and interceptors while Russia hits cities with missiles and drones.",
+      "evidence": "Ukraine faces the winter more vulnerable than ever, without critical air defence systems and interceptors",
+      "tests": "why",
+      "concept": {
+        "id": "sanctions",
+        "label": "How sanctions work"
+      }
+    },
+    {
+      "id": "2026-12-10-s77eeea6e",
+      "story_id": "s77eeea6e",
+      "topic": "geopolitics",
+      "question": "How many lawmakers voted in favour of Eisenkot's government?",
+      "options": [
+        "12",
+        "50",
+        "58",
+        "62"
+      ],
+      "answer": 2,
+      "explanation": "The text gives 58 votes in favour.",
+      "evidence": "The vote was 58 in favour and 50 against, with 12 lawmakers abstaining or absent",
+      "tests": "fact",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-10-s7e0a6b7d",
+      "story_id": "s7e0a6b7d",
+      "topic": "top_headlines",
+      "question": "What does the buyer plan to do with Princess Diana's dress?",
+      "options": [
+        "Resell it at a later auction",
+        "Keep it in a private collection",
+        "Lend it to a London museum next spring",
+        "Show it in a Paris exhibit next summer"
+      ],
+      "answer": 3,
+      "explanation": "The item says the dress will be displayed in a Paris exhibit next summer.",
+      "evidence": "The buyer plans to display it as part of an exhibit in Paris next summer.",
+      "tests": "fact",
+      "concept": null
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 6
+  },
+  "issues": []
+}

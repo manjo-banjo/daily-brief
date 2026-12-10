@@ -2280,6 +2280,224 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "stories": [
+        {
+          "id": "s3c66559d",
+          "topic": "insurance",
+          "headline": "RiverStone International builds on 2026 legacy momentum with another LPT agreement",
+          "url": "https://www.reinsurancene.ws/riverstone-international-builds-on-2026-legacy-momentum-with-another-lpt-agreement/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s0ac55ec1",
+          "topic": "insurance",
+          "headline": "Lancashire prices debut S6 Re cat bond, secures upsized $250m of aggregate retro",
+          "url": "https://www.artemis.bm/news/lancashire-prices-debut-s6-re-cat-bond-secures-upsized-250m-of-aggregate-retro/",
+          "source": "Artemis"
+        },
+        {
+          "id": "sb3ecc40d",
+          "topic": "ai_markets",
+          "headline": "The Download: An AI doomsday forecast and the end of gas stations",
+          "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "s55818196",
+          "topic": "ai_markets",
+          "headline": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "s57dfa2d1",
+          "topic": "macro_markets",
+          "headline": "Federal Reserve issues FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "source": "Federal Reserve press releases"
+        },
+        {
+          "id": "sdb8ccc4c",
+          "topic": "macro_markets",
+          "headline": "Wall Street Fears Markets’ Rally Will Be Collateral Damage in Fed Inflation Fight",
+          "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s821e95e4",
+          "topic": "geopolitics",
+          "headline": "Zelenskyy on losing faith in Trump, arguing with Kushner and resisting Putin",
+          "url": "https://www.politico.eu/article/zelenskyy-trump-kushner-putin-relations/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "s77eeea6e",
+          "topic": "geopolitics",
+          "headline": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
+          "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
+          "source": "France 24"
+        },
+        {
+          "id": "s7e0a6b7d",
+          "topic": "top_headlines",
+          "headline": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "sc1799e60",
+          "topic": "top_headlines",
+          "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+          "source": "BBC World"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-10-s3c66559d",
+          "story_id": "s3c66559d",
+          "topic": "insurance",
+          "question": "What is RiverStone's repeated LPT business a sign of in the insurance market?",
+          "options": [
+            "Carriers are shrinking their new underwriting books",
+            "Carriers are moving old claims into cat bonds",
+            "Carriers are offloading old claims to run-off specialists",
+            "Carriers are buying back reserves from specialists"
+          ],
+          "answer": 2,
+          "explanation": "Each LPT moves legacy liabilities from the original insurer to a run-off specialist like RiverStone.",
+          "concept": {
+            "id": "capital_rules",
+            "label": "Capital rules"
+          },
+          "headline": "RiverStone International builds on 2026 legacy momentum with another LPT agreement",
+          "url": "https://www.reinsurancene.ws/riverstone-international-builds-on-2026-legacy-momentum-with-another-lpt-agreement/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-10-s0ac55ec1",
+          "story_id": "s0ac55ec1",
+          "topic": "insurance",
+          "question": "What does the final pricing of Lancashire's S6 Re deal suggest about investor appetite?",
+          "options": [
+            "Demand was flat, so the size was cut",
+            "Demand was strong enough to tighten pricing",
+            "Demand was mixed, so the loss was raised",
+            "Demand was weak, so the spread was widened"
+          ],
+          "answer": 1,
+          "explanation": "The deal was upsized and priced at the low end of guidance, so investors wanted it.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "Lancashire prices debut S6 Re cat bond, secures upsized $250m of aggregate retro",
+          "url": "https://www.artemis.bm/news/lancashire-prices-debut-s6-re-cat-bond-secures-upsized-250m-of-aggregate-retro/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-10-sb3ecc40d",
+          "story_id": "sb3ecc40d",
+          "topic": "ai_markets",
+          "question": "Why is the lead author's track record cited when describing the \"AI 2027\" report?",
+          "options": [
+            "He built the first large language model at OpenAI",
+            "He foresaw chatbots and agents before ChatGPT existed",
+            "He predicted earlier AI timelines that proved too slow",
+            "He led a government review of AI bioweapon risks"
+          ],
+          "answer": 1,
+          "explanation": "His earlier forecasts of chatbots and agents, made before ChatGPT, give weight to the new predictions.",
+          "concept": null,
+          "headline": "The Download: An AI doomsday forecast and the end of gas stations",
+          "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "2026-12-10-s55818196",
+          "story_id": "s55818196",
+          "topic": "ai_markets",
+          "question": "Why are investors backing Conduct at a sharply higher valuation?",
+          "options": [
+            "They want exposure to defence data analytics",
+            "They expect coding tools to replace its product",
+            "They see demand for modernising enterprise software",
+            "They value its founders' prior exit proceeds"
+          ],
+          "answer": 2,
+          "explanation": "The valuation jump reflects investor interest in AI tools for modernising enterprise software.",
+          "concept": {
+            "id": "ai_and_markets",
+            "label": "How AI moves markets"
+          },
+          "headline": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "2026-12-10-s821e95e4",
+          "story_id": "s821e95e4",
+          "topic": "geopolitics",
+          "question": "What makes Ukraine's position going into winter especially precarious, according to Zelenskyy?",
+          "options": [
+            "It cannot afford to keep producing its own drones",
+            "It has lost the support of every Western institution",
+            "It lacks the interceptors needed to stop Russian strikes",
+            "It has run out of troops to hold frontline cities"
+          ],
+          "answer": 2,
+          "explanation": "Zelenskyy said Ukraine is without critical air defence and interceptors while Russia hits cities with missiles and drones.",
+          "concept": {
+            "id": "sanctions",
+            "label": "How sanctions work"
+          },
+          "headline": "Zelenskyy on losing faith in Trump, arguing with Kushner and resisting Putin",
+          "url": "https://www.politico.eu/article/zelenskyy-trump-kushner-putin-relations/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-10-s77eeea6e",
+          "story_id": "s77eeea6e",
+          "topic": "geopolitics",
+          "question": "How many lawmakers voted in favour of Eisenkot's government?",
+          "options": [
+            "12",
+            "50",
+            "58",
+            "62"
+          ],
+          "answer": 2,
+          "explanation": "The text gives 58 votes in favour.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
+          "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
+          "source": "France 24"
+        },
+        {
+          "id": "2026-12-10-s7e0a6b7d",
+          "story_id": "s7e0a6b7d",
+          "topic": "top_headlines",
+          "question": "What does the buyer plan to do with Princess Diana's dress?",
+          "options": [
+            "Resell it at a later auction",
+            "Keep it in a private collection",
+            "Lend it to a London museum next spring",
+            "Show it in a Paris exhibit next summer"
+          ],
+          "answer": 3,
+          "explanation": "The item says the dress will be displayed in a Paris exhibit next summer.",
+          "concept": null,
+          "headline": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
+          "source": "BBC top stories"
+        }
+      ]
     }
   ]
 }

@@ -2498,6 +2498,287 @@
           "source": "BBC top stories"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "stories": [
+        {
+          "id": "s1dffab94",
+          "topic": "insurance",
+          "headline": "Shanghai cross-border reinsurance pilot a credit positive for Chinese Non-Life insurers: AM Best",
+          "url": "https://www.reinsurancene.ws/shanghai-cross-border-reinsurance-pilot-a-credit-positive-for-chinese-non-life-insurers-am-best/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s54a424b2",
+          "topic": "insurance",
+          "headline": "Pelagos Insurance Capital targets $100m Herbie Re 2027-1 catastrophe bond",
+          "url": "https://www.artemis.bm/news/pelagos-insurance-capital-targets-100m-herbie-re-2027-1-catastrophe-bond/",
+          "source": "Artemis"
+        },
+        {
+          "id": "sdbbffcf1",
+          "topic": "ai_markets",
+          "headline": "Deepseek eyes $250bn IPO amid AI price war",
+          "url": "https://www.cityam.com/deepseek-eyes-250bn-ipo-amid-ai-price-war/",
+          "source": "City AM"
+        },
+        {
+          "id": "sc1d9bcc7",
+          "topic": "ai_markets",
+          "headline": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+          "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "s72b6c49d",
+          "topic": "macro_markets",
+          "headline": "FTSE 100 heads back down to earth",
+          "url": "https://www.cityam.com/ftse-100-heads-back-down-to-earth/",
+          "source": "City AM"
+        },
+        {
+          "id": "sd9e57a19",
+          "topic": "macro_markets",
+          "headline": "Treasury Yields Bounce Back Up as Stocks Recover",
+          "url": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s0bf65047",
+          "topic": "geopolitics",
+          "headline": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "sc3ebe088",
+          "topic": "geopolitics",
+          "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s1dad2ce8",
+          "topic": "top_headlines",
+          "headline": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+          "source": "Guardian world"
+        },
+        {
+          "id": "s710fecff",
+          "topic": "top_headlines",
+          "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
+          "source": "BBC top stories"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-11-s1dffab94",
+          "story_id": "s1dffab94",
+          "topic": "insurance",
+          "question": "Why does AM Best see the Shanghai pilot as positive for the credit of the four Chinese non-life insurers?",
+          "options": [
+            "It raises their domestic premium income quotas",
+            "It lets them invest premium income abroad",
+            "It removes overseas liabilities from balance sheets",
+            "It cuts their reinsurance costs with London"
+          ],
+          "answer": 1,
+          "explanation": "The pilot lets insurers invest cross-border premium income overseas, which widens diversification and supports their business profiles.",
+          "concept": {
+            "id": "reinsurance_renewals",
+            "label": "Reinsurance and the 1/1 renewals"
+          },
+          "headline": "Shanghai cross-border reinsurance pilot a credit positive for Chinese Non-Life insurers: AM Best",
+          "url": "https://www.reinsurancene.ws/shanghai-cross-border-reinsurance-pilot-a-credit-positive-for-chinese-non-life-insurers-am-best/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-11-s54a424b2",
+          "story_id": "s54a424b2",
+          "topic": "insurance",
+          "question": "Why is the new Herbie Re deal described as adding to existing capital-markets cover rather than replacing it?",
+          "options": [
+            "Existing bonds remain in force, with only part maturing soon",
+            "The rebrand cancelled the earlier bonds' protection",
+            "All earlier Herbie Re bonds have already matured",
+            "The new notes cover different perils than the old ones"
+          ],
+          "answer": 0,
+          "explanation": "Most of the existing $770 million stays in force and only $80 million matures in January, so the new bond adds to the total.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "Pelagos Insurance Capital targets $100m Herbie Re 2027-1 catastrophe bond",
+          "url": "https://www.artemis.bm/news/pelagos-insurance-capital-targets-100m-herbie-re-2027-1-catastrophe-bond/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-11-sdbbffcf1",
+          "story_id": "sdbbffcf1",
+          "topic": "ai_markets",
+          "question": "What valuation is Deepseek reportedly aiming for in its Shanghai listing?",
+          "options": [
+            "$193bn",
+            "$90bn",
+            "$250bn",
+            "$100bn"
+          ],
+          "answer": 2,
+          "explanation": "The report says a listing could value Deepseek at $250bn, up from $90bn in October.",
+          "concept": {
+            "id": "ai_lab_economics",
+            "label": "How AI labs make money"
+          },
+          "headline": "Deepseek eyes $250bn IPO amid AI price war",
+          "url": "https://www.cityam.com/deepseek-eyes-250bn-ipo-amid-ai-price-war/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-11-sc1d9bcc7",
+          "story_id": "sc1d9bcc7",
+          "topic": "ai_markets",
+          "question": "What is Nvidia's plan to combat chip diversion built around?",
+          "options": [
+            "Licensing chip designs to Chinese partners",
+            "Cutting production of its most advanced chips",
+            "Selling systems only to approved resellers",
+            "Keeping ownership of its systems and tracking them"
+          ],
+          "answer": 3,
+          "explanation": "Nvidia would keep ownership of its AI systems and track them rather than sell them outright.",
+          "concept": {
+            "id": "chip_supply_chain",
+            "label": "The chip and compute supply chain"
+          },
+          "headline": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+          "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "2026-12-11-s72b6c49d",
+          "story_id": "s72b6c49d",
+          "topic": "macro_markets",
+          "question": "Which factor is flagged as a possible source of relief, rather than pressure, for the UK?",
+          "options": [
+            "Flat October growth",
+            "A Bank of England rate rise",
+            "Falling oil prices",
+            "Gains in financial stocks"
+          ],
+          "answer": 2,
+          "explanation": "Flat growth and a possible rate rise add pressure, while falling oil offers relief.",
+          "concept": {
+            "id": "central_bank_policy",
+            "label": "Central bank policy"
+          },
+          "headline": "FTSE 100 heads back down to earth",
+          "url": "https://www.cityam.com/ftse-100-heads-back-down-to-earth/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-11-s0bf65047",
+          "story_id": "s0bf65047",
+          "topic": "geopolitics",
+          "question": "If the holiday pauses in fighting actually hold, what would that most plausibly suggest?",
+          "options": [
+            "Broader negotiations might be able to progress",
+            "Western allies have halted all military assistance",
+            "Ukraine has agreed to give up contested territory",
+            "Russia has lost its ability to continue offensives"
+          ],
+          "answer": 0,
+          "explanation": "A short truce that holds would be an early signal that larger talks between the two sides could advance.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "2026-12-11-sc3ebe088",
+          "story_id": "sc3ebe088",
+          "topic": "geopolitics",
+          "question": "Why do the day's casualties and commander deaths weigh on ceasefire hopes?",
+          "options": [
+            "They show the front line has gone quiet",
+            "They show Russia is running out of arms",
+            "They show the fighting remains intense",
+            "They show Ukraine is ready to negotiate"
+          ],
+          "answer": 2,
+          "explanation": "Continued heavy losses suggest the war is not winding down, which undermines hopes of a pause.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-11-s1dad2ce8",
+          "story_id": "s1dad2ce8",
+          "topic": "top_headlines",
+          "question": "Who gave the initial statement about multiple victims of the Milwaukee shooting?",
+          "options": [
+            "A Da'wa Center official",
+            "The Milwaukee police chief",
+            "A spokesperson for the city's mayor",
+            "The mayor himself"
+          ],
+          "answer": 2,
+          "explanation": "Jeff Fleming, the mayor's spokesperson, said there appeared to be multiple victims.",
+          "concept": null,
+          "headline": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-11-s710fecff",
+          "story_id": "s710fecff",
+          "topic": "top_headlines",
+          "question": "What does the Kyiv car bomb attack suggest about security in the capital?",
+          "options": [
+            "Security has improved since earlier attacks",
+            "A serious security breach occurred",
+            "Civilian sites are the main targets",
+            "Air defences failed against missiles"
+          ],
+          "answer": 1,
+          "explanation": "A targeted killing of senior military figures in the capital suggests a serious breach of security.",
+          "concept": null,
+          "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-11-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "What could cause the suggested UK equity hedge to lose money?",
+          "options": [
+            "The Bank of England raising rates sharply",
+            "Weak UK economic data being released",
+            "The FTSE 100 rising on easing inflation worries",
+            "Spread bet gains becoming taxable"
+          ],
+          "answer": 2,
+          "explanation": "The hedge gains only if the index falls, so a rise, such as from falling oil easing inflation worries, makes it lose.",
+          "concept": {
+            "id": "hedging",
+            "label": "Hedging"
+          },
+          "headline": "Hedging a UK equity portfolio ahead of a rate decision",
+          "url": "https://www.cityam.com/ftse-100-heads-back-down-to-earth/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

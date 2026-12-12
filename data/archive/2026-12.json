@@ -2779,6 +2779,299 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "stories": [
+        {
+          "id": "s551fa692",
+          "topic": "insurance",
+          "headline": "Gallagher acquires retail insurance broker Robins Row",
+          "url": "https://www.reinsurancene.ws/gallagher-acquires-retail-insurance-broker-robins-row/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "sf576a101",
+          "topic": "insurance",
+          "headline": "Hiscox targets its largest cat bond sponsorship yet, with $425m Ocelot Re 2027-1",
+          "url": "https://www.artemis.bm/news/hiscox-targets-its-largest-cat-bond-sponsorship-yet-with-425m-ocelot-re-2027-1/",
+          "source": "Artemis"
+        },
+        {
+          "id": "s77fc56c4",
+          "topic": "ai_markets",
+          "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "s5ec19087",
+          "topic": "ai_markets",
+          "headline": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+          "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "se282887f",
+          "topic": "macro_markets",
+          "headline": "Tech sell-off deepens as Wall Street sheds $1.9 trillion amid AI jitters",
+          "url": "https://www.cityam.com/tech-sell-off-deepens-as-wall-street-sheds-1-9-trillion-amid-ai-jitters/",
+          "source": "City AM"
+        },
+        {
+          "id": "s28d027b7",
+          "topic": "macro_markets",
+          "headline": "Belgium's prime minister resigns after failed budget negotiations",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "se3a360be",
+          "topic": "geopolitics",
+          "headline": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+          "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
+          "source": "France 24"
+        },
+        {
+          "id": "sa1e479f7",
+          "topic": "geopolitics",
+          "headline": "Le Pen doesn’t want to speak English. Will she have a choice?",
+          "url": "https://www.politico.eu/article/former-diplomats-split-over-le-pens-vow-to-shun-english/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "sd36c4955",
+          "topic": "top_headlines",
+          "headline": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "sb340fc25",
+          "topic": "top_headlines",
+          "headline": "Huge blast at Serbian explosives factory kills at least 11 people",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "source": "Guardian world"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-12-s551fa692",
+          "story_id": "s551fa692",
+          "topic": "insurance",
+          "question": "What makes Robins Row a natural fit for Gallagher's existing business?",
+          "options": [
+            "Its risk team brings new expertise in agriculture claims",
+            "Its three offices fill a gap in Gallagher's southern coverage",
+            "Its rural insurance work matches a Gallagher specialist practice",
+            "Its 7,000 clients are mostly commercial and corporate accounts"
+          ],
+          "answer": 2,
+          "explanation": "Robins Row's agriculture and rural business overlaps with an area where Gallagher already has a specialist practice.",
+          "concept": null,
+          "headline": "Gallagher acquires retail insurance broker Robins Row",
+          "url": "https://www.reinsurancene.ws/gallagher-acquires-retail-insurance-broker-robins-row/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-12-sf576a101",
+          "story_id": "sf576a101",
+          "topic": "insurance",
+          "question": "What is the likely reason Hiscox is sponsoring the Ocelot Re 2027-1 cat bond?",
+          "options": [
+            "To move Lloyd's syndicate risk onto a traditional reinsurer",
+            "To replace and expand cover from a maturing bond",
+            "To cut cover after the 2023-1 bond was fully paid out",
+            "To exit US and Canada earthquake exposure entirely"
+          ],
+          "answer": 1,
+          "explanation": "The earlier 2023-1 bond matures at year end, and the new larger deal replaces and enlarges that cover through capital markets.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "Hiscox targets its largest cat bond sponsorship yet, with $425m Ocelot Re 2027-1",
+          "url": "https://www.artemis.bm/news/hiscox-targets-its-largest-cat-bond-sponsorship-yet-with-425m-ocelot-re-2027-1/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-12-s77fc56c4",
+          "story_id": "s77fc56c4",
+          "topic": "ai_markets",
+          "question": "Why are former safety staff from the AI labs turning to lawmakers?",
+          "options": [
+            "They think the labs lack funding to pursue safety research",
+            "They think investors are pressing the labs to slow down",
+            "They think regulators abroad already restrict the labs' models",
+            "They think competition inside the labs weakened safety work"
+          ],
+          "answer": 3,
+          "explanation": "They argue that competitive pressure inside the labs has undermined safety efforts, so they seek outside legislation.",
+          "concept": null,
+          "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "2026-12-12-s5ec19087",
+          "story_id": "s5ec19087",
+          "topic": "ai_markets",
+          "question": "What did Lord Hall say about the BBC's position?",
+          "options": [
+            "Its funding is already secure",
+            "Its levy plan has broad support",
+            "Its enemies are very strong",
+            "Its critics have largely gone quiet"
+          ],
+          "answer": 2,
+          "explanation": "Lord Hall said the BBC's enemies are 'very strong' while backing a household levy.",
+          "concept": null,
+          "headline": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+          "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-12-se282887f",
+          "story_id": "se282887f",
+          "topic": "macro_markets",
+          "question": "What is behind the pressure on AI-linked shares in this story?",
+          "options": [
+            "Cheaper credit fuelled fears of overbuilt AI capacity",
+            "Pricier credit after a rate hike squeezes AI financing",
+            "Easing Iran tensions pushed investors out of AI shares",
+            "Falling oil prices cut earnings forecasts for chipmakers"
+          ],
+          "answer": 1,
+          "explanation": "The Fed's rate rise made borrowing more expensive, which strains the financing of AI projects and hits heavily weighted tech shares.",
+          "concept": {
+            "id": "central_bank_policy",
+            "label": "Central bank policy"
+          },
+          "headline": "Tech sell-off deepens as Wall Street sheds $1.9 trillion amid AI jitters",
+          "url": "https://www.cityam.com/tech-sell-off-deepens-as-wall-street-sheds-1-9-trillion-amid-ai-jitters/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-12-s28d027b7",
+          "story_id": "s28d027b7",
+          "topic": "macro_markets",
+          "question": "What led to Belgian prime minister Bart De Wever's resignation?",
+          "options": [
+            "A breakdown in talks with the EU",
+            "A defeat in a confidence vote",
+            "Months of failed budget negotiations",
+            "A coalition partner's withdrawal over pensions"
+          ],
+          "answer": 2,
+          "explanation": "The text says he quit after budget negotiations failed over months.",
+          "concept": {
+            "id": "relative_value",
+            "label": "Relative-value spreads"
+          },
+          "headline": "Belgium's prime minister resigns after failed budget negotiations",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-12-se3a360be",
+          "story_id": "se3a360be",
+          "topic": "geopolitics",
+          "question": "In the phone call after the bus strikes, what did Trump say he urged Zelensky to do?",
+          "options": [
+            "Halt strikes on Russian civilian targets",
+            "Meet Putin in a neutral third country",
+            "Accept a ceasefire along current front lines",
+            "Visit the Russian capital to negotiate peace"
+          ],
+          "answer": 3,
+          "explanation": "Trump said he pressed Zelensky to go to Moscow for peace talks.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+          "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
+          "source": "France 24"
+        },
+        {
+          "id": "2026-12-12-sa1e479f7",
+          "story_id": "sa1e479f7",
+          "topic": "geopolitics",
+          "question": "Why might Le Pen's lack of English matter if she became president?",
+          "options": [
+            "Her prime minister would handle all EU meetings",
+            "Informal bargaining at summits often happens in English",
+            "French would be barred from official EU sessions",
+            "Formal European Council talks are not interpreted"
+          ],
+          "answer": 1,
+          "explanation": "Formal sessions are interpreted, but corridor discussions where much negotiating happens favour English.",
+          "concept": {
+            "id": "institutions",
+            "label": "The main institutions (EU, NATO, G7, UN)"
+          },
+          "headline": "Le Pen doesn’t want to speak English. Will she have a choice?",
+          "url": "https://www.politico.eu/article/former-diplomats-split-over-le-pens-vow-to-shun-english/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-12-sd36c4955",
+          "story_id": "sd36c4955",
+          "topic": "top_headlines",
+          "question": "How long is the national mourning declared after the Barič blast?",
+          "options": [
+            "Three days",
+            "One week",
+            "One day",
+            "Five days"
+          ],
+          "answer": 0,
+          "explanation": "The text states three days of national mourning were declared.",
+          "concept": null,
+          "headline": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-12-sb340fc25",
+          "story_id": "sb340fc25",
+          "topic": "top_headlines",
+          "question": "Why does this blast pose a wider danger than a typical factory accident?",
+          "options": [
+            "Shock waves damaged power lines across Belgrade",
+            "Residents live right beside explosives manufacturing sites",
+            "Night shifts left few workers trained for emergencies",
+            "Toxic chemicals leaked into nearby water supplies"
+          ],
+          "answer": 1,
+          "explanation": "The explosion tore through homes near the plant, showing that people living close to explosives production are exposed to serious risk.",
+          "concept": null,
+          "headline": "Huge blast at Serbian explosives factory kills at least 11 people",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-12-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "What happens to the hedge if markets rebound instead of falling?",
+          "options": [
+            "It breaks even once the portfolio recovers",
+            "It loses money through premiums or short losses",
+            "It still gains because volatility rises",
+            "It is cancelled without any cost to the holder"
+          ],
+          "answer": 1,
+          "explanation": "A rebound means the offsetting position loses value, through option premium paid or losses on the short position.",
+          "concept": {
+            "id": "hedging",
+            "label": "Hedging"
+          },
+          "headline": "Hedging a tech-heavy portfolio against further equity falls",
+          "url": "https://www.cityam.com/tech-sell-off-deepens-as-wall-street-sheds-1-9-trillion-amid-ai-jitters/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

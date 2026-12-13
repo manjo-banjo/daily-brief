@@ -3072,6 +3072,246 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "stories": [
+        {
+          "id": "s009ee34a",
+          "topic": "ai_markets",
+          "headline": "Claude users’ biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "s643ec165",
+          "topic": "ai_markets",
+          "headline": "Is sport’s bubble about to burst? Why 2027 could be a defining year",
+          "url": "https://www.cityam.com/is-sports-bubble-about-to-burst-why-2027-could-be-a-defining-year/",
+          "source": "City AM"
+        },
+        {
+          "id": "s68e1f125",
+          "topic": "macro_markets",
+          "headline": "Bank of England expected to raise interest rates for second month in row",
+          "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+          "source": "Guardian UK"
+        },
+        {
+          "id": "se0096b52",
+          "topic": "macro_markets",
+          "headline": "Astrazeneca closes in on $10bn pharma swoop",
+          "url": "https://www.cityam.com/astrazeneca-closes-in-on-10bn-pharma-swoop/",
+          "source": "City AM"
+        },
+        {
+          "id": "s4e07d6ec",
+          "topic": "geopolitics",
+          "headline": "Burnham says he will try to confront Putin over video call at G20",
+          "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "sa170b1f8",
+          "topic": "geopolitics",
+          "headline": "Le Pen pushes for further delay to EU budget talks",
+          "url": "https://www.politico.eu/article/marine-le-pen-delay-eu-budget/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "s2742eb14",
+          "topic": "top_headlines",
+          "headline": "Serbia begins three days of mourning after deadly blast at explosives factory",
+          "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+          "source": "Guardian world"
+        },
+        {
+          "id": "s25bb5341",
+          "topic": "top_headlines",
+          "headline": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "source": "Guardian world"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-13-s009ee34a",
+          "story_id": "s009ee34a",
+          "topic": "ai_markets",
+          "question": "What would a lab most plausibly do with survey results on what users want from it?",
+          "options": [
+            "Use them to set its share price targets",
+            "Use them to decide which users to remove",
+            "Use them to replace its regulatory filings",
+            "Use them to shape product and business positioning"
+          ],
+          "answer": 3,
+          "explanation": "The item says knowing user priorities at this scale can shape how the lab positions its products and business.",
+          "concept": {
+            "id": "ai_lab_economics",
+            "label": "How AI labs make money"
+          },
+          "headline": "Claude users’ biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "2026-12-13-s643ec165",
+          "story_id": "s643ec165",
+          "topic": "ai_markets",
+          "question": "Which finding about English football clubs supports the claim that sport's business model is under pressure?",
+          "options": [
+            "94 per cent were sold to new owners despite £9bn revenue",
+            "94 per cent missed wage targets despite about £9bn revenue",
+            "94 per cent cut ticket prices despite about £9bn revenue",
+            "94 per cent made pre-tax losses despite about £9bn revenue"
+          ],
+          "answer": 3,
+          "explanation": "Nearly all clubs lost money before tax even though total revenue was around £9bn.",
+          "concept": null,
+          "headline": "Is sport’s bubble about to burst? Why 2027 could be a defining year",
+          "url": "https://www.cityam.com/is-sports-bubble-about-to-burst-why-2027-could-be-a-defining-year/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-13-s68e1f125",
+          "story_id": "s68e1f125",
+          "topic": "macro_markets",
+          "question": "What is the main worry behind the expected Bank of England rate rise?",
+          "options": [
+            "Gilt auctions failing to attract enough buyers",
+            "Inflation from the Middle East war becoming entrenched",
+            "Sterling weakening sharply against the dollar",
+            "A fall in UK household savings levels"
+          ],
+          "answer": 1,
+          "explanation": "The Bank is worried that war-driven inflation could become entrenched, so it is raising rates.",
+          "concept": {
+            "id": "central_bank_policy",
+            "label": "Central bank policy"
+          },
+          "headline": "Bank of England expected to raise interest rates for second month in row",
+          "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+          "source": "Guardian UK"
+        },
+        {
+          "id": "2026-12-13-se0096b52",
+          "story_id": "se0096b52",
+          "topic": "macro_markets",
+          "question": "What was the October offer for Rhythm Pharmaceuticals per share in cash?",
+          "options": [
+            "$134",
+            "$114",
+            "$100",
+            "$124"
+          ],
+          "answer": 3,
+          "explanation": "The October offer was $124 per share in cash, plus $10 tied to milestones.",
+          "concept": null,
+          "headline": "Astrazeneca closes in on $10bn pharma swoop",
+          "url": "https://www.cityam.com/astrazeneca-closes-in-on-10bn-pharma-swoop/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-13-s4e07d6ec",
+          "story_id": "s4e07d6ec",
+          "topic": "geopolitics",
+          "question": "Why does Burnham say he would stay in a meeting that Putin joins virtually?",
+          "options": [
+            "Leaving would breach the summit's host rules set by Trump",
+            "Remaining is needed to secure Zelenskyy an invitation",
+            "Walking out would be a mere gesture; he wants to challenge him",
+            "Staying keeps Lavrov from speaking for Russia in person"
+          ],
+          "answer": 2,
+          "explanation": "He sees walking out as a mere gesture and prefers to confront Putin directly.",
+          "concept": {
+            "id": "institutions",
+            "label": "The main institutions (EU, NATO, G7, UN)"
+          },
+          "headline": "Burnham says he will try to confront Putin over video call at G20",
+          "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-13-sa170b1f8",
+          "story_id": "sa170b1f8",
+          "topic": "geopolitics",
+          "question": "Why might a budget agreement reached by Macron now be at risk of being undone later?",
+          "options": [
+            "Le Pen could contest it if she wins power",
+            "Poland could demand a new vote on the terms",
+            "Spain's acting government may withdraw its support",
+            "Italy's coming election could change its position"
+          ],
+          "answer": 0,
+          "explanation": "Le Pen has said she would challenge any deal if she is elected, so a deal signed by Macron might not last.",
+          "concept": {
+            "id": "institutions",
+            "label": "The main institutions (EU, NATO, G7, UN)"
+          },
+          "headline": "Le Pen pushes for further delay to EU budget talks",
+          "url": "https://www.politico.eu/article/marine-le-pen-delay-eu-budget/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-13-s2742eb14",
+          "story_id": "s2742eb14",
+          "topic": "top_headlines",
+          "question": "How many people did the Serbian factory blast kill?",
+          "options": [
+            "1,800",
+            "13",
+            "18",
+            "11"
+          ],
+          "answer": 1,
+          "explanation": "The text states 13 people were killed.",
+          "concept": null,
+          "headline": "Serbia begins three days of mourning after deadly blast at explosives factory",
+          "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-13-s25bb5341",
+          "story_id": "s25bb5341",
+          "topic": "top_headlines",
+          "question": "What limits what the G20 summit is likely to achieve on the economy?",
+          "options": [
+            "No concrete trade deals and a likely Democrat Congress",
+            "A ban on discussing Ukraine at the meetings",
+            "Putin's absence and a boycott by about 35 countries",
+            "Disputes over the Mar-a-Lago dinner guest list"
+          ],
+          "answer": 0,
+          "explanation": "The lack of trade deals and a possible Democrat-controlled Congress limit what the summit can deliver.",
+          "concept": null,
+          "headline": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-13-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "What would work against the short-dated gilt yield position?",
+          "options": [
+            "Fading inflation pressure or weaker growth",
+            "A sharper rise in energy bills",
+            "Signals of a longer period of high rates",
+            "Another rate rise beyond expectations"
+          ],
+          "answer": 0,
+          "explanation": "If inflation eases or growth weakens, the Bank may stop raising rates and yields could fall, hurting the position.",
+          "concept": {
+            "id": "bond_prices_yields",
+            "label": "Bond prices versus yields"
+          },
+          "headline": "Rate-rise expectations: a short-dated gilt yield view",
+          "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+          "source": "Guardian UK"
+        }
+      ]
     }
   ]
 }

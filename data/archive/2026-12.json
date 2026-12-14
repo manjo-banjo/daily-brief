@@ -3312,6 +3312,284 @@
           "source": "Guardian UK"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "stories": [
+        {
+          "id": "s3d065e26",
+          "topic": "insurance",
+          "headline": "Zurich reveals executive leadership structure for Global Specialty business",
+          "url": "https://www.reinsurancene.ws/zurich-reveals-executive-leadership-structure-for-global-specialty-business/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s9f526254",
+          "topic": "insurance",
+          "headline": "Future-proofing ILS – Creating opportunities through market cycles: Artemis London 2026 video",
+          "url": "https://www.artemis.bm/news/future-proofing-ils-creating-opportunities-through-market-cycles-artemis-london-2026-video/",
+          "source": "Artemis"
+        },
+        {
+          "id": "sae8e2a59",
+          "topic": "ai_markets",
+          "headline": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+          "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "s367b9708",
+          "topic": "ai_markets",
+          "headline": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "sce1069fa",
+          "topic": "macro_markets",
+          "headline": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+          "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s1f01c8bc",
+          "topic": "macro_markets",
+          "headline": "Bank of England set to hike interest rates in knife-edge vote",
+          "url": "https://www.cityam.com/bank-of-england-set-to-hike-interest-rates-in-knife-edge-vote/",
+          "source": "City AM"
+        },
+        {
+          "id": "s763f2926",
+          "topic": "geopolitics",
+          "headline": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+          "source": "Guardian world"
+        },
+        {
+          "id": "s9ee422fc",
+          "topic": "geopolitics",
+          "headline": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+          "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+          "source": "Guardian UK"
+        },
+        {
+          "id": "s16223b00",
+          "topic": "top_headlines",
+          "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+          "source": "BBC World"
+        },
+        {
+          "id": "se2c1099c",
+          "topic": "top_headlines",
+          "headline": "At least 13 killed in armed attack in Colombia, president says",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
+          "source": "BBC World"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-14-s3d065e26",
+          "story_id": "s3d065e26",
+          "topic": "insurance",
+          "question": "Ten Global Heads of Underwriting in the new Global Specialty structure will report to which executive?",
+          "options": [
+            "Vinicio Cellerini",
+            "Paul Bantick",
+            "Troy Dehmann",
+            "Kristof Terryn"
+          ],
+          "answer": 1,
+          "explanation": "The text says the ten Global Heads of Underwriting report to Paul Bantick, the Chief Underwriting Officer.",
+          "concept": null,
+          "headline": "Zurich reveals executive leadership structure for Global Specialty business",
+          "url": "https://www.reinsurancene.ws/zurich-reveals-executive-leadership-structure-for-global-specialty-business/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-14-s9f526254",
+          "story_id": "s9f526254",
+          "topic": "insurance",
+          "question": "Panellists said ILS managers should be careful about when and how much capital they raise. What reasoning links that advice to the softening market?",
+          "options": [
+            "Investors would demand higher fees on every new fund raised",
+            "Regulators would cap fund sizes once prices fall below set levels",
+            "Too much new money would erode the discipline that keeps returns steady",
+            "Falling prices would make older funds impossible to sell on"
+          ],
+          "answer": 2,
+          "explanation": "With pricing easing and capital growing, adding too much capital would weaken the discipline and terms that protect returns.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "Future-proofing ILS – Creating opportunities through market cycles: Artemis London 2026 video",
+          "url": "https://www.artemis.bm/news/future-proofing-ils-creating-opportunities-through-market-cycles-artemis-london-2026-video/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-14-sae8e2a59",
+          "story_id": "sae8e2a59",
+          "topic": "ai_markets",
+          "question": "Why is the Dutch prime minister planning to raise the issue with Trump at the G20?",
+          "options": [
+            "Nvidia has cut its orders from ASML",
+            "Proposed US curbs would affect ASML's China sales",
+            "ASML plans to relocate its production to the US",
+            "China has proposed its own curbs on ASML"
+          ],
+          "answer": 1,
+          "explanation": "The proposed US curbs would hit ASML's sales to China, which is why the Dutch leader wants to press Trump.",
+          "concept": {
+            "id": "chip_supply_chain",
+            "label": "The chip and compute supply chain"
+          },
+          "headline": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+          "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "2026-12-14-s367b9708",
+          "story_id": "s367b9708",
+          "topic": "ai_markets",
+          "question": "What was Oracle's cloud revenue growth in the reported results?",
+          "options": [
+            "80%",
+            "70%",
+            "60%",
+            "90%"
+          ],
+          "answer": 0,
+          "explanation": "The item states cloud revenue jumped 80%.",
+          "concept": {
+            "id": "hyperscaler_capex",
+            "label": "Hyperscaler capex"
+          },
+          "headline": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "2026-12-14-s1f01c8bc",
+          "story_id": "s1f01c8bc",
+          "topic": "macro_markets",
+          "question": "Why could a surprise in the Bank of England vote move sterling and gilts sharply?",
+          "options": [
+            "Retail investors hold most gilts directly",
+            "The hike would be the first in years",
+            "Rates are already above four per cent",
+            "The vote is close, so markets may be wrong"
+          ],
+          "answer": 3,
+          "explanation": "With the vote so tight, the priced-in outcome may be wrong, so a surprise would shift prices sharply.",
+          "concept": {
+            "id": "central_bank_policy",
+            "label": "Central bank policy"
+          },
+          "headline": "Bank of England set to hike interest rates in knife-edge vote",
+          "url": "https://www.cityam.com/bank-of-england-set-to-hike-interest-rates-in-knife-edge-vote/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-14-s763f2926",
+          "story_id": "s763f2926",
+          "topic": "geopolitics",
+          "question": "Why do short ceasefires like the Christmas one leave the risk premium on European security in place?",
+          "options": [
+            "They exclude Russia from any talks",
+            "They are rejected by most G20 leaders",
+            "They pause fighting but resolve nothing",
+            "They raise energy supply from Ukraine"
+          ],
+          "answer": 2,
+          "explanation": "Temporary ceasefires leave the underlying war unresolved, so the risks priced into markets persist.",
+          "concept": {
+            "id": "geopolitics_and_markets",
+            "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+          },
+          "headline": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-14-s9ee422fc",
+          "story_id": "s9ee422fc",
+          "topic": "geopolitics",
+          "question": "Why would a G20 agreement on AI safety standards be seen as more than a technical achievement?",
+          "options": [
+            "It would end trade disputes between the two powers",
+            "It would show the two big rivals can work together",
+            "It would let smaller members set rules without them",
+            "It would give the UK a permanent seat at the table"
+          ],
+          "answer": 1,
+          "explanation": "Because a deal needs both the US and China, reaching one would show they can cooperate on technology despite their rivalry.",
+          "concept": {
+            "id": "institutions",
+            "label": "The main institutions (EU, NATO, G7, UN)"
+          },
+          "headline": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+          "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+          "source": "Guardian UK"
+        },
+        {
+          "id": "2026-12-14-s16223b00",
+          "story_id": "s16223b00",
+          "topic": "top_headlines",
+          "question": "Why might the death toll from the Gansu earthquake keep rising?",
+          "options": [
+            "Cold weather shortens trapped people's survival time",
+            "Rescuers have not yet reached the region",
+            "Aftershocks have collapsed the rescue routes",
+            "Most casualties are still unreported by officials"
+          ],
+          "answer": 0,
+          "explanation": "Freezing weather reduces survival time for people trapped in collapsed buildings, so more deaths are likely.",
+          "concept": null,
+          "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+          "source": "BBC World"
+        },
+        {
+          "id": "2026-12-14-se2c1099c",
+          "story_id": "se2c1099c",
+          "topic": "top_headlines",
+          "question": "What is known about responsibility for the armed attack in Colombia that killed at least 13?",
+          "options": [
+            "A rebel group has claimed it",
+            "Police arrested the gunmen",
+            "The president blamed a cartel",
+            "No group has claimed it"
+          ],
+          "answer": 3,
+          "explanation": "The item says no group has claimed responsibility.",
+          "concept": null,
+          "headline": "At least 13 killed in armed attack in Colombia, president says",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do",
+          "source": "BBC World"
+        },
+        {
+          "id": "2026-12-14-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "In what case would the Bank of England hedge described mainly lose money?",
+          "options": [
+            "The priced-in hike is delivered",
+            "Gilt yields move sharply higher",
+            "The Bank holds rates unexpectedly",
+            "The vote ends in a 5-4 split"
+          ],
+          "answer": 0,
+          "explanation": "If the expected hike happens, the underlying barely moves and the hedge just loses its cost.",
+          "concept": {
+            "id": "hedging",
+            "label": "Hedging"
+          },
+          "headline": "Hedging rate-decision risk around a knife-edge Bank of England vote",
+          "url": "https://www.cityam.com/bank-of-england-set-to-hike-interest-rates-in-knife-edge-vote/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

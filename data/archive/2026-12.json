@@ -3595,276 +3595,300 @@
       "date": "2026-12-16",
       "stories": [
         {
-          "id": "s3f54a4f5",
+          "id": "s44c53137",
           "topic": "insurance",
-          "headline": "Zurich to launch dedicated Lloyd’s reinsurance syndicate backed by Sixth Street",
-          "url": "https://www.reinsurancene.ws/zurich-to-launch-dedicated-lloyds-reinsurance-syndicate-backed-by-sixth-street/",
+          "headline": "Global life reinsurance sector maintains financial strength amid growth opportunities: S&P",
+          "url": "https://www.reinsurancene.ws/global-life-reinsurance-sector-maintains-financial-strength-amid-growth-opportunities-sp/",
           "source": "Reinsurance News"
         },
         {
-          "id": "s572547d2",
+          "id": "s6b8debb8",
           "topic": "insurance",
-          "headline": "Beazley secures $200m PoleStar Re cyber cat bond, priced at mid guidance",
-          "url": "https://www.artemis.bm/news/beazley-secures-200m-polestar-re-cyber-cat-bond-priced-at-mid-guidance/",
+          "headline": "Insured catastrophe losses set to fall under $100bn in 2026, first time in seven years: Swiss Re",
+          "url": "https://www.artemis.bm/news/insured-catastrophe-losses-set-to-fall-under-100bn-in-2026-first-time-in-seven-years-swiss-re/",
           "source": "Artemis"
         },
         {
-          "id": "sa50fc9bb",
+          "id": "sfb8fd557",
           "topic": "ai_markets",
-          "headline": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-          "source": "The Verge AI"
+          "headline": "The Download: The internet’s bot takeover and introducing AI @ Work",
+          "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+          "source": "MIT Technology Review"
         },
         {
-          "id": "s3e986a6c",
+          "id": "s0ad1596c",
           "topic": "ai_markets",
-          "headline": "Oracle pops 10% as analysts applaud earnings momentum",
-          "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+          "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
           "source": "CNBC technology"
         },
         {
-          "id": "s1006329f",
+          "id": "sc41642e9",
           "topic": "macro_markets",
-          "headline": "BP shares slide after fresh cost-cutting overhaul",
-          "url": "https://www.cityam.com/bp-shares-slide-after-fresh-cost-cutting-overhaul/",
+          "headline": "Bank of England told to hold interest rates in shock call from top economists",
+          "url": "https://www.cityam.com/bank-of-england-told-to-hold-interest-rates-in-shock-call-from-top-economists/",
           "source": "City AM"
         },
         {
-          "id": "s3d729d80",
+          "id": "s708e9b0b",
           "topic": "macro_markets",
-          "headline": "Gold Falls as Data Firms Fed Rate-Hike Case",
-          "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
-          "source": "WSJ markets"
+          "headline": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+          "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+          "source": "Guardian UK"
         },
         {
-          "id": "sa7759e9c",
+          "id": "s2456611d",
           "topic": "geopolitics",
-          "headline": "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
-          "url": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/",
+          "headline": "'If there is a country that wants peace, it is Ukraine', Macron says in response to Trump",
+          "url": "https://www.france24.com/en/video/20261216-if-there-is-a-country-that-wants-peace-it-is-ukraine-macron-says-in-response-to-trump",
+          "source": "France 24"
+        },
+        {
+          "id": "s6a85eef8",
+          "topic": "geopolitics",
+          "headline": "EU and India sign landmark trade deal",
+          "url": "https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/",
           "source": "Politico Europe"
         },
         {
-          "id": "s9fcfacd6",
-          "topic": "geopolitics",
-          "headline": "Kallas welcomes shift from Israel’s ‘extremist policies’ but denounces West Bank violence",
-          "url": "https://www.politico.eu/article/kaja-kallas-welcomes-israel-shift-denounces-west-bank-violence/",
-          "source": "Politico Europe"
+          "id": "s224e3d94",
+          "topic": "top_headlines",
+          "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+          "source": "BBC top stories"
         },
         {
-          "id": "s344aff3c",
+          "id": "s4ad87881",
           "topic": "top_headlines",
-          "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-          "source": "BBC World"
-        },
-        {
-          "id": "sc1b59d2f",
-          "topic": "top_headlines",
-          "headline": "US immigration agent charged with murder over Alex Pretti shooting",
-          "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo",
+          "headline": "How the BBC licence fee will change",
+          "url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o",
           "source": "BBC top stories"
         }
       ],
       "questions": [
         {
-          "id": "2026-12-16-s3f54a4f5",
-          "story_id": "s3f54a4f5",
+          "id": "2026-12-16-s44c53137",
+          "story_id": "s44c53137",
           "topic": "insurance",
-          "question": "What does Zurich get from routing part of its property and casualty risk into the new Lloyd's syndicate?",
+          "question": "Which feature helps explain why life reinsurance earnings are steadier than those in property and casualty reinsurance?",
           "options": [
-            "Access to external clients' risks",
-            "Outside capital to back its risk",
-            "Direct control over Beazley's other syndicates",
-            "Lower regulatory scrutiny over its book"
+            "Buyers focus on balance sheet needs, not price",
+            "Catastrophe events drive most of the claims paid",
+            "Regulators cap the returns that reinsurers can earn",
+            "Premiums are reset every year after big losses"
           ],
-          "answer": 1,
-          "explanation": "Sixth Street capitalises the syndicate, so Zurich gets reinsurance capacity funded by third-party money.",
+          "answer": 0,
+          "explanation": "Buyers who care about balance sheet management rather than price make demand less price-driven, which steadies earnings.",
           "concept": {
-            "id": "lloyds",
-            "label": "How Lloyd's works"
+            "id": "reinsurance_renewals",
+            "label": "Reinsurance and the 1/1 renewals"
           },
-          "headline": "Zurich to launch dedicated Lloyd’s reinsurance syndicate backed by Sixth Street",
-          "url": "https://www.reinsurancene.ws/zurich-to-launch-dedicated-lloyds-reinsurance-syndicate-backed-by-sixth-street/",
+          "headline": "Global life reinsurance sector maintains financial strength amid growth opportunities: S&P",
+          "url": "https://www.reinsurancene.ws/global-life-reinsurance-sector-maintains-financial-strength-amid-growth-opportunities-sp/",
           "source": "Reinsurance News"
         },
         {
-          "id": "2026-12-16-s572547d2",
-          "story_id": "s572547d2",
+          "id": "2026-12-16-s6b8debb8",
+          "story_id": "s6b8debb8",
           "topic": "insurance",
-          "question": "By how much does the new PoleStar Re issuance increase Beazley's cyber cover compared with the bond it replaces?",
+          "question": "What did the 2026 loss pattern show about where insured claims were building up?",
           "options": [
-            "$20 million",
-            "$80 million",
-            "$60 million",
-            "$40 million"
+            "One major hurricane drove most of the total",
+            "Earthquakes caused the largest share of claims",
+            "Wildfires pushed losses above $100 billion",
+            "Many smaller storms added up to most losses"
           ],
           "answer": 3,
-          "explanation": "The new $200 million replaces $160 million, a $40 million increase.",
+          "explanation": "No event topped $10 billion, while severe convective storms made up over half of the total losses.",
           "concept": {
             "id": "cat_bonds_ils",
             "label": "Cat bonds and ILS"
           },
-          "headline": "Beazley secures $200m PoleStar Re cyber cat bond, priced at mid guidance",
-          "url": "https://www.artemis.bm/news/beazley-secures-200m-polestar-re-cyber-cat-bond-priced-at-mid-guidance/",
+          "headline": "Insured catastrophe losses set to fall under $100bn in 2026, first time in seven years: Swiss Re",
+          "url": "https://www.artemis.bm/news/insured-catastrophe-losses-set-to-fall-under-100bn-in-2026-first-time-in-seven-years-swiss-re/",
           "source": "Artemis"
         },
         {
-          "id": "2026-12-16-sa50fc9bb",
-          "story_id": "sa50fc9bb",
+          "id": "2026-12-16-sfb8fd557",
+          "story_id": "sfb8fd557",
           "topic": "ai_markets",
-          "question": "What does Galileo's creation by a two-person team in under a year most directly illustrate?",
+          "question": "According to Cloudflare's review, what is now the main driver of bot activity online?",
           "options": [
-            "Chat assistants are being fully replaced by databases",
-            "Retired executives dominate new AI app launches",
-            "Big tech firms are abandoning consumer chat apps",
-            "Coding tools lower the barrier to building apps"
+            "Ad fraud and click farms",
+            "Price scraping by retailers",
+            "Training of AI models",
+            "Search engine crawling"
           ],
-          "answer": 3,
-          "explanation": "The app was built quickly by a small team using AI coding tools, showing lower barriers to entry.",
-          "concept": null,
-          "headline": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-          "source": "The Verge AI"
+          "answer": 2,
+          "explanation": "The review says AI training has overtaken search engines as the main driver of bot traffic.",
+          "concept": {
+            "id": "training_vs_inference",
+            "label": "Training versus inference"
+          },
+          "headline": "The Download: The internet’s bot takeover and introducing AI @ Work",
+          "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+          "source": "MIT Technology Review"
         },
         {
-          "id": "2026-12-16-s3e986a6c",
-          "story_id": "s3e986a6c",
+          "id": "2026-12-16-s0ad1596c",
+          "story_id": "s0ad1596c",
           "topic": "ai_markets",
-          "question": "What does Oracle's 10% share rise suggest about how investors viewed the company after its results?",
+          "question": "Which measure are the attorneys general seeking from the sued AI and tech companies?",
           "options": [
-            "Debt reduction was the main driver",
-            "Free cash flow had turned positive",
-            "Analysts remained broadly sceptical of results",
-            "Earnings momentum outweighed balance sheet worries"
+            "Mandatory independent safety oversight",
+            "Fines tied to annual revenue",
+            "A ban on training new models",
+            "Public release of all model code"
           ],
-          "answer": 3,
-          "explanation": "Shares jumped despite heavy debt and negative free cash flow, so earnings momentum won out.",
+          "answer": 0,
+          "explanation": "The states want independent safety oversight made mandatory, along with whistleblower protections.",
           "concept": {
             "id": "ai_and_markets",
             "label": "How AI moves markets"
           },
-          "headline": "Oracle pops 10% as analysts applaud earnings momentum",
-          "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+          "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
           "source": "CNBC technology"
         },
         {
-          "id": "2026-12-16-s1006329f",
-          "story_id": "s1006329f",
+          "id": "2026-12-16-sc41642e9",
+          "story_id": "sc41642e9",
           "topic": "macro_markets",
-          "question": "Which element of BP's plan did the market appear to disregard when shares fell on the day?",
+          "question": "How did the Shadow MPC's recommendation compare with market expectations for Thursday?",
           "options": [
-            "The pledge to halve borrowing",
-            "The target of cutting costs to $16bn",
-            "The rising dividend commitment",
-            "The return to core oil and gas"
+            "It urged a cut while markets expect a hold",
+            "It matched markets in expecting a hike",
+            "It urged a hike while markets expect a hold",
+            "It urged a hold while markets expect a hike"
           ],
-          "answer": 2,
-          "explanation": "Shares still fell by as much as 3.5 per cent even though a rising dividend was promised.",
+          "answer": 3,
+          "explanation": "The panel backed holding at four per cent, while markets priced in another 25 basis point rise.",
           "concept": {
-            "id": "commodities",
-            "label": "Commodities basics"
+            "id": "central_bank_policy",
+            "label": "Central bank policy"
           },
-          "headline": "BP shares slide after fresh cost-cutting overhaul",
-          "url": "https://www.cityam.com/bp-shares-slide-after-fresh-cost-cutting-overhaul/",
+          "headline": "Bank of England told to hold interest rates in shock call from top economists",
+          "url": "https://www.cityam.com/bank-of-england-told-to-hold-interest-rates-in-shock-call-from-top-economists/",
           "source": "City AM"
         },
         {
-          "id": "2026-12-16-sa7759e9c",
-          "story_id": "sa7759e9c",
-          "topic": "geopolitics",
-          "question": "Why did the G20 declaration leave out any reference to Ukraine by name?",
+          "id": "2026-12-16-s708e9b0b",
+          "story_id": "s708e9b0b",
+          "topic": "macro_markets",
+          "question": "Why does the November inflation reading ease pressure on the Bank of England to raise rates?",
           "options": [
-            "Russia's president had to accept it",
-            "Members lost interest in the war",
-            "The host country opposed the topic",
-            "Ukraine asked to be omitted"
+            "It came in below the forecast of 3.7%",
+            "It showed fuel and energy prices falling",
+            "It fell sharply from October's reading",
+            "It dropped under the Bank's target level"
           ],
           "answer": 0,
-          "explanation": "Because Putin took part in the summit, the text had to be worded so that Moscow could agree to it.",
+          "explanation": "Inflation held at 3.6% rather than rising to the forecast 3.7%, so there is less urgency to tighten.",
+          "concept": {
+            "id": "inflation",
+            "label": "Inflation"
+          },
+          "headline": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+          "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+          "source": "Guardian UK"
+        },
+        {
+          "id": "2026-12-16-s2456611d",
+          "story_id": "s2456611d",
+          "topic": "geopolitics",
+          "question": "Why does the public disagreement over who wants peace matter for Ukraine policy?",
+          "options": [
+            "It complicates coordination between Washington and Europe",
+            "It forces Ukraine to leave negotiations with Russia",
+            "It shifts Putin's position toward a peace deal",
+            "It ends European sanctions on Russia immediately"
+          ],
+          "answer": 0,
+          "explanation": "The split between the US and its European allies makes joint security and sanctions policy harder to coordinate.",
           "concept": {
             "id": "institutions",
             "label": "The main institutions (EU, NATO, G7, UN)"
           },
-          "headline": "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
-          "url": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/",
-          "source": "Politico Europe"
+          "headline": "'If there is a country that wants peace, it is Ukraine', Macron says in response to Trump",
+          "url": "https://www.france24.com/en/video/20261216-if-there-is-a-country-that-wants-peace-it-is-ukraine-macron-says-in-response-to-trump",
+          "source": "France 24"
         },
         {
-          "id": "2026-12-16-s9fcfacd6",
-          "story_id": "s9fcfacd6",
+          "id": "2026-12-16-s6a85eef8",
+          "story_id": "s6a85eef8",
           "topic": "geopolitics",
-          "question": "What is the EU's stated view of Israel's new government compared with the previous one?",
+          "question": "What stands between the signed EU-India deal and its taking effect?",
           "options": [
-            "It needs no conditions on Gaza",
-            "It has already ended settlement building",
-            "It matches the prior government's approach",
-            "It offers a chance to reset ties"
-          ],
-          "answer": 3,
-          "explanation": "Kallas said the new government gives an opportunity to put relations on a new footing, while still setting conditions.",
-          "concept": {
-            "id": "flashpoints",
-            "label": "Key flashpoints"
-          },
-          "headline": "Kallas welcomes shift from Israel’s ‘extremist policies’ but denounces West Bank violence",
-          "url": "https://www.politico.eu/article/kaja-kallas-welcomes-israel-shift-denounces-west-bank-violence/",
-          "source": "Politico Europe"
-        },
-        {
-          "id": "2026-12-16-s344aff3c",
-          "story_id": "s344aff3c",
-          "topic": "top_headlines",
-          "question": "Where did the first part of the Russia-Ukraine prisoner exchange take place?",
-          "options": [
-            "Abu Dhabi",
-            "Belarus",
-            "Ukraine",
-            "Russia"
-          ],
-          "answer": 1,
-          "explanation": "The text says the swap took place in Belarus, while Abu Dhabi was where it was agreed.",
-          "concept": null,
-          "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-          "source": "BBC World"
-        },
-        {
-          "id": "2026-12-16-sc1b59d2f",
-          "story_id": "sc1b59d2f",
-          "topic": "top_headlines",
-          "question": "What does charging agent Jesus Ochoa with murder change about the Alex Pretti case?",
-          "options": [
-            "It moves the case into the courts",
-            "It ends the nationwide protests",
-            "It shifts the case to state politics",
-            "It clears the agent of wrongdoing"
+            "A European Parliament vote in 2027",
+            "Approval from Indian state governments",
+            "A review of trade with China",
+            "A second round of tariff talks with the US"
           ],
           "answer": 0,
-          "explanation": "The charges bring the case into the court system, where the outcome will be watched.",
+          "explanation": "The deal still needs the European Parliament to vote on it, expected in the first half of 2027.",
+          "concept": {
+            "id": "institutions",
+            "label": "The main institutions (EU, NATO, G7, UN)"
+          },
+          "headline": "EU and India sign landmark trade deal",
+          "url": "https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-16-s224e3d94",
+          "story_id": "s224e3d94",
+          "topic": "top_headlines",
+          "question": "What does the size of the prisoner swap suggest about Ukraine and Russia?",
+          "options": [
+            "They now rely on US envoys to negotiate",
+            "They have ended exchanges through Belarus",
+            "They have agreed to a wider ceasefire",
+            "They still keep contact on prisoner exchanges"
+          ],
+          "answer": 3,
+          "explanation": "A record swap shows the two sides are still in contact over prisoner exchanges.",
           "concept": null,
-          "headline": "US immigration agent charged with murder over Alex Pretti shooting",
-          "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo",
+          "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-16-s4ad87881",
+          "story_id": "s4ad87881",
+          "topic": "top_headlines",
+          "question": "What is the effect of the new BBC licence fee system on households?",
+          "options": [
+            "The fee stays the same for every household",
+            "Low-income households stop paying the fee",
+            "Each household pays a lower annual amount",
+            "Only households watching live TV pay more"
+          ],
+          "answer": 2,
+          "explanation": "The annual cost is cut, and every household must pay it.",
+          "concept": null,
+          "headline": "How the BBC licence fee will change",
+          "url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o",
           "source": "BBC top stories"
         },
         {
           "id": "2026-12-16-idea",
           "story_id": "idea",
           "topic": "macro_markets",
-          "question": "What would most undermine the case for holding BP shares as an oil-price-linked trade?",
+          "question": "Suppose the central bank announces exactly the move that traders had already anticipated. What is the result for an investor who bought protection beforehand?",
           "options": [
-            "Rising oil prices through next year",
-            "Higher dividend growth than planned",
-            "Buybacks arriving earlier than floated",
-            "Falling oil prices or missed debt targets"
+            "They earn a profit as sterling swings sharply",
+            "They collect gains as longer-dated gilts reprice",
+            "They lose more because margin calls force selling",
+            "They paid for protection that proved unnecessary"
           ],
           "answer": 3,
-          "explanation": "The plan depends on elevated oil prices and hitting cost and debt targets, so failing either breaks it.",
+          "explanation": "A hedge only pays when the decision surprises the market, so an expected outcome leaves the investor with its cost and no payoff.",
           "concept": {
             "id": "hedging",
             "label": "Hedging"
           },
-          "headline": "Oil-price-linked equity exposure via an oil major's shares",
-          "url": "https://www.cityam.com/bp-shares-slide-after-fresh-cost-cutting-overhaul/",
+          "headline": "Hedging rate-decision risk around the Bank of England meeting",
+          "url": "https://www.cityam.com/bank-of-england-told-to-hold-interest-rates-in-shock-call-from-top-economists/",
           "source": "City AM"
         }
       ]

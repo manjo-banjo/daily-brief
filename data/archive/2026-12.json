@@ -3892,6 +3892,278 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "stories": [
+        {
+          "id": "sf840b98c",
+          "topic": "insurance",
+          "headline": "Flood Re adds Craig Thornton as Chief Strategy Officer and Deputy CEO",
+          "url": "https://www.reinsurancene.ws/flood-re-adds-craig-thornton-as-chief-strategy-officer-and-deputy-ceo/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s2537751a",
+          "topic": "insurance",
+          "headline": "Atrium brings in new investment partners to advance business strategy as part of CRC Group",
+          "url": "https://www.reinsurancene.ws/atrium-brings-in-new-investment-partners-to-advance-business-strategy-as-part-of-crc-group/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s1f9beb9e",
+          "topic": "ai_markets",
+          "headline": "These 10 charts show what changed in AI in 2026",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "s16543aa2",
+          "topic": "ai_markets",
+          "headline": "Allianz Stadium to stage more events to boost revenue",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s420e71e5",
+          "topic": "macro_markets",
+          "headline": "Barclays buys Investec’s UK stockbroking arm in push for FTSE 350 clients",
+          "url": "https://www.cityam.com/barclays-buys-investecs-uk-stockbroking-arm-in-push-for-ftse-350-clients/",
+          "source": "City AM"
+        },
+        {
+          "id": "sc7651f63",
+          "topic": "macro_markets",
+          "headline": "ECB Rate Decision Likely to Have Muted Impact on Euro",
+          "url": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s4de4ae20",
+          "topic": "geopolitics",
+          "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s5a832be0",
+          "topic": "geopolitics",
+          "headline": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+          "source": "Guardian world"
+        },
+        {
+          "id": "s69d668b8",
+          "topic": "top_headlines",
+          "headline": "Trump vetoes Epstein files bill minutes before deadline",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s108416a2",
+          "topic": "top_headlines",
+          "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+          "source": "BBC World"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-17-sf840b98c",
+          "story_id": "sf840b98c",
+          "topic": "insurance",
+          "question": "What prompted Flood Re to bring in a senior insurance executive as Deputy CEO?",
+          "options": [
+            "Aviva's takeover of Direct Line forced restructuring",
+            "Regulators demanded a new strategy team",
+            "CEO Perry Thomas is leaving the organisation",
+            "It expects a pivotal stage ahead"
+          ],
+          "answer": 3,
+          "explanation": "Flood Re says it is entering a critical period and wants a senior executive to shape its strategy for it.",
+          "concept": null,
+          "headline": "Flood Re adds Craig Thornton as Chief Strategy Officer and Deputy CEO",
+          "url": "https://www.reinsurancene.ws/flood-re-adds-craig-thornton-as-chief-strategy-officer-and-deputy-ceo/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-17-s2537751a",
+          "story_id": "s2537751a",
+          "topic": "insurance",
+          "question": "What role does the new investor money play for the Lloyd's business Atrium?",
+          "options": [
+            "It replaces the longstanding Names who backed it",
+            "It funds a multi-year plan to reshape the business",
+            "It pays for acquiring a rival Lloyd's syndicate",
+            "It covers losses from a recent run of claims"
+          ],
+          "answer": 1,
+          "explanation": "The text says the new capital supports Atrium's five-year strategy introduced in 2024.",
+          "concept": {
+            "id": "lloyds",
+            "label": "How Lloyd's works"
+          },
+          "headline": "Atrium brings in new investment partners to advance business strategy as part of CRC Group",
+          "url": "https://www.reinsurancene.ws/atrium-brings-in-new-investment-partners-to-advance-business-strategy-as-part-of-crc-group/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-17-s1f9beb9e",
+          "story_id": "s1f9beb9e",
+          "topic": "ai_markets",
+          "question": "Why does financing AI infrastructure with borrowed money add risk?",
+          "options": [
+            "Lenders can recall loans if models stop scaling",
+            "Compute demand has stopped growing since 2020",
+            "Hardware is replaced before costs are recovered",
+            "Data scarcity makes data centers unusable"
+          ],
+          "answer": 2,
+          "explanation": "Chips are replaced after several years, leaving little time to earn back debt-funded spending.",
+          "concept": {
+            "id": "hyperscaler_capex",
+            "label": "Hyperscaler capex"
+          },
+          "headline": "These 10 charts show what changed in AI in 2026",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "2026-12-17-s16543aa2",
+          "story_id": "s16543aa2",
+          "topic": "ai_markets",
+          "question": "What reason does the RFU give for hosting more non-sporting events at Allianz Stadium?",
+          "options": [
+            "It needs to cover the cost of stadium debt",
+            "It wants to replace some rugby fixtures",
+            "It expects gains for the rugby team and locals",
+            "It was asked to by the local council"
+          ],
+          "answer": 2,
+          "explanation": "The RFU says the events will benefit both England rugby and the surrounding area.",
+          "concept": null,
+          "headline": "Allianz Stadium to stage more events to boost revenue",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-17-s420e71e5",
+          "story_id": "s420e71e5",
+          "topic": "macro_markets",
+          "question": "Why does Barclays describe the Investec purchase as having only a small capital cost?",
+          "options": [
+            "Investec will keep carrying the risk-weighted assets",
+            "Its CET1 ratio falls by just a few basis points",
+            "The price paid is far below book value",
+            "The deal completes after capital rules tighten"
+          ],
+          "answer": 1,
+          "explanation": "The deal reduces the CET1 ratio by only two to three basis points, so the capital impact is small.",
+          "concept": null,
+          "headline": "Barclays buys Investec’s UK stockbroking arm in push for FTSE 350 clients",
+          "url": "https://www.cityam.com/barclays-buys-investecs-uk-stockbroking-arm-in-push-for-ftse-350-clients/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-17-s4de4ae20",
+          "story_id": "s4de4ae20",
+          "topic": "geopolitics",
+          "question": "What did Zelensky say Trump's remark about Ukraine and a peace deal showed?",
+          "options": [
+            "Washington will cut military aid",
+            "Kyiv must accept talks in Miami",
+            "Trump favours Russia's position",
+            "Europe now leads the talks"
+          ],
+          "answer": 2,
+          "explanation": "Zelensky said the remark showed Trump was taking Russia's side.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-17-s5a832be0",
+          "story_id": "s5a832be0",
+          "topic": "geopolitics",
+          "question": "Why might disputed accounts of the Trump-Xi meeting matter to investors?",
+          "options": [
+            "US tariffs on Taiwan chips will rise",
+            "China may devalue its currency in response",
+            "Taiwan may sell its US Treasury holdings",
+            "Uncertainty can weigh on chip and trade assets"
+          ],
+          "answer": 3,
+          "explanation": "Unclear US policy on a flashpoint adds uncertainty that can affect pricing of chip and trade-linked assets.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-17-s69d668b8",
+          "story_id": "s69d668b8",
+          "topic": "top_headlines",
+          "question": "What would be needed for the Epstein files bill to take effect despite Trump's veto?",
+          "options": [
+            "The deadline being extended by the Senate",
+            "Congress voting to overturn the veto",
+            "Trump signing a revised version of it",
+            "A court ruling that the veto was late"
+          ],
+          "answer": 1,
+          "explanation": "The text says the bill can still become law only if Congress votes to override the veto.",
+          "concept": null,
+          "headline": "Trump vetoes Epstein files bill minutes before deadline",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-17-s108416a2",
+          "story_id": "s108416a2",
+          "topic": "top_headlines",
+          "question": "How did the Israeli military explain the deaths of the four peacekeepers?",
+          "options": [
+            "Artillery fire hit the position inadvertently",
+            "A UN convoy was mistaken for militants",
+            "Peacekeepers entered a restricted firing zone",
+            "Fire answered an attack from Syria"
+          ],
+          "answer": 0,
+          "explanation": "Israel said its artillery fire inadvertently hit the UN position.",
+          "concept": null,
+          "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+          "source": "BBC World"
+        },
+        {
+          "id": "2026-12-17-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "In the Barclays versus FTSE 100 pair, what has to happen for it to work?",
+          "options": [
+            "Barclays must beat the index",
+            "The Investec deal must close early",
+            "The FTSE 100 must fall sharply",
+            "All UK bank shares must rise together"
+          ],
+          "answer": 0,
+          "explanation": "The pair profits when Barclays does better than the broad index it is held against.",
+          "concept": {
+            "id": "relative_value",
+            "label": "Relative-value spreads"
+          },
+          "headline": "Pairing a UK bank share against the FTSE 100",
+          "url": "https://www.cityam.com/barclays-buys-investecs-uk-stockbroking-arm-in-push-for-ftse-350-clients/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

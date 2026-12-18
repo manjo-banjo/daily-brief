@@ -4164,6 +4164,287 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "stories": [
+        {
+          "id": "s5f6aa231",
+          "topic": "insurance",
+          "headline": "AM Best upgrades Ategrity Specialty’s FSR",
+          "url": "https://www.reinsurancene.ws/am-best-upgrades-ategrity-specialtys-fsr/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s11de2edf",
+          "topic": "insurance",
+          "headline": "Easton Re 2027-1 cat bond came with “significantly improved pricing”: Hamilton’s Latarche",
+          "url": "https://www.artemis.bm/news/easton-re-2027-1-cat-bond-came-with-significantly-improved-pricing-hamiltons-latarche/",
+          "source": "Artemis"
+        },
+        {
+          "id": "s90649308",
+          "topic": "ai_markets",
+          "headline": "The shocking methane math of the data center boom",
+          "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "s0f1d3e3d",
+          "topic": "ai_markets",
+          "headline": "Don’t write off the London market just yet",
+          "url": "https://www.cityam.com/dont-write-off-the-london-market-just-yet/",
+          "source": "City AM"
+        },
+        {
+          "id": "s6585452d",
+          "topic": "macro_markets",
+          "headline": "Monetary Policy Committee dates for 2028",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+          "source": "Bank of England"
+        },
+        {
+          "id": "s15c4cc1b",
+          "topic": "macro_markets",
+          "headline": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+          "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s1413ee7b",
+          "topic": "geopolitics",
+          "headline": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
+          "url": "https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "s6fab02f9",
+          "topic": "geopolitics",
+          "headline": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+          "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+          "source": "Guardian world"
+        },
+        {
+          "id": "sbf747465",
+          "topic": "top_headlines",
+          "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "sc5178f25",
+          "topic": "top_headlines",
+          "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+          "source": "BBC top stories"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-18-s5f6aa231",
+          "story_id": "s5f6aa231",
+          "topic": "insurance",
+          "question": "What did AM Best credit in raising the Financial Strength Rating of Ategrity Specialty Insurance Company?",
+          "options": [
+            "Strong capital and a lower-volatility strategy",
+            "Faster growth in property catastrophe business lines",
+            "A fresh capital injection from its holding company",
+            "A shift toward writing large corporate accounts"
+          ],
+          "answer": 0,
+          "explanation": "AM Best pointed to very strong balance sheet strength and a strategy to reduce volatility and improve underwriting profitability.",
+          "concept": {
+            "id": "capital_rules",
+            "label": "Capital rules"
+          },
+          "headline": "AM Best upgrades Ategrity Specialty’s FSR",
+          "url": "https://www.reinsurancene.ws/am-best-upgrades-ategrity-specialtys-fsr/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-18-s11de2edf",
+          "story_id": "s11de2edf",
+          "topic": "insurance",
+          "question": "Easton Re 2027-1 was upsized during marketing and priced below its initial guidance. What does that most likely show?",
+          "options": [
+            "Investor demand outstripped the cover on offer",
+            "Investors demanded higher returns for named storm risk",
+            "Earthquake exposure was dropped to attract buyers",
+            "Hamilton's older bond was redeemed early for refinancing"
+          ],
+          "answer": 0,
+          "explanation": "A bigger deal at tighter pricing means more investors wanted the risk than the original size offered.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "Easton Re 2027-1 cat bond came with “significantly improved pricing”: Hamilton’s Latarche",
+          "url": "https://www.artemis.bm/news/easton-re-2027-1-cat-bond-came-with-significantly-improved-pricing-hamiltons-latarche/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-18-s90649308",
+          "story_id": "s90649308",
+          "topic": "ai_markets",
+          "question": "Why can data centers powered by reciprocating engines produce more greenhouse gas than grid-powered ones?",
+          "options": [
+            "Engines let some methane escape unburned",
+            "Off-grid sites need much more cooling power",
+            "They rely on coal as a backup fuel",
+            "Engines are far less efficient than turbines"
+          ],
+          "answer": 0,
+          "explanation": "The engines release unburned methane, which pushes their emissions per megawatt-hour well above grid-powered sites.",
+          "concept": {
+            "id": "hyperscaler_capex",
+            "label": "Hyperscaler capex"
+          },
+          "headline": "The shocking methane math of the data center boom",
+          "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "2026-12-18-s0f1d3e3d",
+          "story_id": "s0f1d3e3d",
+          "topic": "ai_markets",
+          "question": "According to the argument, why is a single-stock shock like Nvidia's less damaging to London's market?",
+          "options": [
+            "Companies generate cash and trade at modest prices",
+            "London firms hold little China exposure",
+            "Index weights are capped on any one company",
+            "Rolls-Royce dominates and offsets other losses"
+          ],
+          "answer": 0,
+          "explanation": "The piece says cash-generative businesses and measured valuations cushion investors against shocks to one stock.",
+          "concept": {
+            "id": "ai_and_markets",
+            "label": "How AI moves markets"
+          },
+          "headline": "Don’t write off the London market just yet",
+          "url": "https://www.cityam.com/dont-write-off-the-london-market-just-yet/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-18-s6585452d",
+          "story_id": "s6585452d",
+          "topic": "macro_markets",
+          "question": "What is the main use of the Bank of England publishing provisional MPC dates this far ahead?",
+          "options": [
+            "Price moves can be traced to scheduled releases",
+            "They set the size of the next rate change",
+            "They guarantee gilt yields stay stable between meetings",
+            "They reveal the direction of future Bank Rate"
+          ],
+          "answer": 0,
+          "explanation": "Known dates let market participants link moves in gilts, sterling and mortgage rates to specific scheduled events.",
+          "concept": {
+            "id": "central_bank_policy",
+            "label": "Central bank policy"
+          },
+          "headline": "Monetary Policy Committee dates for 2028",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+          "source": "Bank of England"
+        },
+        {
+          "id": "2026-12-18-s1413ee7b",
+          "story_id": "s1413ee7b",
+          "topic": "geopolitics",
+          "question": "Why do some of Ukraine's allies fear Zelenskyy's harder public line?",
+          "options": [
+            "Russia could gain from a G20 deal",
+            "Europe has refused to back Ukraine further",
+            "Trump retains great leverage over Kyiv",
+            "Western voters oppose more Ukraine aid"
+          ],
+          "answer": 2,
+          "explanation": "Allies worry because Trump still has great power over Ukraine's future and could be antagonised.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
+          "url": "https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-18-s6fab02f9",
+          "story_id": "s6fab02f9",
+          "topic": "geopolitics",
+          "question": "What is fuelling Japan's biggest military buildup since the end of the second world war?",
+          "options": [
+            "North Korean missile tests and Russian drills nearby",
+            "Trade disputes with China and rising energy costs",
+            "Ukraine's war and Beijing's pressure over Taiwan",
+            "US troop withdrawals and a weaker yen"
+          ],
+          "answer": 2,
+          "explanation": "The text names the war in Ukraine and renewed Chinese pressure on Taiwan as the drivers.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+          "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-18-sbf747465",
+          "story_id": "sbf747465",
+          "topic": "top_headlines",
+          "question": "After the strike on the bridge to Crimea, why is the scale of the damage the key thing to watch?",
+          "options": [
+            "It decides whether Moscow's officials confirm attacks",
+            "It shows whether Crimea's air defences failed",
+            "It sets the hit to logistics",
+            "It determines whether Ukraine repeats the strike"
+          ],
+          "answer": 2,
+          "explanation": "The more damage the link suffers, the more Russian movement of goods and supplies is disrupted.",
+          "concept": null,
+          "headline": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-18-sc5178f25",
+          "story_id": "sc5178f25",
+          "topic": "top_headlines",
+          "question": "What reason did Trump give for vetoing the Epstein files bill?",
+          "options": [
+            "It interfered with an ongoing criminal investigation",
+            "It would reveal classified intelligence sources abroad",
+            "It risked victims' privacy, exposing officials",
+            "It overstepped Congress's authority over executive records"
+          ],
+          "answer": 2,
+          "explanation": "He argued the bill endangered victims' privacy and left officials open to legal attack.",
+          "concept": null,
+          "headline": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-18-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "What would have to happen for a gilt position held around a Bank Rate decision date to pay off?",
+          "options": [
+            "Prices must move as the trader positioned",
+            "The outcome must already be priced in",
+            "Spread bets must be replaced by direct gilts",
+            "The Monetary Policy Report must be delayed"
+          ],
+          "answer": 0,
+          "explanation": "The trade works only if the decision or guidance moves gilt yields or sterling the way the position assumed.",
+          "concept": {
+            "id": "central_bank_policy",
+            "label": "Central bank policy"
+          },
+          "headline": "Holding gilt exposure around Bank Rate decision dates",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+          "source": "Bank of England"
+        }
+      ]
     }
   ]
 }

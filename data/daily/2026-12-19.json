@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:59:41+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 4,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "sffeec323",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "Westfield Specialty’s Shallow expects underwriters to back consortia in 2027",
+      "url": "https://www.reinsurancene.ws/westfield-specialtys-shallow-expects-underwriters-to-back-consortia-in-2027/",
+      "source": "Reinsurance News",
+      "published": "2026-12-18T16:00:35Z",
+      "headline_only": false,
+      "summary": "Jeremy Shallow, Chief Underwriting Officer at Westfield Specialty International, expects underwriters to respond to the growth of broker facilities by focusing more on underwriting-led consortia in 2027. He says broker facilities have left the \"squeezed middle\" with a shrinking share of open market business to compete for. In a consortium a broker still brings the risk, but a lead underwriter assembles and manages capacity from other insurers, and Shallow does not expect this to displace broker facilities.",
+      "why_it_matters": "Broker facilities are taking open market share, so underwriters in the middle are looking to consortia to stay in the flow of business.",
+      "access_note": null,
+      "concept": {
+        "id": "mgas",
+        "label": "MGAs and delegated authority"
+      }
+    },
+    {
+      "id": "s9b5f10d6",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "Atrium gets new syndicate investors, uses London Bridge 2. Corinthian Fund allocates",
+      "url": "https://www.artemis.bm/news/atrium-gets-new-syndicate-investors-uses-london-bridge-2-corinthian-fund-allocates/",
+      "source": "Artemis",
+      "published": "2026-12-18T13:00:35Z",
+      "headline_only": false,
+      "summary": "Atrium, the specialist re/insurance business in the Lloyd's market and part of CRC Group, has lined up new capital providers for Syndicate 609 and Syndicate 2026. These include an allocation from the newly established Corinthian Fund, alongside Flexpoint Ford, CVC Capital Partners, Pelagos Insurance Capital Limited, Compre Group Holdings Limited and a major pension fund. Atrium is also using the Lloyd's insurance-linked securities structure London Bridge 2, as part of its five-year 'transform and build' strategy introduced in 2024.",
+      "why_it_matters": "Third-party and financial investors are backing Lloyd's syndicates, which gives managing agents like Atrium capital to grow beyond traditional Names.",
+      "access_note": null,
+      "concept": {
+        "id": "lloyds",
+        "label": "How Lloyd's works"
+      }
+    },
+    {
+      "id": "s3c92437c",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-18T13:10:00Z",
+      "headline_only": false,
+      "summary": "Anthropic is offering $100 million to test Claude's biology ideas. Its AI agents produced tens of thousands of ideas in just two months, ranging from shark smell genes to new DNA-cutting enzymes. Critics say the offer leaves academic labs to do the hard part.",
+      "why_it_matters": "A leading AI lab is putting money behind turning model output into scientific results, which tests whether agent-generated ideas can become a commercial line beyond chatbots.",
+      "access_note": null,
+      "concept": {
+        "id": "agents",
+        "label": "Agents"
+      }
+    },
+    {
+      "id": "sa1ef13b3",
+      "topic": "ai_markets",
+      "subtopic": "market_implications",
+      "title": "Insure data centres before their Exxon Valdez moment",
+      "url": "https://www.cityam.com/insure-data-centres-before-their-exxon-valdez-moment/",
+      "source": "City AM",
+      "published": "2026-12-18T13:31:26Z",
+      "headline_only": false,
+      "summary": "Hyperscale data centres hold some of the greatest concentrations of capital on earth, and the piece argues owners and financiers should arrange insurance through the Lloyd's marketplace now. In March, Amazon Web Services facilities in the UAE and Bahrain were struck in connection with the war on Iran. Amazon generated $42.2bn of operating cash flow in the quarter to September and spent $75.9bn on capital, against long-term debt of $173.1bn.",
+      "why_it_matters": "Single campuses now represent tens of billions of dollars, so uninsured physical, political or power losses could hit the balance sheets funding the AI build-out.",
+      "access_note": null,
+      "concept": {
+        "id": "hyperscaler_capex",
+        "label": "Hyperscaler capex"
+      }
+    },
+    {
+      "id": "s793686a8",
+      "topic": "macro_markets",
+      "subtopic": "central_banks",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "source": "ECB press releases",
+      "published": "2026-12-18T14:00:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s5abe23fb",
+      "topic": "macro_markets",
+      "subtopic": "equities",
+      "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-18T21:49:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s62f169cd",
+      "topic": "geopolitics",
+      "subtopic": "elections",
+      "title": "France passes 2027 budget, but specter of financial crisis remains",
+      "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/",
+      "source": "Politico Europe",
+      "published": "2026-12-18T20:29:27Z",
+      "headline_only": false,
+      "summary": "The French government passed next year's budget on Friday evening, finishing before the statutory deadline for the first time since 2023. The budget includes around €47 billion in new savings, including steep spending cuts and an extended temporary tax on big companies expected to raise more than €5 billion. It is projected to lower the deficit to 5% of gross domestic product next year, though the OECD judged that target unrealistic earlier this month due to anemic growth.",
+      "why_it_matters": "The vote removes immediate political risk and steadied French bond yields, but weak growth and a contested 2027 presidential race keep fiscal worries alive.",
+      "access_note": null,
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "s6e1abb86",
+      "topic": "geopolitics",
+      "subtopic": "middle_east_energy",
+      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T08:53:59Z",
+      "headline_only": false,
+      "summary": "Relatives of four Nepali peacekeepers have demanded accountability after the soldiers were killed. The peacekeepers died in an Israeli attack on a UN post in southern Syria. No further detail is given on the circumstances or any response.",
+      "why_it_matters": "An Israeli strike that killed UN peacekeepers adds diplomatic pressure and regional tension, a risk that can feed into Middle East risk premia.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "sac590891",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+      "source": "BBC top stories",
+      "published": "2026-12-19T07:27:23Z",
+      "headline_only": false,
+      "summary": "The US says thousands of Somali refugees could be deported. The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US. No further detail on numbers or timing is given.",
+      "why_it_matters": "A possible deportation of thousands of refugees would affect their legal status in the US and reflects the stated security grounds behind the State Department's position.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s142f4021",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
+      "source": "BBC top stories",
+      "published": "2026-12-19T00:16:22Z",
+      "headline_only": false,
+      "summary": "Luigi Mangione has been sentenced to more than 35 years in prison. He admitted to killing healthcare boss Brian Thompson in New York in 2024. The sentencing included emotional testimony and an apology.",
+      "why_it_matters": "The sentence brings a conclusion to a case involving the killing of a healthcare executive, a high-profile event for the sector.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": null,
+  "quiz": [
+    {
+      "id": "2026-12-19-sffeec323",
+      "story_id": "sffeec323",
+      "topic": "insurance",
+      "question": "Why are underwriters in the middle of the market turning toward consortia, according to Shallow's outlook?",
+      "options": [
+        "Lead underwriters face lower capital requirements in consortia",
+        "Brokers are refusing to bring risks to consortia",
+        "Broker facilities are shrinking their open market business",
+        "Consortia are expected to replace broker facilities soon"
+      ],
+      "answer": 2,
+      "explanation": "Facilities take open market share, leaving middle underwriters less business, so they look to consortia to stay in the flow.",
+      "evidence": "broker facilities have left the \"squeezed middle\" with a shrinking share of open market business to compete for",
+      "tests": "why",
+      "concept": {
+        "id": "mgas",
+        "label": "MGAs and delegated authority"
+      }
+    },
+    {
+      "id": "2026-12-19-s9b5f10d6",
+      "story_id": "s9b5f10d6",
+      "topic": "insurance",
+      "question": "What do Atrium's new backers for Syndicates 609 and 2026 mainly give it?",
+      "options": [
+        "Exemption from Lloyd's solvency capital requirements",
+        "Funding sources besides long-standing individual members",
+        "Reinsurance protection paid for by pension funds",
+        "Lower cost of capital than CRC Group offers"
+      ],
+      "answer": 1,
+      "explanation": "Outside financial investors supply capital that lets Atrium grow without relying only on the traditional individual backers.",
+      "evidence": "which gives managing agents like Atrium capital to grow beyond traditional Names.",
+      "tests": "why",
+      "concept": {
+        "id": "lloyds",
+        "label": "How Lloyd's works"
+      }
+    },
+    {
+      "id": "2026-12-19-s3c92437c",
+      "story_id": "s3c92437c",
+      "topic": "ai_markets",
+      "question": "What is Anthropic offering $100 million to do with its AI agents' biology output?",
+      "options": [
+        "Test Claude's biology ideas",
+        "Buy academic labs outright",
+        "License DNA enzymes to biotech firms",
+        "Train agents on shark genomes"
+      ],
+      "answer": 0,
+      "explanation": "The money is offered to test the ideas the AI agents generated.",
+      "evidence": "Anthropic is offering $100 million to test Claude's biology ideas.",
+      "tests": "fact",
+      "concept": {
+        "id": "agents",
+        "label": "Agents"
+      }
+    },
+    {
+      "id": "2026-12-19-sa1ef13b3",
+      "story_id": "sa1ef13b3",
+      "topic": "ai_markets",
+      "question": "Why does the piece argue data centre owners should arrange insurance now?",
+      "options": [
+        "Lloyd's has announced a new data centre capacity limit",
+        "Single campuses hold huge capital exposed to uninsured losses",
+        "Amazon's operating cash flow can no longer cover its debt",
+        "Regulators will soon require cover for AI facilities"
+      ],
+      "answer": 1,
+      "explanation": "Because so much capital sits in single sites, an uninsured loss could damage the balance sheets funding them.",
+      "evidence": "Hyperscale data centres hold some of the greatest concentrations of capital on earth",
+      "tests": "why",
+      "concept": {
+        "id": "hyperscaler_capex",
+        "label": "Hyperscaler capex"
+      }
+    },
+    {
+      "id": "2026-12-19-s62f169cd",
+      "story_id": "s62f169cd",
+      "topic": "geopolitics",
+      "question": "Why do fiscal worries in France persist despite the budget passing?",
+      "options": [
+        "The tax on big companies was ended",
+        "The budget passed after the statutory deadline",
+        "Bond yields rose sharply after the vote",
+        "Growth is weak and the deficit target looks unrealistic"
+      ],
+      "answer": 3,
+      "explanation": "Weak growth makes the 5% deficit target doubtful, so concerns remain even with the vote done.",
+      "evidence": "the OECD judged that target unrealistic earlier this month due to anemic growth",
+      "tests": "why",
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "2026-12-19-s6e1abb86",
+      "story_id": "s6e1abb86",
+      "topic": "geopolitics",
+      "question": "Which outcome follows most directly from an Israeli strike on a UN post that killed peacekeepers?",
+      "options": [
+        "Lower risk premia as regional tensions ease",
+        "More diplomatic friction and added regional uncertainty",
+        "Nepal ending all its UN troop contributions",
+        "A formal Israeli apology accepted by Nepal"
+      ],
+      "answer": 1,
+      "explanation": "Killing UN peacekeepers strains diplomacy and raises tension, which can push up the risk premia attached to the region.",
+      "evidence": "adds diplomatic pressure and regional tension, a risk that can feed into Middle East risk premia.",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-19-sac590891",
+      "story_id": "sac590891",
+      "topic": "top_headlines",
+      "question": "What justification does the US give for possibly deporting thousands of Somali refugees?",
+      "options": [
+        "They represent a lasting security danger",
+        "They are straining federal welfare budgets",
+        "They were admitted without any background screening",
+        "They allegedly overstayed their granted visas"
+      ],
+      "answer": 0,
+      "explanation": "The State Department bases its position on the claim that Somali refugees pose an ongoing terrorism risk.",
+      "evidence": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-19-s142f4021",
+      "story_id": "s142f4021",
+      "topic": "top_headlines",
+      "question": "How long is Luigi Mangione's prison sentence?",
+      "options": [
+        "More than 25 years",
+        "Life without parole",
+        "More than 35 years",
+        "More than 45 years"
+      ],
+      "answer": 2,
+      "explanation": "The text states a sentence of more than 35 years.",
+      "evidence": "Luigi Mangione has been sentenced to more than 35 years in prison.",
+      "tests": "fact",
+      "concept": null
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 6
+  },
+  "issues": []
+}

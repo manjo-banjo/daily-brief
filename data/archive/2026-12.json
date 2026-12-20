@@ -4684,6 +4684,222 @@
           "source": "BBC top stories"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "stories": [
+        {
+          "id": "s796a1beb",
+          "topic": "ai_markets",
+          "headline": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+          "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s3be554c0",
+          "topic": "ai_markets",
+          "headline": "Embattled South East Water put up for sale",
+          "url": "https://www.cityam.com/embattled-south-east-water-put-up-for-sale/",
+          "source": "City AM"
+        },
+        {
+          "id": "se47fa6fb",
+          "topic": "macro_markets",
+          "headline": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+          "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "sd29651d3",
+          "topic": "macro_markets",
+          "headline": "Jim Ratcliffe hits out at Burnham’s 10-year plan",
+          "url": "https://www.cityam.com/jim-ratcliffe-hits-out-at-burnhams-10-year-plan/",
+          "source": "City AM"
+        },
+        {
+          "id": "s97c7b618",
+          "topic": "geopolitics",
+          "headline": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+          "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "s3ee788dd",
+          "topic": "geopolitics",
+          "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "sc8301f3d",
+          "topic": "top_headlines",
+          "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s630a8e6f",
+          "topic": "top_headlines",
+          "headline": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+          "source": "Guardian world"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-20-s3be554c0",
+          "story_id": "s3be554c0",
+          "topic": "ai_markets",
+          "question": "Why are the owners prepared to put in a further £50m alongside the sale?",
+          "options": [
+            "To satisfy a government demand for stakes",
+            "To complete part of the dropped fundraising",
+            "To cover Macquarie's advisory fee",
+            "To improve its appeal to bidders"
+          ],
+          "answer": 3,
+          "explanation": "The extra money is meant to make the business a more appealing purchase, since the sale is expected at a big discount.",
+          "concept": null,
+          "headline": "Embattled South East Water put up for sale",
+          "url": "https://www.cityam.com/embattled-south-east-water-put-up-for-sale/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-20-se47fa6fb",
+          "story_id": "se47fa6fb",
+          "topic": "macro_markets",
+          "question": "Which competition is Sawyers now aiming at after her comeback?",
+          "options": [
+            "The LA 2028 Olympics",
+            "The 2027 World Championships",
+            "The 2030 Commonwealth Games",
+            "The 2026 European Championships"
+          ],
+          "answer": 0,
+          "explanation": "The item says her next target is the Olympic podium at LA 2028.",
+          "concept": null,
+          "headline": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+          "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-20-sd29651d3",
+          "story_id": "sd29651d3",
+          "topic": "macro_markets",
+          "question": "What did Ratcliffe blame for making Britain uninvestable?",
+          "options": [
+            "Brexit trade barriers and labour shortages",
+            "Heavy corporate taxes and a weak pound",
+            "Lords abolition and wind farm closures",
+            "Union power and high energy costs"
+          ],
+          "answer": 3,
+          "explanation": "Ratcliffe named trade unions and soaring energy prices as the reasons Britain is uninvestable.",
+          "concept": null,
+          "headline": "Jim Ratcliffe hits out at Burnham’s 10-year plan",
+          "url": "https://www.cityam.com/jim-ratcliffe-hits-out-at-burnhams-10-year-plan/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-20-s97c7b618",
+          "story_id": "s97c7b618",
+          "topic": "geopolitics",
+          "question": "How many people were wounded in the Russian strikes on Zaporizhzhia, per Zelenskyy?",
+          "options": [
+            "62",
+            "75",
+            "65",
+            "55"
+          ],
+          "answer": 2,
+          "explanation": "Zelenskyy said 65 people were wounded in the past 24 hours.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+          "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-20-s3ee788dd",
+          "story_id": "s3ee788dd",
+          "topic": "geopolitics",
+          "question": "Which follows from the story for commodity markets?",
+          "options": [
+            "A Saudi-Houthi truce would trim risk premiums",
+            "Confirmed casualties could force a Saudi output cut",
+            "Easing Red Sea tensions could lower gas prices",
+            "Higher supply risk could push energy prices up"
+          ],
+          "answer": 3,
+          "explanation": "Attacks on Saudi energy sites and port threats raise supply risk, which can lift oil and gas prices.",
+          "concept": {
+            "id": "geopolitics_and_markets",
+            "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+          },
+          "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "2026-12-20-sc8301f3d",
+          "story_id": "sc8301f3d",
+          "topic": "top_headlines",
+          "question": "Whose calls came before the Tel Aviv protests?",
+          "options": [
+            "Opposition party leaders",
+            "Former prime minister Netanyahu",
+            "A trade union federation",
+            "Eisenkot himself"
+          ],
+          "answer": 1,
+          "explanation": "The item says the protests followed calls from Netanyahu, the former prime minister.",
+          "concept": null,
+          "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-20-s630a8e6f",
+          "story_id": "s630a8e6f",
+          "topic": "top_headlines",
+          "question": "What is the minimum number killed in such US strikes since the campaign began?",
+          "options": [
+            "267",
+            "257",
+            "247",
+            "275"
+          ],
+          "answer": 1,
+          "explanation": "The item puts the death toll at at least 257.",
+          "concept": null,
+          "headline": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-20-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "What weakness does an index short have as a hedge for this portfolio?",
+          "options": [
+            "It forces the investor to sell holdings",
+            "It may not mirror the shares owned",
+            "Its gains are capped by margin rules",
+            "It only pays out if energy prices fall"
+          ],
+          "answer": 1,
+          "explanation": "A broad index can move differently from the particular companies held, so the hedge may offset losses imperfectly.",
+          "concept": {
+            "id": "hedging",
+            "label": "Hedging"
+          },
+          "headline": "Hedging UK industrial equity exposure against energy-cost risk",
+          "url": "https://www.cityam.com/jim-ratcliffe-hits-out-at-burnhams-10-year-plan/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

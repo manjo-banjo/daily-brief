@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T11:08:53+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 5,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "s796a1beb",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+      "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-20T00:00:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s3be554c0",
+      "topic": "ai_markets",
+      "subtopic": "market_implications",
+      "title": "Embattled South East Water put up for sale",
+      "url": "https://www.cityam.com/embattled-south-east-water-put-up-for-sale/",
+      "source": "City AM",
+      "published": "2026-12-20T09:44:00Z",
+      "headline_only": false,
+      "summary": "The owners of South East Water have put the utility up for sale after abandoning a £250m fundraising plan last week. Macquarie Capital has been hired as adviser to find a buyer for the whole business, which supplies 2.4m customers in Kent. The sale is expected to come at a significant discount to the £2bn valuation from March of this year, and the owners are prepared to put in a further £50m to make the firm more attractive to buyers.",
+      "why_it_matters": "A bond that failed to attract investors despite an 11 per cent yield, plus a government pledge to take stakes in failing utilities, raises the loss risk for private owners of UK water.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "se47fa6fb",
+      "topic": "macro_markets",
+      "subtopic": "commodities",
+      "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+      "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o",
+      "source": "BBC top stories",
+      "published": "2026-12-20T09:03:42Z",
+      "headline_only": false,
+      "summary": "Jazmin Sawyers has completed a comeback from a career-threatening injury. She won major medals this year. She is now targeting the Olympic podium at LA 2028.",
+      "why_it_matters": "This is a sports story with no direct bearing on rates, currencies, commodities or equity indices, so it carries no market read-across for a UK investor.",
+      "access_note": "The story describes no tradable market, so there is no direct instrument exposure for a UK retail investor.",
+      "concept": null
+    },
+    {
+      "id": "sd29651d3",
+      "topic": "macro_markets",
+      "subtopic": "commodities",
+      "title": "Jim Ratcliffe hits out at Burnham’s 10-year plan",
+      "url": "https://www.cityam.com/jim-ratcliffe-hits-out-at-burnhams-10-year-plan/",
+      "source": "City AM",
+      "published": "2026-12-20T10:10:14Z",
+      "headline_only": false,
+      "summary": "Sir Jim Ratcliffe, owner of chemicals group Ineos, has criticised Andy Burnham's 10-year plan, saying trade unions and soaring energy prices have made Britain uninvestable. The plan includes abolishing the Lords and reindustrialising the UK, and Ratcliffe said it won't reverse \"years of wrong choices\". Burnham conceded last week that UK energy costs are \"among the highest in Europe\", and said switching off wind farms and switching on gas plants cost the billpayer £2bn last year.",
+      "why_it_matters": "High energy costs and doubts over investment are a cost and growth risk for UK industrial companies, which matters for anyone holding UK equities or funds.",
+      "access_note": "A UK retail investor can get exposure to UK companies through shares, equity funds and ETFs, spread bets and CFDs, and to energy prices through commodity ETFs, futures and options.",
+      "concept": null
+    },
+    {
+      "id": "s97c7b618",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+      "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/",
+      "source": "Politico Europe",
+      "published": "2026-12-20T10:21:31Z",
+      "headline_only": false,
+      "summary": "Four people were killed and 65 wounded, including two children, in Russian strikes on Zaporizhzhia in the past 24 hours, according to Ukrainian President Volodymyr Zelenskyy. A damaged substation left more than 40,000 families without electricity, and he said Moscow struck seven Ukrainian regions over the past week with around 2,200 attack drones, more than 1,000 aerial bombs and 25 missiles. Russia separately accused Ukraine of launching more than 200 drones and missiles at the Kerch Bridge, halting traffic, while Ukraine has not commented.",
+      "why_it_matters": "Sustained attacks on power infrastructure and on the Kerch Bridge, a key supply route for Russian forces in southern Ukraine, show the war's pressure on both sides' logistics is not easing.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s3ee788dd",
+      "topic": "geopolitics",
+      "subtopic": "middle_east_energy",
+      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T09:24:33Z",
+      "headline_only": false,
+      "summary": "The Saudi-led coalition says a Houthi drone hit the Khazeen gas facility in Jeddah. The attack came hours after the Houthis warned they would target Saudi Red Sea ports. No further detail on damage or casualties is given.",
+      "why_it_matters": "Houthi strikes on Saudi energy sites and threats to Red Sea ports raise the risk to Gulf energy infrastructure and shipping, which can feed into oil and gas prices.",
+      "access_note": null,
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "sc8301f3d",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+      "source": "BBC top stories",
+      "published": "2026-12-20T09:24:29Z",
+      "headline_only": false,
+      "summary": "Thousands of people took to the streets in Tel Aviv in protests that have turned violent. The protests followed calls from the former prime minister Benjamin Netanyahu. Eisenkot said the government \"will not surrender\".",
+      "why_it_matters": "Violent street protests in Israel point to rising domestic political tension, which can affect government stability and how the country is perceived by investors and allies.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s630a8e6f",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+      "source": "Guardian world",
+      "published": "2026-12-19T22:47:05Z",
+      "headline_only": false,
+      "summary": "The US military says it killed four people in a strike on a small boat in the Caribbean Sea on Saturday. A separate attack on a vessel in the eastern Pacific Ocean left three survivors. The strikes bring the number of people killed in such attacks to at least 257 since the Trump administration began targeting those it calls \"narco-terrorists\" in September 2025.",
+      "why_it_matters": "The strikes show the Trump administration continuing and sustaining a deadly military campaign against alleged drug traffickers in Latin America, with a rising death toll.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": {
+    "id": "idea",
+    "topic": "macro_markets",
+    "title": "Hedging UK industrial equity exposure against energy-cost risk",
+    "based_on": "sd29651d3",
+    "url": "https://www.cityam.com/jim-ratcliffe-hits-out-at-burnhams-10-year-plan/",
+    "source": "City AM",
+    "what_the_trade_is": "The view is that high UK energy costs, which Burnham conceded are \"among the highest in Europe\", could weigh on UK industrial companies. An investor already holding UK industrial shares might offset that risk rather than sell the holding.",
+    "how_it_is_expressed": "It is a hedge: a short position in a UK equity index sized against the existing portfolio, so that losses on the shares are partly offset by gains on the short if UK equities fall. The hedge limits both downside and upside.",
+    "retail_access": "A UK retail investor could use spread bets or CFDs on a UK index, or put options, or inverse ETFs where available. Spread bets and CFDs are leveraged and need margin, so losses can exceed the initial deposit; spread bet gains are generally free of capital gains tax, but tax treatment depends on individual circumstances.",
+    "what_makes_it_work": "UK equities, or the industrial stocks held, would need to fall enough for the short position's gains to offset the losses on the shares.",
+    "what_breaks_it": "If UK shares rise, the hedge loses money and cancels gains, and an index hedge may not track the specific companies held.",
+    "concept": {
+      "id": "hedging",
+      "label": "Hedging"
+    },
+    "disclaimer": "An explanation of a trade in the news, not a recommendation."
+  },
+  "quiz": [
+    {
+      "id": "2026-12-20-s3be554c0",
+      "story_id": "s3be554c0",
+      "topic": "ai_markets",
+      "question": "Why are the owners prepared to put in a further £50m alongside the sale?",
+      "options": [
+        "To satisfy a government demand for stakes",
+        "To complete part of the dropped fundraising",
+        "To cover Macquarie's advisory fee",
+        "To improve its appeal to bidders"
+      ],
+      "answer": 3,
+      "explanation": "The extra money is meant to make the business a more appealing purchase, since the sale is expected at a big discount.",
+      "evidence": "the owners are prepared to put in a further £50m to make the firm more attractive to buyers",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-20-se47fa6fb",
+      "story_id": "se47fa6fb",
+      "topic": "macro_markets",
+      "question": "Which competition is Sawyers now aiming at after her comeback?",
+      "options": [
+        "The LA 2028 Olympics",
+        "The 2027 World Championships",
+        "The 2030 Commonwealth Games",
+        "The 2026 European Championships"
+      ],
+      "answer": 0,
+      "explanation": "The item says her next target is the Olympic podium at LA 2028.",
+      "evidence": "She is now targeting the Olympic podium at LA 2028.",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-20-sd29651d3",
+      "story_id": "sd29651d3",
+      "topic": "macro_markets",
+      "question": "What did Ratcliffe blame for making Britain uninvestable?",
+      "options": [
+        "Brexit trade barriers and labour shortages",
+        "Heavy corporate taxes and a weak pound",
+        "Lords abolition and wind farm closures",
+        "Union power and high energy costs"
+      ],
+      "answer": 3,
+      "explanation": "Ratcliffe named trade unions and soaring energy prices as the reasons Britain is uninvestable.",
+      "evidence": "trade unions and soaring energy prices have made Britain uninvestable",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-20-s97c7b618",
+      "story_id": "s97c7b618",
+      "topic": "geopolitics",
+      "question": "How many people were wounded in the Russian strikes on Zaporizhzhia, per Zelenskyy?",
+      "options": [
+        "62",
+        "75",
+        "65",
+        "55"
+      ],
+      "answer": 2,
+      "explanation": "Zelenskyy said 65 people were wounded in the past 24 hours.",
+      "evidence": "Four people were killed and 65 wounded, including two children",
+      "tests": "fact",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-20-s3ee788dd",
+      "story_id": "s3ee788dd",
+      "topic": "geopolitics",
+      "question": "Which follows from the story for commodity markets?",
+      "options": [
+        "A Saudi-Houthi truce would trim risk premiums",
+        "Confirmed casualties could force a Saudi output cut",
+        "Easing Red Sea tensions could lower gas prices",
+        "Higher supply risk could push energy prices up"
+      ],
+      "answer": 3,
+      "explanation": "Attacks on Saudi energy sites and port threats raise supply risk, which can lift oil and gas prices.",
+      "evidence": "raise the risk to Gulf energy infrastructure and shipping, which can feed into oil and gas prices",
+      "tests": "why",
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "2026-12-20-sc8301f3d",
+      "story_id": "sc8301f3d",
+      "topic": "top_headlines",
+      "question": "Whose calls came before the Tel Aviv protests?",
+      "options": [
+        "Opposition party leaders",
+        "Former prime minister Netanyahu",
+        "A trade union federation",
+        "Eisenkot himself"
+      ],
+      "answer": 1,
+      "explanation": "The item says the protests followed calls from Netanyahu, the former prime minister.",
+      "evidence": "The protests followed calls from the former prime minister Benjamin Netanyahu.",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-20-s630a8e6f",
+      "story_id": "s630a8e6f",
+      "topic": "top_headlines",
+      "question": "What is the minimum number killed in such US strikes since the campaign began?",
+      "options": [
+        "267",
+        "257",
+        "247",
+        "275"
+      ],
+      "answer": 1,
+      "explanation": "The item puts the death toll at at least 257.",
+      "evidence": "to at least 257 since the Trump administration began targeting those it calls \"narco-terrorists\" in September 2025",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-20-idea",
+      "story_id": "idea",
+      "topic": "macro_markets",
+      "question": "What weakness does an index short have as a hedge for this portfolio?",
+      "options": [
+        "It forces the investor to sell holdings",
+        "It may not mirror the shares owned",
+        "Its gains are capped by margin rules",
+        "It only pays out if energy prices fall"
+      ],
+      "answer": 1,
+      "explanation": "A broad index can move differently from the particular companies held, so the hedge may offset losses imperfectly.",
+      "evidence": "an index hedge may not track the specific companies held",
+      "tests": "why",
+      "concept": {
+        "id": "hedging",
+        "label": "Hedging"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 5
+  },
+  "issues": []
+}

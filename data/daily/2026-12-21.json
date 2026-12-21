@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T13:31:11+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 4,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "sbb720ce2",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "Allianz to establish Syndicate 1891 at Lloyd’s",
+      "url": "https://www.reinsurancene.ws/allianz-to-establish-syndicate-1891-at-lloyds/",
+      "source": "Reinsurance News",
+      "published": "2026-12-21T10:00:22Z",
+      "headline_only": false,
+      "summary": "Allianz has announced a new reinsurance syndicate at Lloyd’s, Syndicate 1891, which will write a quota share of Allianz Re’s third-party reinsurance portfolio. It has Lloyd’s permission to underwrite and is expected to begin on 1 January 2027, under a multi-year agreement with capital partners including GIC, Gallatin Point Capital and Henry Costa Partners. It will be Allianz’s third syndicate at Lloyd’s, following plans for Allianz Commercial 1893, which is also due to start trading on 1 January 2027.",
+      "why_it_matters": "Large insurers are pairing their underwriting with third-party capital through Lloyd’s London Bridge 2 framework, with Zurich and AXA also launching reinsurance syndicates this December.",
+      "access_note": null,
+      "concept": {
+        "id": "lloyds",
+        "label": "How Lloyd's works"
+      }
+    },
+    {
+      "id": "sde897453",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "Best of Artemis, week ending December 20th 2026",
+      "url": "https://www.artemis.bm/news/best-of-artemis-week-ending-december-20th-2026/",
+      "source": "Artemis",
+      "published": "2026-12-21T07:30:13Z",
+      "headline_only": false,
+      "summary": "Artemis has listed its ten most read articles for the week ending December 20th 2026, covering catastrophe bonds, ILS and reinsurance capital. Catastrophe bond issuance in 2026 has reached $25.9 billion, beating the record of $25.6 billion set in 2025. Beazley priced its fifth Rule 144A cyber cat bond, PoleStar Re Ltd. (Series 5), at the middle of initial spread guidance to secure $200 million of excess-of-loss cyber reinsurance protection, while Comcast is seeking $200 million or more of wildfire protection through Hephaestus Re Ltd. (Series 2026-1) in its first cat bond as sponsor.",
+      "why_it_matters": "Record issuance and new sponsors such as Comcast, alongside repeat cyber issuance from Beazley, show the cat bond market widening in both investor demand and perils covered.",
+      "access_note": null,
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "s66882f11",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+      "source": "BBC top stories",
+      "published": "2026-12-21T13:12:53Z",
+      "headline_only": false,
+      "summary": "China has threatened 'measures' against US laws that would restrict AI chip exports. This follows Nvidia's Jensen Huang being questioned by Congress. Lawmakers pressed him on whether he knew chips were being smuggled into China.",
+      "why_it_matters": "Tighter US export rules could draw Chinese retaliation, adding policy risk to Nvidia and the wider AI chip trade.",
+      "access_note": null,
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "s12509455",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "US Senate passes ‘sweeping’ chip export control legislation in wake of Nvidia scandal",
+      "url": "https://www.cityam.com/us-senate-passes-sweeping-chip-export-control-legislation-in-wake-of-nvidia-scandal/",
+      "source": "City AM",
+      "published": "2026-12-21T09:55:44Z",
+      "headline_only": false,
+      "summary": "The US Senate has unanimously passed the Export Controls Modernisation Act, which aims to curb China's access to high-powered US chip-making technology. Once signed into law, it will give Congress powers over advanced chip exports and require firms to track their chips to combat smuggling. It combines versions of the AI Overwatch Act, the Chip Security Act and the Match Act, and still needs to pass the House; Nvidia shares were up 2.8 per cent at $145.26 in pre-market trading on Monday.",
+      "why_it_matters": "Congress gaining powers over advanced chip exports and tracking duties for firms add compliance and policy risk for Nvidia, though the market shrugged it off pre-market.",
+      "access_note": null,
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "sd70e21e1",
+      "topic": "macro_markets",
+      "subtopic": "central_banks",
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "source": "ECB press releases",
+      "published": "2026-12-21T00:00:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s2f90cb8a",
+      "topic": "macro_markets",
+      "subtopic": "rates",
+      "title": "U.S. PCE Inflation Data Could Move Treasury Yields, Dollar",
+      "url": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-21T11:02:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sc49dbfcc",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Europe’s US charm offensive faces reality check",
+      "url": "https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/",
+      "source": "Politico Europe",
+      "published": "2026-12-20T17:00:00Z",
+      "headline_only": false,
+      "summary": "Senior EU lawmakers want to deepen ties with the US Congress after the Democrats won control of the House and Senate in the midterms. European Parliament members will travel to Washington in the new year, with Brando Benifei leading a group in mid-March and Bernd Lange meeting Richard Neal in early February. Their agenda covers Ukraine, AI, trade, semiconductor export controls and supply chains, though MEPs are tempering expectations because Congress may have limited attention to spare.",
+      "why_it_matters": "A Democratic Congress may soften the trade and Ukraine stance, but the bipartisan MATCH Act on chip equipment export controls to China could still hit European firms such as ASML.",
+      "access_note": null,
+      "concept": {
+        "id": "institutions",
+        "label": "The main institutions (EU, NATO, G7, UN)"
+      }
+    },
+    {
+      "id": "sfcc666f3",
+      "topic": "geopolitics",
+      "subtopic": "middle_east_energy",
+      "title": "Emmanuel Macron to visit soldiers in Lebanon",
+      "url": "https://www.france24.com/en/emmanuel-macron-to-visit-soldiers-in-lebanon",
+      "source": "France 24",
+      "published": "2026-12-21T09:21:16Z",
+      "headline_only": false,
+      "summary": "French President Emmanuel Macron is due to arrive in Lebanon to visit French peacekeepers. Around 700 of them are serving with the UN peacekeeping force. His visit follows a weekend in which Hezbollah supporters held their largest rally in weeks in Beirut, where one supporter was killed and several others injured.",
+      "why_it_matters": "Tension in Beirut around a French presidential visit to UN troops highlights the security risks in Lebanon, a flashpoint that can feed into Middle East risk sentiment.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "scef23bfc",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "source": "Guardian world",
+      "published": "2026-12-21T02:00:16Z",
+      "headline_only": false,
+      "summary": "Hezbollah's chief warned that the group's protest against the Lebanese authorities has \"no limits\" while addressing a crowd in central Beirut on Sunday. The crowd was about 200,000 backers, and he claimed the authorities are \"under American tutelage\". The army later said shots fired at the protesters killed one person.",
+      "why_it_matters": "A large rally by an Iran-backed group, met with fatal gunfire, raises the risk of wider unrest in Lebanon and the region.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sdd27fb07",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "source": "BBC top stories",
+      "published": "2026-12-21T09:41:29Z",
+      "headline_only": false,
+      "summary": "Ukraine says strikes on the Crimean Bridge have halted rail traffic. Services across the bridge have been suspended. Officials are inspecting the structure for damage.",
+      "why_it_matters": "A suspended rail link across a key bridge could disrupt transport across the route while the extent of any damage is assessed.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": null,
+  "quiz": [
+    {
+      "id": "2026-12-21-sbb720ce2",
+      "story_id": "sbb720ce2",
+      "topic": "insurance",
+      "question": "What does Allianz gain by writing part of its reinsurance book through a new Lloyd's syndicate backed by outside investors?",
+      "options": [
+        "An exit from third-party reinsurance business at Allianz Re",
+        "Access to outside capital alongside its own underwriting",
+        "A lower regulatory capital charge on its existing treaties",
+        "Direct control over the other syndicates' underwriting decisions"
+      ],
+      "answer": 1,
+      "explanation": "The syndicate lets Allianz combine its own underwriting with money from investors such as GIC and Gallatin Point, which is the trend the story describes.",
+      "evidence": "Large insurers are pairing their underwriting with third-party capital through Lloyd’s London Bridge 2 framework",
+      "tests": "why",
+      "concept": {
+        "id": "lloyds",
+        "label": "How Lloyd's works"
+      }
+    },
+    {
+      "id": "2026-12-21-sde897453",
+      "story_id": "sde897453",
+      "topic": "insurance",
+      "question": "How much catastrophe bond issuance had 2026 reached by this week?",
+      "options": [
+        "$25.9 billion",
+        "$26.4 billion",
+        "$24.9 billion",
+        "$25.6 billion"
+      ],
+      "answer": 0,
+      "explanation": "2026 issuance reached $25.9 billion, which beat the previous record of $25.6 billion.",
+      "evidence": "Catastrophe bond issuance in 2026 has reached $25.9 billion, beating the record of $25.6 billion set in 2025.",
+      "tests": "fact",
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "2026-12-21-s66882f11",
+      "story_id": "s66882f11",
+      "topic": "ai_markets",
+      "question": "What came just before China's threat of 'measures'?",
+      "options": [
+        "Congress questioning Nvidia's chief about chip smuggling",
+        "A US ban on Chinese chip imports",
+        "Nvidia reporting weaker sales into China",
+        "Senate approval of new tariffs on Chinese goods"
+      ],
+      "answer": 0,
+      "explanation": "China's threat followed Huang being questioned by Congress, where lawmakers pressed him on chip smuggling.",
+      "evidence": "This follows Nvidia's Jensen Huang being questioned by Congress.",
+      "tests": "why",
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "2026-12-21-s12509455",
+      "story_id": "s12509455",
+      "topic": "ai_markets",
+      "question": "How does the Senate-passed act try to curb chip smuggling?",
+      "options": [
+        "Firms must track their chips",
+        "Chip fabrication must move onshore",
+        "Chip designs must be licensed to US partners",
+        "Chip sales to China need quarterly reports"
+      ],
+      "answer": 0,
+      "explanation": "The act requires companies to track their chips, which is how it aims to combat smuggling.",
+      "evidence": "require firms to track their chips to combat smuggling",
+      "tests": "why",
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "2026-12-21-sc49dbfcc",
+      "story_id": "sc49dbfcc",
+      "topic": "geopolitics",
+      "question": "Why are MEPs tempering expectations for their Washington visits?",
+      "options": [
+        "Democrats oppose deeper ties with the EU",
+        "Trade talks were already concluded last year",
+        "US lawmakers may be too busy for them",
+        "Ukraine has dropped off the agenda"
+      ],
+      "answer": 2,
+      "explanation": "MEPs expect Congress may not have much attention to give them, so they are keeping hopes low.",
+      "evidence": "MEPs are tempering expectations because Congress may have limited attention to spare",
+      "tests": "why",
+      "concept": {
+        "id": "institutions",
+        "label": "The main institutions (EU, NATO, G7, UN)"
+      }
+    },
+    {
+      "id": "2026-12-21-sfcc666f3",
+      "story_id": "sfcc666f3",
+      "topic": "geopolitics",
+      "question": "Roughly how many French peacekeepers serve with the UN force in Lebanon?",
+      "options": [
+        "About 700",
+        "About 500",
+        "About 900",
+        "About 1,200"
+      ],
+      "answer": 0,
+      "explanation": "The text says around 700 French peacekeepers serve with the UN force.",
+      "evidence": "Around 700 of them are serving with the UN peacekeeping force.",
+      "tests": "fact",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-21-scef23bfc",
+      "story_id": "scef23bfc",
+      "topic": "top_headlines",
+      "question": "What did Hezbollah's chief accuse the Lebanese authorities of?",
+      "options": [
+        "Taking orders from Tehran",
+        "Colluding with Israeli officials",
+        "Being under American influence",
+        "Funding rival militias"
+      ],
+      "answer": 2,
+      "explanation": "He said the authorities are under American tutelage, meaning under US influence.",
+      "evidence": "he claimed the authorities are \"under American tutelage\"",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-21-sdd27fb07",
+      "story_id": "sdd27fb07",
+      "topic": "top_headlines",
+      "question": "What was the immediate effect of the strikes on the Crimean Bridge, according to Ukraine?",
+      "options": [
+        "Officials declared the structure destroyed",
+        "Russia halted all inspections there",
+        "Road traffic was moved onto ferries",
+        "Rail services across it were suspended"
+      ],
+      "answer": 3,
+      "explanation": "The strikes halted rail traffic, and services across the bridge were suspended while damage is checked.",
+      "evidence": "Ukraine says strikes on the Crimean Bridge have halted rail traffic.",
+      "tests": "why",
+      "concept": null
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 6
+  },
+  "issues": []
+}

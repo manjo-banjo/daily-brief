@@ -4900,6 +4900,245 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "stories": [
+        {
+          "id": "sbb720ce2",
+          "topic": "insurance",
+          "headline": "Allianz to establish Syndicate 1891 at Lloyd’s",
+          "url": "https://www.reinsurancene.ws/allianz-to-establish-syndicate-1891-at-lloyds/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "sde897453",
+          "topic": "insurance",
+          "headline": "Best of Artemis, week ending December 20th 2026",
+          "url": "https://www.artemis.bm/news/best-of-artemis-week-ending-december-20th-2026/",
+          "source": "Artemis"
+        },
+        {
+          "id": "s66882f11",
+          "topic": "ai_markets",
+          "headline": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s12509455",
+          "topic": "ai_markets",
+          "headline": "US Senate passes ‘sweeping’ chip export control legislation in wake of Nvidia scandal",
+          "url": "https://www.cityam.com/us-senate-passes-sweeping-chip-export-control-legislation-in-wake-of-nvidia-scandal/",
+          "source": "City AM"
+        },
+        {
+          "id": "sd70e21e1",
+          "topic": "macro_markets",
+          "headline": "Philip R. Lane: The December 2026 monetary policy decision",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+          "source": "ECB press releases"
+        },
+        {
+          "id": "s2f90cb8a",
+          "topic": "macro_markets",
+          "headline": "U.S. PCE Inflation Data Could Move Treasury Yields, Dollar",
+          "url": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "sc49dbfcc",
+          "topic": "geopolitics",
+          "headline": "Europe’s US charm offensive faces reality check",
+          "url": "https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "sfcc666f3",
+          "topic": "geopolitics",
+          "headline": "Emmanuel Macron to visit soldiers in Lebanon",
+          "url": "https://www.france24.com/en/emmanuel-macron-to-visit-soldiers-in-lebanon",
+          "source": "France 24"
+        },
+        {
+          "id": "scef23bfc",
+          "topic": "top_headlines",
+          "headline": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+          "source": "Guardian world"
+        },
+        {
+          "id": "sdd27fb07",
+          "topic": "top_headlines",
+          "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "source": "BBC top stories"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-21-sbb720ce2",
+          "story_id": "sbb720ce2",
+          "topic": "insurance",
+          "question": "What does Allianz gain by writing part of its reinsurance book through a new Lloyd's syndicate backed by outside investors?",
+          "options": [
+            "An exit from third-party reinsurance business at Allianz Re",
+            "Access to outside capital alongside its own underwriting",
+            "A lower regulatory capital charge on its existing treaties",
+            "Direct control over the other syndicates' underwriting decisions"
+          ],
+          "answer": 1,
+          "explanation": "The syndicate lets Allianz combine its own underwriting with money from investors such as GIC and Gallatin Point, which is the trend the story describes.",
+          "concept": {
+            "id": "lloyds",
+            "label": "How Lloyd's works"
+          },
+          "headline": "Allianz to establish Syndicate 1891 at Lloyd’s",
+          "url": "https://www.reinsurancene.ws/allianz-to-establish-syndicate-1891-at-lloyds/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-21-sde897453",
+          "story_id": "sde897453",
+          "topic": "insurance",
+          "question": "How much catastrophe bond issuance had 2026 reached by this week?",
+          "options": [
+            "$25.9 billion",
+            "$26.4 billion",
+            "$24.9 billion",
+            "$25.6 billion"
+          ],
+          "answer": 0,
+          "explanation": "2026 issuance reached $25.9 billion, which beat the previous record of $25.6 billion.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "Best of Artemis, week ending December 20th 2026",
+          "url": "https://www.artemis.bm/news/best-of-artemis-week-ending-december-20th-2026/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-21-s66882f11",
+          "story_id": "s66882f11",
+          "topic": "ai_markets",
+          "question": "What came just before China's threat of 'measures'?",
+          "options": [
+            "Congress questioning Nvidia's chief about chip smuggling",
+            "A US ban on Chinese chip imports",
+            "Nvidia reporting weaker sales into China",
+            "Senate approval of new tariffs on Chinese goods"
+          ],
+          "answer": 0,
+          "explanation": "China's threat followed Huang being questioned by Congress, where lawmakers pressed him on chip smuggling.",
+          "concept": {
+            "id": "chip_supply_chain",
+            "label": "The chip and compute supply chain"
+          },
+          "headline": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-21-s12509455",
+          "story_id": "s12509455",
+          "topic": "ai_markets",
+          "question": "How does the Senate-passed act try to curb chip smuggling?",
+          "options": [
+            "Firms must track their chips",
+            "Chip fabrication must move onshore",
+            "Chip designs must be licensed to US partners",
+            "Chip sales to China need quarterly reports"
+          ],
+          "answer": 0,
+          "explanation": "The act requires companies to track their chips, which is how it aims to combat smuggling.",
+          "concept": {
+            "id": "chip_supply_chain",
+            "label": "The chip and compute supply chain"
+          },
+          "headline": "US Senate passes ‘sweeping’ chip export control legislation in wake of Nvidia scandal",
+          "url": "https://www.cityam.com/us-senate-passes-sweeping-chip-export-control-legislation-in-wake-of-nvidia-scandal/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-21-sc49dbfcc",
+          "story_id": "sc49dbfcc",
+          "topic": "geopolitics",
+          "question": "Why are MEPs tempering expectations for their Washington visits?",
+          "options": [
+            "Democrats oppose deeper ties with the EU",
+            "Trade talks were already concluded last year",
+            "US lawmakers may be too busy for them",
+            "Ukraine has dropped off the agenda"
+          ],
+          "answer": 2,
+          "explanation": "MEPs expect Congress may not have much attention to give them, so they are keeping hopes low.",
+          "concept": {
+            "id": "institutions",
+            "label": "The main institutions (EU, NATO, G7, UN)"
+          },
+          "headline": "Europe’s US charm offensive faces reality check",
+          "url": "https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-21-sfcc666f3",
+          "story_id": "sfcc666f3",
+          "topic": "geopolitics",
+          "question": "Roughly how many French peacekeepers serve with the UN force in Lebanon?",
+          "options": [
+            "About 700",
+            "About 500",
+            "About 900",
+            "About 1,200"
+          ],
+          "answer": 0,
+          "explanation": "The text says around 700 French peacekeepers serve with the UN force.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Emmanuel Macron to visit soldiers in Lebanon",
+          "url": "https://www.france24.com/en/emmanuel-macron-to-visit-soldiers-in-lebanon",
+          "source": "France 24"
+        },
+        {
+          "id": "2026-12-21-scef23bfc",
+          "story_id": "scef23bfc",
+          "topic": "top_headlines",
+          "question": "What did Hezbollah's chief accuse the Lebanese authorities of?",
+          "options": [
+            "Taking orders from Tehran",
+            "Colluding with Israeli officials",
+            "Being under American influence",
+            "Funding rival militias"
+          ],
+          "answer": 2,
+          "explanation": "He said the authorities are under American tutelage, meaning under US influence.",
+          "concept": null,
+          "headline": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-21-sdd27fb07",
+          "story_id": "sdd27fb07",
+          "topic": "top_headlines",
+          "question": "What was the immediate effect of the strikes on the Crimean Bridge, according to Ukraine?",
+          "options": [
+            "Officials declared the structure destroyed",
+            "Russia halted all inspections there",
+            "Road traffic was moved onto ferries",
+            "Rail services across it were suspended"
+          ],
+          "answer": 3,
+          "explanation": "The strikes halted rail traffic, and services across the bridge were suspended while damage is checked.",
+          "concept": null,
+          "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "source": "BBC top stories"
+        }
+      ]
     }
   ]
 }

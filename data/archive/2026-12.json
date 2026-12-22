@@ -5139,6 +5139,287 @@
           "source": "BBC top stories"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "stories": [
+        {
+          "id": "sc477e284",
+          "topic": "insurance",
+          "headline": "Competitive pressures to continue with greater scrutiny of pricing adequacy: Govrin, SiriusPoint",
+          "url": "https://www.reinsurancene.ws/competitive-pressures-to-continue-with-greater-scrutiny-of-pricing-adequacy-govrin-siriuspoint/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "sfefa9656",
+          "topic": "insurance",
+          "headline": "S6 Re cat bond marks important step for Lancashire’s capital management strategy: Group CFO Kershaw",
+          "url": "https://www.artemis.bm/news/s6-re-cat-bond-marks-important-step-for-lancashires-capital-management-strategy-group-cfo-kershaw/",
+          "source": "Artemis"
+        },
+        {
+          "id": "s9100e807",
+          "topic": "ai_markets",
+          "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s312a012d",
+          "topic": "ai_markets",
+          "headline": "2027 will be our last chance to resist an AI-fueled Orwellian world",
+          "url": "https://www.cityam.com/2027-our-last-chance-to-resist-ai-fueled-orwellian-world/",
+          "source": "City AM"
+        },
+        {
+          "id": "s9cfdfdbc",
+          "topic": "macro_markets",
+          "headline": "Final ONS public finance update of 2026: Growth down, tax receipts up",
+          "url": "https://www.cityam.com/final-ons-public-finance-update-of-2026-growth-down-tax-receipts-up/",
+          "source": "City AM"
+        },
+        {
+          "id": "s242de537",
+          "topic": "macro_markets",
+          "headline": "Stock Market Today: Chip Restrictions Send Tech Stocks Lower",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s53793040",
+          "topic": "geopolitics",
+          "headline": "Poland’s president invokes Orwell’s 1984 to block bill targeting Russian disinformation",
+          "url": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "s36a666d2",
+          "topic": "geopolitics",
+          "headline": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel",
+          "source": "Guardian world"
+        },
+        {
+          "id": "sc2ff0457",
+          "topic": "top_headlines",
+          "headline": "India bans foreigners from joining anti-government protests",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
+          "source": "BBC World"
+        },
+        {
+          "id": "s93c175e5",
+          "topic": "top_headlines",
+          "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+          "source": "BBC top stories"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-22-sc477e284",
+          "story_id": "sc477e284",
+          "topic": "insurance",
+          "question": "Given that reinsurance softening differs by class and geography, what is likely to increasingly separate stronger reinsurers from weaker ones?",
+          "options": [
+            "How much capacity they deploy, and how quickly",
+            "How large they are, and where they're based",
+            "Which lines they expand in, and underwriting discipline",
+            "Which catastrophe models they use, and how many"
+          ],
+          "answer": 2,
+          "explanation": "With softening uneven, results depend on where a reinsurer grows and how firmly it holds price and terms.",
+          "concept": {
+            "id": "underwriting_cycle",
+            "label": "The underwriting cycle"
+          },
+          "headline": "Competitive pressures to continue with greater scrutiny of pricing adequacy: Govrin, SiriusPoint",
+          "url": "https://www.reinsurancene.ws/competitive-pressures-to-continue-with-greater-scrutiny-of-pricing-adequacy-govrin-siriuspoint/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-22-sfefa9656",
+          "story_id": "sfefa9656",
+          "topic": "insurance",
+          "question": "Lancashire's first catastrophe bond ended up larger than first planned. What happened to its price, and what does that suggest?",
+          "options": [
+            "It fell, as investors were keen to buy",
+            "It rose, as Lancashire paid up for size",
+            "It rose, as investors demanded extra return",
+            "It fell, as the covered perils were narrowed"
+          ],
+          "answer": 0,
+          "explanation": "The deal grew while pricing landed at the bottom of a lowered range, which points to strong demand from investors.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "S6 Re cat bond marks important step for Lancashire’s capital management strategy: Group CFO Kershaw",
+          "url": "https://www.artemis.bm/news/s6-re-cat-bond-marks-important-step-for-lancashires-capital-management-strategy-group-cfo-kershaw/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-22-s9100e807",
+          "story_id": "s9100e807",
+          "topic": "ai_markets",
+          "question": "How could the US chip bill create risk for AI-linked shares that goes beyond the export limits themselves?",
+          "options": [
+            "Beijing retaliates, and the dispute spreads across trade",
+            "Congress widens the curbs, and software firms suffer",
+            "Nvidia is fined, and penalties spread across chipmakers",
+            "Brussels copies the curbs, and markets shrink further"
+          ],
+          "answer": 0,
+          "explanation": "China has warned of countermeasures, which could escalate the controls into a broader trade conflict.",
+          "concept": {
+            "id": "chip_supply_chain",
+            "label": "The chip and compute supply chain"
+          },
+          "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-22-s312a012d",
+          "story_id": "s312a012d",
+          "topic": "ai_markets",
+          "question": "How does the opinion writer describe the scale of Anthropic's lobbying spend against six large companies, including Google and JPMorgan Chase?",
+          "options": [
+            "Higher than all six of them added together",
+            "Roughly level with Google and Microsoft put together",
+            "Above any one of them, but below their total",
+            "Below Google's alone, but growing much faster"
+          ],
+          "answer": 0,
+          "explanation": "The writer claims Anthropic outspent the six companies combined.",
+          "concept": {
+            "id": "ai_lab_economics",
+            "label": "How AI labs make money"
+          },
+          "headline": "2027 will be our last chance to resist an AI-fueled Orwellian world",
+          "url": "https://www.cityam.com/2027-our-last-chance-to-resist-ai-fueled-orwellian-world/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-22-s9cfdfdbc",
+          "story_id": "s9cfdfdbc",
+          "topic": "macro_markets",
+          "question": "What helped UK government borrowing in November come in below what economists had expected?",
+          "options": [
+            "Cheaper debt servicing and stronger tax intake",
+            "Lower departmental spending and faster economic growth",
+            "Higher construction output and stronger VAT receipts",
+            "Lower energy subsidies and delayed capital spending"
+          ],
+          "answer": 0,
+          "explanation": "Interest costs on debt were lower and tax receipts were higher than expected.",
+          "concept": {
+            "id": "bond_prices_yields",
+            "label": "Bond prices versus yields"
+          },
+          "headline": "Final ONS public finance update of 2026: Growth down, tax receipts up",
+          "url": "https://www.cityam.com/final-ons-public-finance-update-of-2026-growth-down-tax-receipts-up/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-22-s53793040",
+          "story_id": "s53793040",
+          "topic": "geopolitics",
+          "question": "Beyond stalling action on disinformation, what follows from the Polish president's veto?",
+          "options": [
+            "Automatic EU oversight of Poland's media regulation rules",
+            "Possible EU fines over rules left unapplied",
+            "Possible delay to Poland's coming parliamentary election date",
+            "Possible suspension of Poland's vote on EU sanctions"
+          ],
+          "answer": 1,
+          "explanation": "The vetoed bill also carried overdue EU rules, so Poland remains exposed to penalties.",
+          "concept": {
+            "id": "sanctions",
+            "label": "How sanctions work"
+          },
+          "headline": "Poland’s president invokes Orwell’s 1984 to block bill targeting Russian disinformation",
+          "url": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation/",
+          "source": "Politico Europe"
+        },
+        {
+          "id": "2026-12-22-s36a666d2",
+          "story_id": "s36a666d2",
+          "topic": "geopolitics",
+          "question": "What danger has Israel's new prime minister warned could come from the recent far-right protests?",
+          "options": [
+            "A lasting breakdown in ties with the US",
+            "A swift collapse of his new governing coalition",
+            "A fresh round of war in Gaza",
+            "Serious fighting between Jewish and Arab communities"
+          ],
+          "answer": 3,
+          "explanation": "He warned that the protests could set off major clashes between Jews and Arabs.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-22-sc2ff0457",
+          "story_id": "sc2ff0457",
+          "topic": "top_headlines",
+          "question": "What happened in the weeks before India barred foreigners from anti-government protests?",
+          "options": [
+            "A foreign student was deported for praising one",
+            "A charity lost its licence for funding one",
+            "A Bollywood actor was expelled after joining one",
+            "A foreign journalist was arrested while covering one"
+          ],
+          "answer": 2,
+          "explanation": "The ban came weeks after actor Imran Khan was ordered to leave having joined a protest.",
+          "concept": null,
+          "headline": "India bans foreigners from joining anti-government protests",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
+          "source": "BBC World"
+        },
+        {
+          "id": "2026-12-22-s93c175e5",
+          "story_id": "s93c175e5",
+          "topic": "top_headlines",
+          "question": "Why is the first meeting between Trump and Israel's new prime minister worth watching for geopolitical risk?",
+          "options": [
+            "Their meeting could lock in new arms funding",
+            "Their chemistry could steer policy toward Tehran",
+            "Their rapport could decide who next governs Gaza",
+            "Their talks are due to settle oil sanctions"
+          ],
+          "answer": 1,
+          "explanation": "The personal relationship between the two leaders may influence how they deal with Iran.",
+          "concept": null,
+          "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-22-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "Which development would most directly work against the outright gilt position described?",
+          "options": [
+            "Stronger tax receipts shrinking the government's borrowing needs",
+            "Dearer oil and gas pushing yields higher",
+            "Cheaper crude dragging down government borrowing costs",
+            "Slowing growth pulling expected interest rates lower"
+          ],
+          "answer": 1,
+          "explanation": "A long gilt position loses when yields rise, and a rebound in energy prices could cause that.",
+          "concept": {
+            "id": "bond_prices_yields",
+            "label": "Bond prices versus yields"
+          },
+          "headline": "Outright gilt position on softer growth and cheaper energy",
+          "url": "https://www.cityam.com/final-ons-public-finance-update-of-2026-growth-down-tax-receipts-up/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

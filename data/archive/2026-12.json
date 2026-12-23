@@ -5420,6 +5420,299 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "stories": [
+        {
+          "id": "sdc3537e8",
+          "topic": "insurance",
+          "headline": "Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re",
+          "url": "https://www.reinsurancene.ws/sixth-street-managed-investment-vehicles-complete-acquisition-of-majority-stake-in-monument-re/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s57488ced",
+          "topic": "insurance",
+          "headline": "30th anniversary of George Town Re catastrophe bond closing – $232bn of deals in thirty years",
+          "url": "https://www.artemis.bm/news/30th-anniversary-of-george-town-re-catastrophe-bond-closing-232bn-of-deals-in-thirty-years/",
+          "source": "Artemis"
+        },
+        {
+          "id": "s411d05fc",
+          "topic": "ai_markets",
+          "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+          "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "sfe85257f",
+          "topic": "ai_markets",
+          "headline": "Meta is glasslighting me on smart glasses privacy",
+          "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+          "source": "The Verge AI"
+        },
+        {
+          "id": "s4c5092a2",
+          "topic": "macro_markets",
+          "headline": "City AM’s stock picks for 2027",
+          "url": "https://www.cityam.com/city-ams-stock-picks-for-2027/",
+          "source": "City AM"
+        },
+        {
+          "id": "s4820dfbb",
+          "topic": "macro_markets",
+          "headline": "Japan’s megabanks are betting billions on India’s credit boom",
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "source": "CNBC economy"
+        },
+        {
+          "id": "sdc654fbb",
+          "topic": "geopolitics",
+          "headline": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-top-1022-rdf",
+          "source": "DW"
+        },
+        {
+          "id": "s565dbe26",
+          "topic": "geopolitics",
+          "headline": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+          "source": "Guardian world"
+        },
+        {
+          "id": "sd074c66a",
+          "topic": "top_headlines",
+          "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "source": "Guardian world"
+        },
+        {
+          "id": "sb9c9bd6b",
+          "topic": "top_headlines",
+          "headline": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo",
+          "source": "BBC top stories"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-23-sdc3537e8",
+          "story_id": "sdc3537e8",
+          "topic": "insurance",
+          "question": "With the Monument Re transaction complete, where does ownership now stand?",
+          "options": [
+            "Hannover Re has control; Sixth Street holds a minority",
+            "Sixth Street has control; Hannover Re stays invested",
+            "Sixth Street and Hannover Re share control equally",
+            "Sixth Street owns it all; Hannover Re has exited"
+          ],
+          "answer": 1,
+          "explanation": "Sixth Street's vehicles bought a majority stake, and Hannover Re remains a key shareholder.",
+          "concept": null,
+          "headline": "Sixth Street-managed investment vehicles complete acquisition of majority stake in Monument Re",
+          "url": "https://www.reinsurancene.ws/sixth-street-managed-investment-vehicles-complete-acquisition-of-majority-stake-in-monument-re/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-23-s57488ced",
+          "story_id": "s57488ced",
+          "topic": "insurance",
+          "question": "Which of these is left out of the cumulative catastrophe bond total of more than $232 billion?",
+          "options": [
+            "Rule 144A property catastrophe bonds",
+            "Privately placed catastrophe bonds",
+            "Mortgage insurance-linked securities",
+            "Bonds covering life and health"
+          ],
+          "answer": 2,
+          "explanation": "The total excludes mortgage insurance-linked securities, while the other three types are counted.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "30th anniversary of George Town Re catastrophe bond closing – $232bn of deals in thirty years",
+          "url": "https://www.artemis.bm/news/30th-anniversary-of-george-town-re-catastrophe-bond-closing-232bn-of-deals-in-thirty-years/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-23-s411d05fc",
+          "story_id": "s411d05fc",
+          "topic": "ai_markets",
+          "question": "What remains the open test for AI developers competing on voice?",
+          "options": [
+            "Whether regulators will allow it to launch",
+            "Whether users will spend money on it",
+            "Whether rivals can build anything similar to it",
+            "Whether businesses can be offered it at all"
+          ],
+          "answer": 1,
+          "explanation": "The developers are still betting that people can be persuaded to pay for voice features.",
+          "concept": {
+            "id": "ai_lab_economics",
+            "label": "How AI labs make money"
+          },
+          "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+          "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "2026-12-23-sfe85257f",
+          "story_id": "sfe85257f",
+          "topic": "ai_markets",
+          "question": "What led Meta to draw attention to a long-standing safeguard on its smart glasses?",
+          "options": [
+            "A regulator's inquiry into recordings of bystanders",
+            "The arrival of a competing Google product",
+            "A journalist's exposé of its data collection",
+            "A company server breach involving faces and audio"
+          ],
+          "answer": 1,
+          "explanation": "Google's new glasses prompted Meta to bring up its feature for hiding faces and audio.",
+          "concept": null,
+          "headline": "Meta is glasslighting me on smart glasses privacy",
+          "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+          "source": "The Verge AI"
+        },
+        {
+          "id": "2026-12-23-s4c5092a2",
+          "story_id": "s4c5092a2",
+          "topic": "macro_markets",
+          "question": "What helps explain London shares being cushioned from the AI-related turbulence that hit some other markets?",
+          "options": [
+            "Rapid adoption of AI across its largest companies",
+            "Large holdings in fast-growing chip and software firms",
+            "Heavy reliance on precious metal miners and trading platforms",
+            "Many companies in steadier, non-tech industries"
+          ],
+          "answer": 3,
+          "explanation": "London has many consumer staples, defence and energy companies, which sheltered it from AI-driven swings.",
+          "concept": {
+            "id": "relative_value",
+            "label": "Relative-value spreads"
+          },
+          "headline": "City AM’s stock picks for 2027",
+          "url": "https://www.cityam.com/city-ams-stock-picks-for-2027/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-23-s4820dfbb",
+          "story_id": "s4820dfbb",
+          "topic": "macro_markets",
+          "question": "How does the approach of Japan's big banks to Indian lending compare with that of Western banks?",
+          "options": [
+            "Japan is committing boldly; the West is warier",
+            "Both are committing billions at a similar pace",
+            "Japan is pulling back; the West is pushing ahead",
+            "Japan is testing carefully; the West is spending heavily"
+          ],
+          "answer": 0,
+          "explanation": "Japanese banks are making billion-dollar bets while Western lenders are only cautiously considering expansion.",
+          "concept": null,
+          "headline": "Japan’s megabanks are betting billions on India’s credit boom",
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "source": "CNBC economy"
+        },
+        {
+          "id": "2026-12-23-sdc654fbb",
+          "story_id": "sdc654fbb",
+          "topic": "geopolitics",
+          "question": "What is the reason for doubting that the Christmas truce marks a lasting easing of tensions?",
+          "options": [
+            "Ukraine has refused to observe any pause",
+            "Fighting resumed within hours of its start",
+            "Russia has denied carrying out recent attacks",
+            "Russia hit hard shortly before it"
+          ],
+          "answer": 3,
+          "explanation": "Russia carried out a massive strike just ahead of the planned ceasefire.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-top-1022-rdf",
+          "source": "DW"
+        },
+        {
+          "id": "2026-12-23-s565dbe26",
+          "story_id": "s565dbe26",
+          "topic": "geopolitics",
+          "question": "Why might an oil trader pay attention to the Mar-a-Lago meeting?",
+          "options": [
+            "Washington's regional approach may now change",
+            "Netanyahu's expected return may unsettle supply",
+            "A new oil supply pact was agreed",
+            "Sanctions on regional producers are being lifted"
+          ],
+          "answer": 0,
+          "explanation": "A reset with Israel's new leader could alter Middle East policy, which influences energy markets.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-23-sd074c66a",
+          "story_id": "sd074c66a",
+          "topic": "top_headlines",
+          "question": "How could the latest US-China chip dispute end up disrupting manufacturers in third countries?",
+          "options": [
+            "Beijing may flood global markets with cheap rare earth supplies",
+            "Beijing may restrict foreign tools that use its minerals",
+            "Beijing may bar foreign chipmakers from selling in China",
+            "Washington may stop allies from buying any Chinese rare earths"
+          ],
+          "answer": 1,
+          "explanation": "China is considering applying its controls to equipment made abroad if it contains Chinese rare earths, which would reach manufacturers outside China.",
+          "concept": null,
+          "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-23-sb9c9bd6b",
+          "story_id": "sb9c9bd6b",
+          "topic": "top_headlines",
+          "question": "What prompted Britain to press again for Jimmy Lai to be freed?",
+          "options": [
+            "Warnings that he may be moved elsewhere",
+            "Reports that he has been hospitalised",
+            "Reports that he faces fresh charges",
+            "News that his sentence has been extended"
+          ],
+          "answer": 1,
+          "explanation": "The renewed call followed reports that Lai is in hospital.",
+          "concept": null,
+          "headline": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-23-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "Suppose both indices fall over the holding period. Which result would favour the suggested spread trade, before costs?",
+          "options": [
+            "Both indices drop by the same percentage amount",
+            "The FTSE 100 drops further than the Nasdaq",
+            "Neither, since it needs both markets to rise",
+            "The Nasdaq drops further than the FTSE 100"
+          ],
+          "answer": 3,
+          "explanation": "The trade is long the FTSE 100 and short the Nasdaq, so it gains if the FTSE 100 falls by less.",
+          "concept": {
+            "id": "relative_value",
+            "label": "Relative-value spreads"
+          },
+          "headline": "FTSE 100 against Nasdaq: a relative-value equity spread",
+          "url": "https://www.cityam.com/city-ams-stock-picks-for-2027/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

@@ -5713,6 +5713,245 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "stories": [
+        {
+          "id": "s59f5e82e",
+          "topic": "insurance",
+          "headline": "Northern Re to enter 2027 with $1.2bn of in-force premium, targets wider capital base: Anthony McKelvy",
+          "url": "https://www.artemis.bm/news/northern-re-to-enter-2027-with-1-2bn-of-in-force-premium-targets-wider-capital-base-anthony-mckelvy/",
+          "source": "Artemis"
+        },
+        {
+          "id": "s2e1a6b25",
+          "topic": "insurance",
+          "headline": "P&C insurers see strong profitability but slowing premium growth in 2026: Swiss Re",
+          "url": "https://www.reinsurancene.ws/pc-insurers-see-strong-profitability-but-slowing-premium-growth-in-2026-swiss-re/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s1b4114ac",
+          "topic": "ai_markets",
+          "headline": "AI is giving people an extreme case of future shock",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "s0d58bc9f",
+          "topic": "ai_markets",
+          "headline": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+          "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+          "source": "Guardian business"
+        },
+        {
+          "id": "s85e9d7fd",
+          "topic": "macro_markets",
+          "headline": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+          "url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "sdd0474b0",
+          "topic": "macro_markets",
+          "headline": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ",
+          "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "sd07eb95b",
+          "topic": "geopolitics",
+          "headline": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+          "source": "Guardian world"
+        },
+        {
+          "id": "s5194c66d",
+          "topic": "geopolitics",
+          "headline": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+          "source": "Guardian world"
+        },
+        {
+          "id": "s5ad5f9f7",
+          "topic": "top_headlines",
+          "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s0fc2cdd5",
+          "topic": "top_headlines",
+          "headline": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+          "source": "BBC top stories"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-24-s59f5e82e",
+          "story_id": "s59f5e82e",
+          "topic": "insurance",
+          "question": "What does Northern Re's expansion mean for insurers shopping for reinsurance?",
+          "options": [
+            "They find new capacity mainly in short-tail property",
+            "They must buy cover one programme at a time",
+            "They gain another source of whole account protection",
+            "They lose a source of whole account protection"
+          ],
+          "answer": 2,
+          "explanation": "Investor-backed capacity is scaling up, so carriers have an additional provider for cover across their whole account.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "Northern Re to enter 2027 with $1.2bn of in-force premium, targets wider capital base: Anthony McKelvy",
+          "url": "https://www.artemis.bm/news/northern-re-to-enter-2027-with-1-2bn-of-in-force-premium-targets-wider-capital-base-anthony-mckelvy/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-24-s2e1a6b25",
+          "story_id": "s2e1a6b25",
+          "topic": "insurance",
+          "question": "Why might the US P&C industry's strong 2026 results give too rosy a picture of what lies ahead?",
+          "options": [
+            "Investment income is falling faster than premiums are rising",
+            "Hurricane losses from this year are still being counted",
+            "Reserves set in earlier years are now proving too low",
+            "Prices can slide before long-tail claim costs are known"
+          ],
+          "answer": 3,
+          "explanation": "Business may be underpriced well before the eventual cost of long-tail claims shows up.",
+          "concept": {
+            "id": "underwriting_cycle",
+            "label": "The underwriting cycle"
+          },
+          "headline": "P&C insurers see strong profitability but slowing premium growth in 2026: Swiss Re",
+          "url": "https://www.reinsurancene.ws/pc-insurers-see-strong-profitability-but-slowing-premium-growth-in-2026-swiss-re/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-24-s1b4114ac",
+          "story_id": "s1b4114ac",
+          "topic": "ai_markets",
+          "question": "Apart from warnings by AI insiders, what do some commentators think could put the brakes on AI?",
+          "options": [
+            "Public backlash, strict regulation and large copyright lawsuits",
+            "Falling rates, data centre oversupply and cheaper rivals",
+            "Costlier borrowing, scrapped server sites and debt concerns",
+            "Chip shortages, power limits and new export controls"
+          ],
+          "answer": 2,
+          "explanation": "Some commentators see financial pressures and cancelled data centres as enough to force a slowdown.",
+          "concept": {
+            "id": "agents",
+            "label": "Agents"
+          },
+          "headline": "AI is giving people an extreme case of future shock",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "2026-12-24-s0d58bc9f",
+          "story_id": "s0d58bc9f",
+          "topic": "ai_markets",
+          "question": "What has left the resale market for AI processors oversupplied?",
+          "options": [
+            "Chinese firms offloading their existing stock",
+            "Buyers upgrading to newer chip models",
+            "Nvidia raising output beyond current demand",
+            "Orders for Nvidia hardware being called off"
+          ],
+          "answer": 3,
+          "explanation": "The story links the surplus of secondhand GPUs to cancelled Nvidia orders.",
+          "concept": {
+            "id": "chip_supply_chain",
+            "label": "The chip and compute supply chain"
+          },
+          "headline": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+          "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+          "source": "Guardian business"
+        },
+        {
+          "id": "2026-12-24-sd07eb95b",
+          "story_id": "sd07eb95b",
+          "topic": "geopolitics",
+          "question": "What makes it premature to expect a lasting drop in European security risk from the Christmas truces?",
+          "options": [
+            "The US has declined to broker any of the pauses",
+            "Russia says it will only honour the first of three",
+            "Russia says Ukraine has already violated the first pause",
+            "Ukraine says it will reject any pause beyond two days"
+          ],
+          "answer": 2,
+          "explanation": "Moscow's claim of a breach already puts longer ceasefires in doubt.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-24-s5194c66d",
+          "story_id": "s5194c66d",
+          "topic": "geopolitics",
+          "question": "Which event could most directly unsettle the newly prolonged US-China calm?",
+          "options": [
+            "The president vetoing curbs on Beijing's AI access",
+            "The president approving curbs on Beijing's AI access",
+            "The truce running out within a few weeks",
+            "Congress voting to restore duties of 145 percent"
+          ],
+          "answer": 1,
+          "explanation": "If Trump signs the AI technology bill, China has warned it will respond, which could reignite tensions.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-24-s5ad5f9f7",
+          "story_id": "s5ad5f9f7",
+          "topic": "top_headlines",
+          "question": "How did SpaceX justify slowing its satellite service in Ukraine?",
+          "options": [
+            "Russian forces had gained access to its terminals",
+            "Ukraine had flown many drones without its permission",
+            "The US government had ordered it to cut speeds",
+            "Heavy wartime demand had overloaded its satellite network"
+          ],
+          "answer": 1,
+          "explanation": "SpaceX pointed to extensive unauthorised drone activity by Ukraine.",
+          "concept": null,
+          "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-24-s0fc2cdd5",
+          "story_id": "s0fc2cdd5",
+          "topic": "top_headlines",
+          "question": "How long an extension of the current ceasefire are Ukraine and its European allies proposing?",
+          "options": [
+            "A full month, if not considerably longer",
+            "Exactly one week, with no further renewal",
+            "Another 48 hours, ending before the new year",
+            "At least two weeks, and possibly more"
+          ],
+          "answer": 3,
+          "explanation": "The proposal is for an extension of two weeks or more.",
+          "concept": null,
+          "headline": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+          "source": "BBC top stories"
+        }
+      ]
     }
   ]
 }

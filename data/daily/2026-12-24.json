@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T12:47:27+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 5,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "s59f5e82e",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "Northern Re to enter 2027 with $1.2bn of in-force premium, targets wider capital base: Anthony McKelvy",
+      "url": "https://www.artemis.bm/news/northern-re-to-enter-2027-with-1-2bn-of-in-force-premium-targets-wider-capital-base-anthony-mckelvy/",
+      "source": "Artemis",
+      "published": "2026-12-24T09:00:25Z",
+      "headline_only": false,
+      "summary": "Northern Re, a collateralised reinsurer, expects to begin 2027 with roughly $1.2 billion of in-force premium and plans to further broaden and diversify its capital base in the coming years. The firm, which gives investors access to the returns of its long-tail casualty underwriting, passed $1 billion of in-force premium in September. Co-Founder and Managing Partner Anthony McKelvy said several relationships that began as individual programme treaties have grown into broader, whole account structures.",
+      "why_it_matters": "Northern Re's growth shows investor-backed, collateralised capacity scaling up in long-tail casualty reinsurance, giving carriers another option for whole account cover.",
+      "access_note": null,
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "s2e1a6b25",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "P&C insurers see strong profitability but slowing premium growth in 2026: Swiss Re",
+      "url": "https://www.reinsurancene.ws/pc-insurers-see-strong-profitability-but-slowing-premium-growth-in-2026-swiss-re/",
+      "source": "Reinsurance News",
+      "published": "2026-12-24T12:00:15Z",
+      "headline_only": false,
+      "summary": "Property and casualty (P&C) insurers remained strongly profitable in 2026, but premium growth slowed sharply as competition intensified, according to Swiss Re's Chief Economist Americas, Thomas Holzheu. The US industry made about $46.5 billion of underwriting gains through September, helped by no major hurricane landfalls, a record $21.2 billion of favourable prior-year reserve development and higher investment income. Commercial property led the softening, which increasingly spread into specialty and selected casualty lines, while casualty claims severity stayed elevated, particularly in US commercial auto, general liability and excess casualty.",
+      "why_it_matters": "Current profits may flatter the outlook, because pricing pressure can build long before the final cost of long-tail liabilities becomes clear.",
+      "access_note": null,
+      "concept": {
+        "id": "underwriting_cycle",
+        "label": "The underwriting cycle"
+      }
+    },
+    {
+      "id": "s1b4114ac",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-24T10:00:00Z",
+      "headline_only": false,
+      "summary": "AI's rapid advance is raising fears about its harms and the question of whether it is changing lives faster than any earlier technology. Louis Hyman, a Johns Hopkins University history professor, says AI tools made possible a conference of more than 1,600 people, with Claude's agents building the programme and drafting emails. Researcher Jacob Coxon later resigned from Anthropic with a warning about the race to superintelligence, and Anthropic chief Dario Amodei and then OpenAI chief Sam Altman publicly agreed and called for a slowdown.",
+      "why_it_matters": "Any slowdown would test the AI investment case, and some commentators argue rising rates, data centre cancellations and debt worries might force one anyway.",
+      "access_note": null,
+      "concept": {
+        "id": "agents",
+        "label": "Agents"
+      }
+    },
+    {
+      "id": "s0d58bc9f",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "source": "Guardian business",
+      "published": "2026-12-23T14:38:20Z",
+      "headline_only": false,
+      "summary": "Cancelled orders for Nvidia chips have led to a glut of secondhand AI chips, known as GPUs. New US export controls are designed to stop Chinese companies from accessing or buying the latest Nvidia chips. The Bureau of Industry and Security imposed them after Nvidia chief executive Jensen Huang admitted to an affair with an alleged Chinese spy.",
+      "why_it_matters": "A secondhand glut in chips central to the AI economy shows how quickly export policy can disrupt Nvidia's order book and the supply of computing power.",
+      "access_note": null,
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "s85e9d7fd",
+      "topic": "macro_markets",
+      "subtopic": "equities",
+      "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+      "url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-24T10:44:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sdd0474b0",
+      "topic": "macro_markets",
+      "subtopic": "central_banks",
+      "title": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-24T11:22:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sd07eb95b",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "source": "Guardian world",
+      "published": "2026-12-24T10:10:38Z",
+      "headline_only": false,
+      "summary": "Ukrainian President Volodymyr Zelenskyy has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks. The first of three US-brokered 48-hour ceasefires took effect at 11.01pm Kyiv time on Wednesday and is due to run until the end of 25 December. Moscow claims Kyiv has already broken it by launching hundreds of drone and artillery attacks.",
+      "why_it_matters": "Russia's accusation that the first truce has been broken casts doubt on longer pauses, so it is too early to price in a lasting reduction in European security risk.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s5194c66d",
+      "topic": "geopolitics",
+      "subtopic": "us_china",
+      "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+      "source": "Guardian world",
+      "published": "2026-12-24T10:41:57Z",
+      "headline_only": false,
+      "summary": "The United States and China have agreed to extend their trade truce for another six months, weeks before it had been due to expire. The truce followed a tariff war launched by Trump in early 2025, when duties on Chinese imports climbed as high as 145%. Trump is weighing whether to sign a bill passed by Congress to block Beijing's access to highly sensitive US-made AI technology, and China has warned it will act to protect its interests if he does.",
+      "why_it_matters": "The extension lowers near-term tariff risk, but the AI technology bill could reignite tensions and leaves chip-related assets exposed to Trump's decision and China's response.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s5ad5f9f7",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+      "source": "BBC top stories",
+      "published": "2026-12-24T12:04:53Z",
+      "headline_only": false,
+      "summary": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare. The company said Ukraine had engaged in \"extensive\" unauthorised drone activity. It set out this justification for its decision in a statement.",
+      "why_it_matters": "The restriction shows that a private company's decisions about its satellite service can affect how a country at war operates.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s0fc2cdd5",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+      "source": "BBC top stories",
+      "published": "2026-12-24T12:14:10Z",
+      "headline_only": false,
+      "summary": "Ukraine and European allies have called for a 48-hour truce to extend into January. Kyiv is joined by several nations, including the UK and France. They propose that a current ceasefire is extended for two weeks, if not longer.",
+      "why_it_matters": "A longer ceasefire would turn a brief pause into a more sustained halt in fighting, with the UK among those backing the proposal.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": null,
+  "quiz": [
+    {
+      "id": "2026-12-24-s59f5e82e",
+      "story_id": "s59f5e82e",
+      "topic": "insurance",
+      "question": "What does Northern Re's expansion mean for insurers shopping for reinsurance?",
+      "options": [
+        "They find new capacity mainly in short-tail property",
+        "They must buy cover one programme at a time",
+        "They gain another source of whole account protection",
+        "They lose a source of whole account protection"
+      ],
+      "answer": 2,
+      "explanation": "Investor-backed capacity is scaling up, so carriers have an additional provider for cover across their whole account.",
+      "evidence": "giving carriers another option for whole account cover",
+      "tests": "why",
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "2026-12-24-s2e1a6b25",
+      "story_id": "s2e1a6b25",
+      "topic": "insurance",
+      "question": "Why might the US P&C industry's strong 2026 results give too rosy a picture of what lies ahead?",
+      "options": [
+        "Investment income is falling faster than premiums are rising",
+        "Hurricane losses from this year are still being counted",
+        "Reserves set in earlier years are now proving too low",
+        "Prices can slide before long-tail claim costs are known"
+      ],
+      "answer": 3,
+      "explanation": "Business may be underpriced well before the eventual cost of long-tail claims shows up.",
+      "evidence": "pricing pressure can build long before the final cost of long-tail liabilities becomes clear",
+      "tests": "why",
+      "concept": {
+        "id": "underwriting_cycle",
+        "label": "The underwriting cycle"
+      }
+    },
+    {
+      "id": "2026-12-24-s1b4114ac",
+      "story_id": "s1b4114ac",
+      "topic": "ai_markets",
+      "question": "Apart from warnings by AI insiders, what do some commentators think could put the brakes on AI?",
+      "options": [
+        "Public backlash, strict regulation and large copyright lawsuits",
+        "Falling rates, data centre oversupply and cheaper rivals",
+        "Costlier borrowing, scrapped server sites and debt concerns",
+        "Chip shortages, power limits and new export controls"
+      ],
+      "answer": 2,
+      "explanation": "Some commentators see financial pressures and cancelled data centres as enough to force a slowdown.",
+      "evidence": "some commentators argue rising rates, data centre cancellations and debt worries might force one anyway",
+      "tests": "why",
+      "concept": {
+        "id": "agents",
+        "label": "Agents"
+      }
+    },
+    {
+      "id": "2026-12-24-s0d58bc9f",
+      "story_id": "s0d58bc9f",
+      "topic": "ai_markets",
+      "question": "What has left the resale market for AI processors oversupplied?",
+      "options": [
+        "Chinese firms offloading their existing stock",
+        "Buyers upgrading to newer chip models",
+        "Nvidia raising output beyond current demand",
+        "Orders for Nvidia hardware being called off"
+      ],
+      "answer": 3,
+      "explanation": "The story links the surplus of secondhand GPUs to cancelled Nvidia orders.",
+      "evidence": "Cancelled orders for Nvidia chips have led to a glut of secondhand AI chips",
+      "tests": "why",
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "2026-12-24-sd07eb95b",
+      "story_id": "sd07eb95b",
+      "topic": "geopolitics",
+      "question": "What makes it premature to expect a lasting drop in European security risk from the Christmas truces?",
+      "options": [
+        "The US has declined to broker any of the pauses",
+        "Russia says it will only honour the first of three",
+        "Russia says Ukraine has already violated the first pause",
+        "Ukraine says it will reject any pause beyond two days"
+      ],
+      "answer": 2,
+      "explanation": "Moscow's claim of a breach already puts longer ceasefires in doubt.",
+      "evidence": "Russia's accusation that the first truce has been broken casts doubt on longer pauses",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-24-s5194c66d",
+      "story_id": "s5194c66d",
+      "topic": "geopolitics",
+      "question": "Which event could most directly unsettle the newly prolonged US-China calm?",
+      "options": [
+        "The president vetoing curbs on Beijing's AI access",
+        "The president approving curbs on Beijing's AI access",
+        "The truce running out within a few weeks",
+        "Congress voting to restore duties of 145 percent"
+      ],
+      "answer": 1,
+      "explanation": "If Trump signs the AI technology bill, China has warned it will respond, which could reignite tensions.",
+      "evidence": "China has warned it will act to protect its interests if he does",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-24-s5ad5f9f7",
+      "story_id": "s5ad5f9f7",
+      "topic": "top_headlines",
+      "question": "How did SpaceX justify slowing its satellite service in Ukraine?",
+      "options": [
+        "Russian forces had gained access to its terminals",
+        "Ukraine had flown many drones without its permission",
+        "The US government had ordered it to cut speeds",
+        "Heavy wartime demand had overloaded its satellite network"
+      ],
+      "answer": 1,
+      "explanation": "SpaceX pointed to extensive unauthorised drone activity by Ukraine.",
+      "evidence": "The company said Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-24-s0fc2cdd5",
+      "story_id": "s0fc2cdd5",
+      "topic": "top_headlines",
+      "question": "How long an extension of the current ceasefire are Ukraine and its European allies proposing?",
+      "options": [
+        "A full month, if not considerably longer",
+        "Exactly one week, with no further renewal",
+        "Another 48 hours, ending before the new year",
+        "At least two weeks, and possibly more"
+      ],
+      "answer": 3,
+      "explanation": "The proposal is for an extension of two weeks or more.",
+      "evidence": "They propose that a current ceasefire is extended for two weeks, if not longer.",
+      "tests": "fact",
+      "concept": null
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 5
+  },
+  "issues": []
+}

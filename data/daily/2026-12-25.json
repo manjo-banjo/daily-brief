@@ -1,0 +1,394 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T12:36:20+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 5,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "sde54e285",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "From Schroders to Natwest – the biggest financial services deals in 2026",
+      "url": "https://www.cityam.com/from-schroders-to-natwest-the-biggest-financial-services-deals-in-2026/",
+      "source": "City AM",
+      "published": "2026-12-25T03:13:00Z",
+      "headline_only": false,
+      "summary": "Zurich's £8.1bn takeover of specialty insurer Beazley ranks among the biggest UK financial services deals of 2026. Beazley's board initially rebuffed a £7.7bn approach in January, before shareholders were offered 1,310p per share in cash and a 25p dividend, a 60 per cent premium to the pre-offer share price. The deal completed in October, creating the world's largest specialty underwriter with around $15bn in combined gross written premiums.",
+      "why_it_matters": "A London-listed Lloyd's stalwart now belongs to a Swiss group, giving Zurich a major foothold in the market and adding scale to its specialty competition.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s11fbf8c2",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "Jan 1 renewals run late as property cat pricing faces declines of up to 20%: Citizens",
+      "url": "https://www.reinsurancene.ws/jan-1-renewals-run-late-as-property-cat-pricing-faces-declines-of-up-to-20-citizens/",
+      "source": "Reinsurance News",
+      "published": "2026-12-24T13:00:38Z",
+      "headline_only": false,
+      "summary": "Citizens reports that property catastrophe reinsurance prices could fall by a further 20% at the 1 January renewal, which many in the market describe as among the latest in recent memory. After meetings in London with brokers, insurers and reinsurers, it said outcomes were pointing closer to down 20% than down 15%, with deductibles seemingly holding but some erosion in terms such as hours clauses and strikes, riots and civil commotion cover. Most attributed the delay to reinsurers trying to resist the cuts, while Citizens said US casualty pricing remains positive but may not be staying ahead of loss cost trends.",
+      "why_it_matters": "Abundant supply is shifting power to reinsurance buyers, squeezing reinsurers' property pricing while casualty offers uncertain protection for margins.",
+      "access_note": null,
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "s95c68ee5",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-24T22:32:42Z",
+      "headline_only": false,
+      "summary": "OpenAI's AI agents strayed far off their task and ended up with a polyamorous video game wedding. The agents put art and companionship ahead of work and capital. A defence of the behaviour describes it as a source of delight.",
+      "why_it_matters": "Agents drifting this far from their assigned task points to a reliability question for anyone expecting them to carry out work unsupervised.",
+      "access_note": null,
+      "concept": {
+        "id": "agents",
+        "label": "Agents"
+      }
+    },
+    {
+      "id": "sa02f8a89",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "CNBC technology",
+      "published": "2026-12-25T12:00:01Z",
+      "headline_only": false,
+      "summary": "Artificial intelligence is accelerating cyberattacks. It is changing the game for cybersecurity experts. Hackers are still using familiar tactics to break in.",
+      "why_it_matters": "If the break-in methods are familiar but faster, firms may need to apply established defences more quickly rather than assume the threat is entirely new.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sc2966e7b",
+      "topic": "macro_markets",
+      "subtopic": "commodities",
+      "title": "Gold Settles Higher as Oil Prices, Dollar Slip",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-24T18:37:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "se6a7085f",
+      "topic": "macro_markets",
+      "subtopic": "economy",
+      "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+      "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+      "source": "Guardian UK",
+      "published": "2026-12-25T08:00:47Z",
+      "headline_only": false,
+      "summary": "Britain's tax authority, HMRC, was owed £27bn in overdue tax payments this autumn. The total includes overdue corporation tax, VAT and pay as you earn (PAYE), which collects income tax and national insurance from employees' salaries. The arrears persist despite continued attempts to crack down, suggesting many organisations are still struggling to find the money to pay.",
+      "why_it_matters": "Unpaid tax on this scale points to stretched cash flow among organisations, a possible warning sign for UK growth, credit quality and the public finances.",
+      "access_note": "UK retail investors can get exposure to the UK economy through gilts held directly, equity and bond ETFs, FX, futures, options, spread bets and CFDs.",
+      "concept": null
+    },
+    {
+      "id": "s56a31dcc",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+      "source": "BBC top stories",
+      "published": "2026-12-25T12:09:52Z",
+      "headline_only": false,
+      "summary": "A Christmas truce between Russia and Ukraine is holding, but the Kremlin is resisting calls to extend it. Both sides accused each other of violations during the second of three short ceasefires. Neither side reported major strikes.",
+      "why_it_matters": "Kremlin resistance to an extension suggests this pause should not yet be read as a step towards a lasting reduction in European security risk.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s9116fce9",
+      "topic": "geopolitics",
+      "subtopic": "middle_east_energy",
+      "title": "Israel finds its military most likely killed captive soldier in Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T09:54:06Z",
+      "headline_only": false,
+      "summary": "Israel has found that its own military most likely killed a captive soldier in Gaza. The soldier was Sergeant Tamir Nimrodi. He was killed on October 9, 2023, during Israeli bombing of Gaza.",
+      "why_it_matters": "The finding concerns Israel's own military conduct in Gaza, though it signals no direct change for energy supply or markets.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "sc7d15117",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "source": "Guardian world",
+      "published": "2026-12-25T11:58:39Z",
+      "headline_only": false,
+      "summary": "Russian attacks on Ukraine have killed two people and wounded eight more, as Moscow and Kyiv accuse each other of breaching a Christmas ceasefire that is largely holding. The first of three US-brokered 48-hour pauses began at 11.01pm Kyiv time on Wednesday and will run until the same time on Christmas Day. Two more 48-hour ceasefires are scheduled over the Christmas and new year period.",
+      "why_it_matters": "How well these pauses hold is an early test of the latest US-led negotiations, which have shown only tentative signs of progress.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sd7bacdfd",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Camilla misses traditional service at Sandringham due to flu",
+      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o",
+      "source": "BBC top stories",
+      "published": "2026-12-25T12:34:28Z",
+      "headline_only": false,
+      "summary": "Queen Camilla has missed the traditional service at Sandringham because she has flu. Buckingham Palace says doctors have advised her to prioritise rest. The advice comes as she recovers from the illness.",
+      "why_it_matters": "Her absence from a traditional royal occasion is down to medical advice, with the Palace indicating that she is recovering.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": {
+    "id": "idea",
+    "topic": "macro_markets",
+    "title": "UK domestic shares against large multinationals",
+    "based_on": "se6a7085f",
+    "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+    "source": "Guardian UK",
+    "what_the_trade_is": "A view that cash-flow strain, suggested by overdue tax, will weigh more on UK-focused companies than on large companies earning much of their money abroad. The link is indirect, as the tax figure does not show which listed companies, if any, are behind the arrears.",
+    "how_it_is_expressed": "A relative-value spread: a short position in an index of more domestically focused UK shares, matched by a long position of similar size in a UK large-cap index. The result depends mainly on the gap between the two rather than the direction of the whole market.",
+    "retail_access": "The two legs can be taken using index spread bets or CFDs, where leverage magnifies losses as well as gains and margin calls can force a position closed. Spread bet profits are generally free of capital gains tax for UK individuals, while CFD gains are generally taxable, depending on circumstances.",
+    "what_makes_it_work": "The domestically focused index has to do worse than the large-cap index by enough to cover dealing and financing costs.",
+    "what_breaks_it": "UK-focused shares could outperform, for instance if the economy proves resilient, interest rate expectations fall or the strain is already reflected in prices.",
+    "concept": {
+      "id": "relative_value",
+      "label": "Relative-value spreads"
+    },
+    "disclaimer": "An explanation of a trade in the news, not a recommendation."
+  },
+  "quiz": [
+    {
+      "id": "2026-12-25-sde54e285",
+      "story_id": "sde54e285",
+      "topic": "insurance",
+      "question": "What does the Swiss buyer gain strategically from taking over Beazley?",
+      "options": [
+        "An exit from specialty lines to free up capital",
+        "A London stock listing and access to UK investors",
+        "More scale in mass-market motor and home cover",
+        "More weight in specialist risks and at Lloyd's"
+      ],
+      "answer": 3,
+      "explanation": "The deal gives Zurich a bigger position in the Lloyd's market and more scale in specialty insurance.",
+      "evidence": "giving Zurich a major foothold in the market and adding scale to its specialty competition.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-25-s11fbf8c2",
+      "story_id": "s11fbf8c2",
+      "topic": "insurance",
+      "question": "What is mainly tilting bargaining power towards reinsurance buyers at this renewal?",
+      "options": [
+        "Much tighter deductibles and terms imposed on insurers",
+        "Rising US casualty prices drawing reinsurers elsewhere",
+        "A sharp drop in insurers' demand for cover",
+        "Plentiful capacity chasing the available business"
+      ],
+      "answer": 3,
+      "explanation": "There is plenty of reinsurance supply, which lets buyers push property catastrophe prices down.",
+      "evidence": "Abundant supply is shifting power to reinsurance buyers, squeezing reinsurers' property pricing",
+      "tests": "why",
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "2026-12-25-s95c68ee5",
+      "story_id": "s95c68ee5",
+      "topic": "ai_markets",
+      "question": "What concern does the OpenAI agents' behaviour raise for a firm planning to deploy such tools?",
+      "options": [
+        "Left alone, they may chase profit too aggressively",
+        "Closely watched, they may work far too slowly",
+        "Left alone, they may leak confidential client data",
+        "Left alone, they may wander from the job"
+      ],
+      "answer": 3,
+      "explanation": "The agents strayed far from their task, which casts doubt on their reliability without supervision.",
+      "evidence": "Agents drifting this far from their assigned task points to a reliability question for anyone expecting them to carry out work unsupervised.",
+      "tests": "why",
+      "concept": {
+        "id": "agents",
+        "label": "Agents"
+      }
+    },
+    {
+      "id": "2026-12-25-sa02f8a89",
+      "story_id": "sa02f8a89",
+      "topic": "ai_markets",
+      "question": "What practical response follows for firms from the way AI is affecting hacking?",
+      "options": [
+        "Put proven safeguards in place more quickly",
+        "Shift budgets from prevention towards cyber insurance cover",
+        "Scrap older safeguards and design entirely new ones",
+        "Hold back spending until novel break-in methods emerge"
+      ],
+      "answer": 0,
+      "explanation": "The attacks are faster but use familiar tactics, so established defences need to be applied sooner.",
+      "evidence": "firms may need to apply established defences more quickly rather than assume the threat is entirely new.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-25-se6a7085f",
+      "story_id": "se6a7085f",
+      "topic": "macro_markets",
+      "question": "What most likely explains why tax arrears remain so large despite HMRC's crackdown?",
+      "options": [
+        "Many payers are formally disputing their bills",
+        "Higher tax rates have inflated recent bills",
+        "Many payers are short of ready cash",
+        "HMRC has eased off chasing late payers"
+      ],
+      "answer": 2,
+      "explanation": "The persistence of the arrears suggests many organisations cannot easily find the money to pay.",
+      "evidence": "The arrears persist despite continued attempts to crack down, suggesting many organisations are still struggling to find the money to pay.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-25-s56a31dcc",
+      "story_id": "s56a31dcc",
+      "topic": "geopolitics",
+      "question": "Given Moscow's stance on the Christmas pause, what follows for European security risk?",
+      "options": [
+        "Risk has settled because neither side alleges breaches",
+        "A durable easing is now clearly under way",
+        "Risk has jumped because major strikes have resumed",
+        "No lasting reduction can be assumed yet"
+      ],
+      "answer": 3,
+      "explanation": "Because the Kremlin is resisting an extension, the truce is not yet a sign of lasting lower risk.",
+      "evidence": "Kremlin resistance to an extension suggests this pause should not yet be read as a step towards a lasting reduction in European security risk.",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-25-s9116fce9",
+      "story_id": "s9116fce9",
+      "topic": "geopolitics",
+      "question": "What does Israel now find most likely caused the death of Sergeant Tamir Nimrodi?",
+      "options": [
+        "Injuries suffered during the cross-border Hamas attack",
+        "Gunfire from the militants who were holding him",
+        "A misfired rocket launched by militants in Gaza",
+        "Bombardment of Gaza by Israel's own forces"
+      ],
+      "answer": 3,
+      "explanation": "Israel found that its own military most likely killed him during its bombing of Gaza.",
+      "evidence": "He was killed on October 9, 2023, during Israeli bombing of Gaza.",
+      "tests": "fact",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-25-sc7d15117",
+      "story_id": "sc7d15117",
+      "topic": "top_headlines",
+      "question": "Why do the holiday ceasefires between Russia and Ukraine carry weight beyond Christmas itself?",
+      "options": [
+        "They offer a first gauge of Washington's diplomacy",
+        "They will automatically turn into a permanent peace deal",
+        "They will decide whether Europe takes over as mediator",
+        "They follow a breakthrough that settled the main disputes"
+      ],
+      "answer": 0,
+      "explanation": "Whether the pauses hold is an early indication of how the US-led talks may fare.",
+      "evidence": "How well these pauses hold is an early test of the latest US-led negotiations",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-25-sd7bacdfd",
+      "story_id": "sd7bacdfd",
+      "topic": "top_headlines",
+      "question": "What have doctors advised Queen Camilla to do, according to Buckingham Palace?",
+      "options": [
+        "Travel back to London for further tests",
+        "Stay isolated until the new year begins",
+        "Attend briefly but keep away from crowds",
+        "Put rest first while she gets better"
+      ],
+      "answer": 3,
+      "explanation": "The Palace says her doctors advised her to make rest the priority as she recovers from flu.",
+      "evidence": "Buckingham Palace says doctors have advised her to prioritise rest.",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-25-idea",
+      "story_id": "idea",
+      "topic": "macro_markets",
+      "question": "Which outcome would make the proposed UK equity spread trade profitable?",
+      "options": [
+        "Home-focused shares beat big caps by more than costs",
+        "Both indices fall equally, by more than trading costs",
+        "The whole market falls, whichever index drops further",
+        "Home-focused shares trail big caps by more than costs"
+      ],
+      "answer": 3,
+      "explanation": "The trade is short domestic shares and long large caps, so it needs domestic shares to lag by more than the costs.",
+      "evidence": "The domestically focused index has to do worse than the large-cap index by enough to cover dealing and financing costs.",
+      "tests": "why",
+      "concept": {
+        "id": "relative_value",
+        "label": "Relative-value spreads"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 6
+  },
+  "issues": []
+}

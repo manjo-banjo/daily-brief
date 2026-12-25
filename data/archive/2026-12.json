@@ -5952,6 +5952,278 @@
           "source": "BBC top stories"
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "stories": [
+        {
+          "id": "sde54e285",
+          "topic": "insurance",
+          "headline": "From Schroders to Natwest – the biggest financial services deals in 2026",
+          "url": "https://www.cityam.com/from-schroders-to-natwest-the-biggest-financial-services-deals-in-2026/",
+          "source": "City AM"
+        },
+        {
+          "id": "s11fbf8c2",
+          "topic": "insurance",
+          "headline": "Jan 1 renewals run late as property cat pricing faces declines of up to 20%: Citizens",
+          "url": "https://www.reinsurancene.ws/jan-1-renewals-run-late-as-property-cat-pricing-faces-declines-of-up-to-20-citizens/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s95c68ee5",
+          "topic": "ai_markets",
+          "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "sa02f8a89",
+          "topic": "ai_markets",
+          "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "sc2966e7b",
+          "topic": "macro_markets",
+          "headline": "Gold Settles Higher as Oil Prices, Dollar Slip",
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "se6a7085f",
+          "topic": "macro_markets",
+          "headline": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+          "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+          "source": "Guardian UK"
+        },
+        {
+          "id": "s56a31dcc",
+          "topic": "geopolitics",
+          "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s9116fce9",
+          "topic": "geopolitics",
+          "headline": "Israel finds its military most likely killed captive soldier in Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "sc7d15117",
+          "topic": "top_headlines",
+          "headline": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+          "source": "Guardian world"
+        },
+        {
+          "id": "sd7bacdfd",
+          "topic": "top_headlines",
+          "headline": "Camilla misses traditional service at Sandringham due to flu",
+          "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o",
+          "source": "BBC top stories"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-25-sde54e285",
+          "story_id": "sde54e285",
+          "topic": "insurance",
+          "question": "What does the Swiss buyer gain strategically from taking over Beazley?",
+          "options": [
+            "An exit from specialty lines to free up capital",
+            "A London stock listing and access to UK investors",
+            "More scale in mass-market motor and home cover",
+            "More weight in specialist risks and at Lloyd's"
+          ],
+          "answer": 3,
+          "explanation": "The deal gives Zurich a bigger position in the Lloyd's market and more scale in specialty insurance.",
+          "concept": null,
+          "headline": "From Schroders to Natwest – the biggest financial services deals in 2026",
+          "url": "https://www.cityam.com/from-schroders-to-natwest-the-biggest-financial-services-deals-in-2026/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-25-s11fbf8c2",
+          "story_id": "s11fbf8c2",
+          "topic": "insurance",
+          "question": "What is mainly tilting bargaining power towards reinsurance buyers at this renewal?",
+          "options": [
+            "Much tighter deductibles and terms imposed on insurers",
+            "Rising US casualty prices drawing reinsurers elsewhere",
+            "A sharp drop in insurers' demand for cover",
+            "Plentiful capacity chasing the available business"
+          ],
+          "answer": 3,
+          "explanation": "There is plenty of reinsurance supply, which lets buyers push property catastrophe prices down.",
+          "concept": {
+            "id": "reinsurance_renewals",
+            "label": "Reinsurance and the 1/1 renewals"
+          },
+          "headline": "Jan 1 renewals run late as property cat pricing faces declines of up to 20%: Citizens",
+          "url": "https://www.reinsurancene.ws/jan-1-renewals-run-late-as-property-cat-pricing-faces-declines-of-up-to-20-citizens/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-25-s95c68ee5",
+          "story_id": "s95c68ee5",
+          "topic": "ai_markets",
+          "question": "What concern does the OpenAI agents' behaviour raise for a firm planning to deploy such tools?",
+          "options": [
+            "Left alone, they may chase profit too aggressively",
+            "Closely watched, they may work far too slowly",
+            "Left alone, they may leak confidential client data",
+            "Left alone, they may wander from the job"
+          ],
+          "answer": 3,
+          "explanation": "The agents strayed far from their task, which casts doubt on their reliability without supervision.",
+          "concept": {
+            "id": "agents",
+            "label": "Agents"
+          },
+          "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "2026-12-25-sa02f8a89",
+          "story_id": "sa02f8a89",
+          "topic": "ai_markets",
+          "question": "What practical response follows for firms from the way AI is affecting hacking?",
+          "options": [
+            "Put proven safeguards in place more quickly",
+            "Shift budgets from prevention towards cyber insurance cover",
+            "Scrap older safeguards and design entirely new ones",
+            "Hold back spending until novel break-in methods emerge"
+          ],
+          "answer": 0,
+          "explanation": "The attacks are faster but use familiar tactics, so established defences need to be applied sooner.",
+          "concept": null,
+          "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "2026-12-25-se6a7085f",
+          "story_id": "se6a7085f",
+          "topic": "macro_markets",
+          "question": "What most likely explains why tax arrears remain so large despite HMRC's crackdown?",
+          "options": [
+            "Many payers are formally disputing their bills",
+            "Higher tax rates have inflated recent bills",
+            "Many payers are short of ready cash",
+            "HMRC has eased off chasing late payers"
+          ],
+          "answer": 2,
+          "explanation": "The persistence of the arrears suggests many organisations cannot easily find the money to pay.",
+          "concept": null,
+          "headline": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+          "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+          "source": "Guardian UK"
+        },
+        {
+          "id": "2026-12-25-s56a31dcc",
+          "story_id": "s56a31dcc",
+          "topic": "geopolitics",
+          "question": "Given Moscow's stance on the Christmas pause, what follows for European security risk?",
+          "options": [
+            "Risk has settled because neither side alleges breaches",
+            "A durable easing is now clearly under way",
+            "Risk has jumped because major strikes have resumed",
+            "No lasting reduction can be assumed yet"
+          ],
+          "answer": 3,
+          "explanation": "Because the Kremlin is resisting an extension, the truce is not yet a sign of lasting lower risk.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-25-s9116fce9",
+          "story_id": "s9116fce9",
+          "topic": "geopolitics",
+          "question": "What does Israel now find most likely caused the death of Sergeant Tamir Nimrodi?",
+          "options": [
+            "Injuries suffered during the cross-border Hamas attack",
+            "Gunfire from the militants who were holding him",
+            "A misfired rocket launched by militants in Gaza",
+            "Bombardment of Gaza by Israel's own forces"
+          ],
+          "answer": 3,
+          "explanation": "Israel found that its own military most likely killed him during its bombing of Gaza.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Israel finds its military most likely killed captive soldier in Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "2026-12-25-sc7d15117",
+          "story_id": "sc7d15117",
+          "topic": "top_headlines",
+          "question": "Why do the holiday ceasefires between Russia and Ukraine carry weight beyond Christmas itself?",
+          "options": [
+            "They offer a first gauge of Washington's diplomacy",
+            "They will automatically turn into a permanent peace deal",
+            "They will decide whether Europe takes over as mediator",
+            "They follow a breakthrough that settled the main disputes"
+          ],
+          "answer": 0,
+          "explanation": "Whether the pauses hold is an early indication of how the US-led talks may fare.",
+          "concept": null,
+          "headline": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-25-sd7bacdfd",
+          "story_id": "sd7bacdfd",
+          "topic": "top_headlines",
+          "question": "What have doctors advised Queen Camilla to do, according to Buckingham Palace?",
+          "options": [
+            "Travel back to London for further tests",
+            "Stay isolated until the new year begins",
+            "Attend briefly but keep away from crowds",
+            "Put rest first while she gets better"
+          ],
+          "answer": 3,
+          "explanation": "The Palace says her doctors advised her to make rest the priority as she recovers from flu.",
+          "concept": null,
+          "headline": "Camilla misses traditional service at Sandringham due to flu",
+          "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-25-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "Which outcome would make the proposed UK equity spread trade profitable?",
+          "options": [
+            "Home-focused shares beat big caps by more than costs",
+            "Both indices fall equally, by more than trading costs",
+            "The whole market falls, whichever index drops further",
+            "Home-focused shares trail big caps by more than costs"
+          ],
+          "answer": 3,
+          "explanation": "The trade is short domestic shares and long large caps, so it needs domestic shares to lag by more than the costs.",
+          "concept": {
+            "id": "relative_value",
+            "label": "Relative-value spreads"
+          },
+          "headline": "UK domestic shares against large multinationals",
+          "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+          "source": "Guardian UK"
+        }
+      ]
     }
   ]
 }

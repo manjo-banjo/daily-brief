@@ -6224,6 +6224,237 @@
           "source": "Guardian UK"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "stories": [
+        {
+          "id": "sfacc8d4d",
+          "topic": "ai_markets",
+          "headline": "Western public opinion towards AI defined by distrust, survey finds",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+          "source": "Guardian business"
+        },
+        {
+          "id": "sc29ce0ef",
+          "topic": "ai_markets",
+          "headline": "2026 was the year AI pace-quitting became a thing",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "sca3888f0",
+          "topic": "macro_markets",
+          "headline": "From AI crash to El Niño: five threats to the global economy in 2027",
+          "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+          "source": "Guardian business"
+        },
+        {
+          "id": "s7cb63d51",
+          "topic": "macro_markets",
+          "headline": "Firms face fresh tax tripwires in 2027",
+          "url": "https://www.cityam.com/firms-face-fresh-tax-tripwires-in-2027/",
+          "source": "City AM"
+        },
+        {
+          "id": "sa499c293",
+          "topic": "geopolitics",
+          "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "sa63b2f48",
+          "topic": "geopolitics",
+          "headline": "China hopes boosting childcare will address looming demographic crisis",
+          "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+          "source": "Guardian world"
+        },
+        {
+          "id": "s2b4dce17",
+          "topic": "top_headlines",
+          "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s610471be",
+          "topic": "top_headlines",
+          "headline": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+          "source": "Guardian world"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-26-sfacc8d4d",
+          "story_id": "sfacc8d4d",
+          "topic": "ai_markets",
+          "question": "A poll finds Western Europeans and Americans wary of AI and the firms building it. What could this mean for investors?",
+          "options": [
+            "Distrust could shift public demand towards American AI firms",
+            "Politics could slow the progress they are banking on",
+            "Rules could tighten in Europe but loosen in America",
+            "Voters could push governments to speed up AI development"
+          ],
+          "answer": 1,
+          "explanation": "Wide support for tighter rules could create political obstacles to the rapid AI development investors expect.",
+          "concept": null,
+          "headline": "Western public opinion towards AI defined by distrust, survey finds",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+          "source": "Guardian business"
+        },
+        {
+          "id": "2026-12-26-sc29ce0ef",
+          "story_id": "sc29ce0ef",
+          "topic": "ai_markets",
+          "question": "How could researchers walking out of AI jobs end up affecting how fast labs move?",
+          "options": [
+            "Their new rival firms are splitting up research funding",
+            "Their exits are adding momentum to calls for rules",
+            "Their exits are removing the loudest voices for caution",
+            "Their exits are leaving labs short of technical talent"
+          ],
+          "answer": 1,
+          "explanation": "The departures strengthen the push for regulation, which could limit how quickly labs develop the technology.",
+          "concept": null,
+          "headline": "2026 was the year AI pace-quitting became a thing",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "source": "TechCrunch AI"
+        },
+        {
+          "id": "2026-12-26-sca3888f0",
+          "story_id": "sca3888f0",
+          "topic": "macro_markets",
+          "question": "If the AI boom went into reverse in 2027, why might holders of non-tech assets also feel it?",
+          "options": [
+            "Household spending has come to depend on tech share gains",
+            "That spending has been helping to hold up growth",
+            "Tech companies now make up most major share indices",
+            "Banks have lent heavily against the value of tech shares"
+          ],
+          "answer": 1,
+          "explanation": "AI investment has been supporting the global economy, so losing it could hurt activity more widely.",
+          "concept": null,
+          "headline": "From AI crash to El Niño: five threats to the global economy in 2027",
+          "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+          "source": "Guardian business"
+        },
+        {
+          "id": "2026-12-26-s7cb63d51",
+          "story_id": "s7cb63d51",
+          "topic": "macro_markets",
+          "question": "If the expected 2027 tax developments happen, what is the likely effect on UK companies that investors hold?",
+          "options": [
+            "Companies saving money as HMRC relaxes its investigations",
+            "Companies spending more to meet their tax obligations",
+            "Companies funding a newly announced £14.9bn business levy",
+            "Companies paying a higher headline rate of corporation tax"
+          ],
+          "answer": 1,
+          "explanation": "Stricter enforcement and digital reporting demands could mean more work and expense for businesses in meeting tax rules.",
+          "concept": null,
+          "headline": "Firms face fresh tax tripwires in 2027",
+          "url": "https://www.cityam.com/firms-face-fresh-tax-tripwires-in-2027/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-26-sa499c293",
+          "story_id": "sa499c293",
+          "topic": "geopolitics",
+          "question": "What casualties were reported from the strike on Kyiv after the ceasefire ended?",
+          "options": [
+            "One dead and 13 injured",
+            "Three dead and 30 injured",
+            "One dead and 30 injured",
+            "Three dead and 13 injured"
+          ],
+          "answer": 0,
+          "explanation": "The Kyiv strike killed one person and injured 13 others.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-26-sa63b2f48",
+          "story_id": "sa63b2f48",
+          "topic": "geopolitics",
+          "question": "Why would someone assessing China's economic outlook care whether its new support for parents works?",
+          "options": [
+            "Parents leaving jobs to raise children are cutting output",
+            "A recent jump in births is overwhelming existing daycare",
+            "Too few babies could undermine its long-run goals",
+            "Childcare costs are already straining its public finances"
+          ],
+          "answer": 2,
+          "explanation": "The falling birthrate threatens China's long-term economic ambitions, so the success of family support affects its prospects.",
+          "concept": null,
+          "headline": "China hopes boosting childcare will address looming demographic crisis",
+          "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-26-s2b4dce17",
+          "story_id": "s2b4dce17",
+          "topic": "top_headlines",
+          "question": "How many Chad soldiers did the army say Boko Haram killed near the Niger border?",
+          "options": [
+            "76",
+            "56",
+            "66",
+            "46"
+          ],
+          "answer": 1,
+          "explanation": "The army put the number of soldiers killed at 56.",
+          "concept": null,
+          "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-26-s610471be",
+          "story_id": "s610471be",
+          "topic": "top_headlines",
+          "question": "Why does the climate pattern linked to Peru's mudslide matter well beyond the site of these slides?",
+          "options": [
+            "It is cooling the Pacific and disrupting major fishing grounds",
+            "It is shifting storms steadily towards heavily populated Atlantic coasts",
+            "It is also driving drought and extreme heat elsewhere",
+            "It is bringing unusually heavy rain to every region at once"
+          ],
+          "answer": 2,
+          "explanation": "El Niño's effects include floods in some places and droughts, record heat and wildfires in others.",
+          "concept": null,
+          "headline": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-26-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "An investor hedges with a put on an AI-heavy index, and the index slips only slightly before expiry. What is the likely problem?",
+          "options": [
+            "A margin call may force the option to close",
+            "The premium may rise and require further cash payments",
+            "The gain may not cover the upfront cost",
+            "The loss may grow well beyond the sum paid"
+          ],
+          "answer": 2,
+          "explanation": "A small fall may produce too little gain to recover the premium paid for the option.",
+          "concept": {
+            "id": "hedging",
+            "label": "Hedging"
+          },
+          "headline": "Hedging equity holdings against an AI reversal",
+          "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+          "source": "Guardian business"
+        }
+      ]
     }
   ]
 }

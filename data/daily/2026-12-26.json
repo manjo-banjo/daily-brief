@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T11:55:29+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 5,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "sfacc8d4d",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "source": "Guardian business",
+      "published": "2026-12-26T08:08:11Z",
+      "headline_only": false,
+      "summary": "A YouGov survey has found that Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence and deeply distrustful of the companies building it. The poll was conducted in December across Denmark, France, Germany, Italy, the UK and the US. Respondents were united in demanding tighter restrictions and slower development, despite the sharply differing regulatory approaches of Washington and European capitals.",
+      "why_it_matters": "Broad public backing for tighter rules on both sides of the Atlantic could add political risk to the pace of AI development that investors are counting on.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sc29ce0ef",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-25T23:25:29Z",
+      "headline_only": false,
+      "summary": "AI researchers have been \"pace-quitting\" in 2026 over fears that development is outstripping safety. The departures are fuelling a growing push for regulation. That push could reshape the race towards superintelligence in 2027 and beyond.",
+      "why_it_matters": "Safety concerns among researchers themselves could strengthen the case for regulation, a potential constraint on how quickly AI labs develop their technology.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sca3888f0",
+      "topic": "macro_markets",
+      "subtopic": "economy",
+      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "source": "Guardian business",
+      "published": "2026-12-26T08:00:16Z",
+      "headline_only": false,
+      "summary": "The global economy came through a turbulent 2026 better than feared, but a range of forces could upset its stability in 2027. The AI investment boom helped to support that resilience. An AI crash and El Niño are among five threats identified for the year ahead.",
+      "why_it_matters": "If AI investment has been supporting growth, a reversal could affect the wider economy as well as technology shares.",
+      "access_note": "UK retail investors can get exposure to these themes through shares, equity index and commodity ETFs, futures, options, spread bets and CFDs.",
+      "concept": null
+    },
+    {
+      "id": "s7cb63d51",
+      "topic": "macro_markets",
+      "subtopic": "rates",
+      "title": "Firms face fresh tax tripwires in 2027",
+      "url": "https://www.cityam.com/firms-face-fresh-tax-tripwires-in-2027/",
+      "source": "City AM",
+      "published": "2026-12-26T06:30:00Z",
+      "headline_only": false,
+      "summary": "Tax specialists expect UK businesses to face more consultation, digital reporting and scrutiny in 2027, with HMRC expected to keep up assertive enforcement. A corporation tax consultation closing in January includes proposals that could require businesses to adopt digital tools to automate and speed up tax reporting. HMRC's Large Business Directorate works with approximately 2,000 large and complex businesses, about half under formal investigation at any one time, and generated £14.9bn of compliance yield in 2025/26.",
+      "why_it_matters": "Tougher enforcement and new digital requirements could add compliance work and cost for firms, including those whose shares investors own.",
+      "access_note": "This is a business tax story rather than a single market, though UK retail investors can get exposure to UK companies through shares, equity funds, index ETFs, spread bets and CFDs.",
+      "concept": null
+    },
+    {
+      "id": "sa499c293",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "source": "BBC top stories",
+      "published": "2026-12-26T09:35:19Z",
+      "headline_only": false,
+      "summary": "Russia has resumed strikes across Ukraine after a ceasefire ended. One person was killed and 13 others were injured in a strike in Kyiv. Attacks were also reported in Zaporizhzhia and Odessa.",
+      "why_it_matters": "The end of the ceasefire puts the conflict back into active strikes, keeping European security risk in play for markets.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "sa63b2f48",
+      "topic": "geopolitics",
+      "subtopic": "us_china",
+      "title": "China hopes boosting childcare will address looming demographic crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "source": "Guardian world",
+      "published": "2026-12-26T10:00:18Z",
+      "headline_only": false,
+      "summary": "China hopes that boosting childcare will help to address a looming demographic crisis, as its birthrate has halved to a record low. The decline is putting Beijing's political and economic ambitions at risk, and the government hopes more support will persuade would-be parents to have children. One showcase is a daycare centre in Shenzhen run by one of the city's top maternity hospitals, although such institutions are still fairly rare.",
+      "why_it_matters": "A shrinking pool of births threatens China's long-term economic ambitions, making the success of family support policy relevant to anyone weighing its growth outlook.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s2b4dce17",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+      "source": "BBC top stories",
+      "published": "2026-12-26T08:34:20Z",
+      "headline_only": false,
+      "summary": "Boko Haram has killed 56 Chad soldiers near the Niger border, according to the army. The attack took place in the Lake Chad region. It comes as jihadist violence is resurging and affecting several West African nations.",
+      "why_it_matters": "The scale of the military losses underlines the security risk from resurgent jihadist groups in the region.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s610471be",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "source": "Guardian world",
+      "published": "2026-12-26T07:27:33Z",
+      "headline_only": false,
+      "summary": "Landslides triggered by heavy rains have killed at least 17 people in Ecuador. In Peru, the death toll from a mudslide linked to El Niño has climbed to 73. El Niño, a natural warming of the eastern Pacific every few years, is this year at its strongest in decades and possibly centuries.",
+      "why_it_matters": "This El Niño's effects reach beyond these slides, bringing devastating floods to some areas and severe droughts, record heat and wildfires to others.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": {
+    "id": "idea",
+    "topic": "macro_markets",
+    "title": "Hedging equity holdings against an AI reversal",
+    "based_on": "sca3888f0",
+    "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+    "source": "Guardian business",
+    "what_the_trade_is": "This is protection against the risk that the AI investment boom, which has helped support the global economy, goes into reverse. It suits the view that a portfolio is exposed to that risk, without requiring certainty that a crash will happen.",
+    "how_it_is_expressed": "A common structure is a hedge using a put option on an equity index with heavy exposure to AI-linked companies, which gains value if the index falls far enough. The buyer pays a premium up front, much like insurance.",
+    "retail_access": "UK retail investors can use listed options, or take short positions through spread bets and CFDs, subject to provider approval. Spread bets and CFDs are leveraged, so losses are magnified and margin calls can force positions to close, and tax treatment differs between them.",
+    "what_makes_it_work": "The index has to fall far enough, before the option expires, for the gain to exceed the premium paid.",
+    "what_breaks_it": "If markets rise, stay flat or fall only after expiry, the option can expire worthless and the whole premium is lost.",
+    "concept": {
+      "id": "hedging",
+      "label": "Hedging"
+    },
+    "disclaimer": "An explanation of a trade in the news, not a recommendation."
+  },
+  "quiz": [
+    {
+      "id": "2026-12-26-sfacc8d4d",
+      "story_id": "sfacc8d4d",
+      "topic": "ai_markets",
+      "question": "A poll finds Western Europeans and Americans wary of AI and the firms building it. What could this mean for investors?",
+      "options": [
+        "Distrust could shift public demand towards American AI firms",
+        "Politics could slow the progress they are banking on",
+        "Rules could tighten in Europe but loosen in America",
+        "Voters could push governments to speed up AI development"
+      ],
+      "answer": 1,
+      "explanation": "Wide support for tighter rules could create political obstacles to the rapid AI development investors expect.",
+      "evidence": "Broad public backing for tighter rules on both sides of the Atlantic could add political risk to the pace of AI development that investors are counting on.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-26-sc29ce0ef",
+      "story_id": "sc29ce0ef",
+      "topic": "ai_markets",
+      "question": "How could researchers walking out of AI jobs end up affecting how fast labs move?",
+      "options": [
+        "Their new rival firms are splitting up research funding",
+        "Their exits are adding momentum to calls for rules",
+        "Their exits are removing the loudest voices for caution",
+        "Their exits are leaving labs short of technical talent"
+      ],
+      "answer": 1,
+      "explanation": "The departures strengthen the push for regulation, which could limit how quickly labs develop the technology.",
+      "evidence": "The departures are fuelling a growing push for regulation.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-26-sca3888f0",
+      "story_id": "sca3888f0",
+      "topic": "macro_markets",
+      "question": "If the AI boom went into reverse in 2027, why might holders of non-tech assets also feel it?",
+      "options": [
+        "Household spending has come to depend on tech share gains",
+        "That spending has been helping to hold up growth",
+        "Tech companies now make up most major share indices",
+        "Banks have lent heavily against the value of tech shares"
+      ],
+      "answer": 1,
+      "explanation": "AI investment has been supporting the global economy, so losing it could hurt activity more widely.",
+      "evidence": "The AI investment boom helped to support that resilience.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-26-s7cb63d51",
+      "story_id": "s7cb63d51",
+      "topic": "macro_markets",
+      "question": "If the expected 2027 tax developments happen, what is the likely effect on UK companies that investors hold?",
+      "options": [
+        "Companies saving money as HMRC relaxes its investigations",
+        "Companies spending more to meet their tax obligations",
+        "Companies funding a newly announced £14.9bn business levy",
+        "Companies paying a higher headline rate of corporation tax"
+      ],
+      "answer": 1,
+      "explanation": "Stricter enforcement and digital reporting demands could mean more work and expense for businesses in meeting tax rules.",
+      "evidence": "Tougher enforcement and new digital requirements could add compliance work and cost for firms, including those whose shares investors own.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-26-sa499c293",
+      "story_id": "sa499c293",
+      "topic": "geopolitics",
+      "question": "What casualties were reported from the strike on Kyiv after the ceasefire ended?",
+      "options": [
+        "One dead and 13 injured",
+        "Three dead and 30 injured",
+        "One dead and 30 injured",
+        "Three dead and 13 injured"
+      ],
+      "answer": 0,
+      "explanation": "The Kyiv strike killed one person and injured 13 others.",
+      "evidence": "One person was killed and 13 others were injured in a strike in Kyiv.",
+      "tests": "fact",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-26-sa63b2f48",
+      "story_id": "sa63b2f48",
+      "topic": "geopolitics",
+      "question": "Why would someone assessing China's economic outlook care whether its new support for parents works?",
+      "options": [
+        "Parents leaving jobs to raise children are cutting output",
+        "A recent jump in births is overwhelming existing daycare",
+        "Too few babies could undermine its long-run goals",
+        "Childcare costs are already straining its public finances"
+      ],
+      "answer": 2,
+      "explanation": "The falling birthrate threatens China's long-term economic ambitions, so the success of family support affects its prospects.",
+      "evidence": "The decline is putting Beijing's political and economic ambitions at risk",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-26-s2b4dce17",
+      "story_id": "s2b4dce17",
+      "topic": "top_headlines",
+      "question": "How many Chad soldiers did the army say Boko Haram killed near the Niger border?",
+      "options": [
+        "76",
+        "56",
+        "66",
+        "46"
+      ],
+      "answer": 1,
+      "explanation": "The army put the number of soldiers killed at 56.",
+      "evidence": "Boko Haram has killed 56 Chad soldiers near the Niger border, according to the army.",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-26-s610471be",
+      "story_id": "s610471be",
+      "topic": "top_headlines",
+      "question": "Why does the climate pattern linked to Peru's mudslide matter well beyond the site of these slides?",
+      "options": [
+        "It is cooling the Pacific and disrupting major fishing grounds",
+        "It is shifting storms steadily towards heavily populated Atlantic coasts",
+        "It is also driving drought and extreme heat elsewhere",
+        "It is bringing unusually heavy rain to every region at once"
+      ],
+      "answer": 2,
+      "explanation": "El Niño's effects include floods in some places and droughts, record heat and wildfires in others.",
+      "evidence": "bringing devastating floods to some areas and severe droughts, record heat and wildfires to others.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-26-idea",
+      "story_id": "idea",
+      "topic": "macro_markets",
+      "question": "An investor hedges with a put on an AI-heavy index, and the index slips only slightly before expiry. What is the likely problem?",
+      "options": [
+        "A margin call may force the option to close",
+        "The premium may rise and require further cash payments",
+        "The gain may not cover the upfront cost",
+        "The loss may grow well beyond the sum paid"
+      ],
+      "answer": 2,
+      "explanation": "A small fall may produce too little gain to recover the premium paid for the option.",
+      "evidence": "The index has to fall far enough, before the option expires, for the gain to exceed the premium paid.",
+      "tests": "why",
+      "concept": {
+        "id": "hedging",
+        "label": "Hedging"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 6
+  },
+  "issues": []
+}

@@ -6455,6 +6455,204 @@
           "source": "Guardian business"
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "stories": [
+        {
+          "id": "sa896b485",
+          "topic": "ai_markets",
+          "headline": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+          "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "sad93e26b",
+          "topic": "ai_markets",
+          "headline": "Sport in 2027: Subscription costs, AI, World Cups and Hyrox",
+          "url": "https://www.cityam.com/sport-in-2027-subscription-costs-ai-world-cups-and-hyrox/",
+          "source": "City AM"
+        },
+        {
+          "id": "sc8308520",
+          "topic": "macro_markets",
+          "headline": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+          "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "se15780f7",
+          "topic": "macro_markets",
+          "headline": "The American Armada – activists are laying siege to London’s stock market",
+          "url": "https://www.cityam.com/the-american-armada-activists-are-laying-siege-to-londons-stock-market/",
+          "source": "City AM"
+        },
+        {
+          "id": "s0e98460a",
+          "topic": "geopolitics",
+          "headline": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "sf7977c91",
+          "topic": "geopolitics",
+          "headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+          "source": "France 24"
+        },
+        {
+          "id": "s214b8e7a",
+          "topic": "top_headlines",
+          "headline": "Hezbollah's top military commander killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s9446a9b2",
+          "topic": "top_headlines",
+          "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
+          "source": "BBC top stories"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-27-sad93e26b",
+          "story_id": "sad93e26b",
+          "topic": "ai_markets",
+          "question": "As the new Uefa club rights cycle spreads elite football across more services, what danger does this create for those selling the rights?",
+          "options": [
+            "Price-sensitive supporters may drift elsewhere",
+            "Clubs may lose control of fan communities",
+            "Broadcasters may team up and bid less",
+            "Audience data may become too thin to use"
+          ],
+          "answer": 0,
+          "explanation": "Needing several subscriptions raises costs for fans, so some who watch their spending may turn to other things.",
+          "concept": null,
+          "headline": "Sport in 2027: Subscription costs, AI, World Cups and Hyrox",
+          "url": "https://www.cityam.com/sport-in-2027-subscription-costs-ai-world-cups-and-hyrox/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-27-se15780f7",
+          "story_id": "se15780f7",
+          "topic": "macro_markets",
+          "question": "What is pulling activist investors and would-be buyers towards UK-listed companies?",
+          "options": [
+            "Share prices that have stayed persistently cheap",
+            "A sharp rise in UK dividend payouts",
+            "A weak pound that lowers takeover costs",
+            "New rules that make board seats easier"
+          ],
+          "answer": 0,
+          "explanation": "London companies have been valued cheaply for a sustained period, which attracts investors seeking change or a purchase.",
+          "concept": null,
+          "headline": "The American Armada – activists are laying siege to London’s stock market",
+          "url": "https://www.cityam.com/the-american-armada-activists-are-laying-siege-to-londons-stock-market/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-27-s0e98460a",
+          "story_id": "s0e98460a",
+          "topic": "geopolitics",
+          "question": "If the fighting that has now hit the Bekaa spreads further, which market effects could follow?",
+          "options": [
+            "Wider European bond spreads and a weaker euro",
+            "Shifts in fuel costs and safety-seeking flows",
+            "Higher shipping rates and weaker grain exports",
+            "Cheaper crude and fading interest in gold"
+          ],
+          "answer": 1,
+          "explanation": "A broader conflict would raise regional risk, which could affect energy prices and demand for assets seen as safe.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "2026-12-27-sf7977c91",
+          "story_id": "sf7977c91",
+          "topic": "geopolitics",
+          "question": "What should investors take from how soon the attacks on Kyiv resumed?",
+          "options": [
+            "Short festive pauses say little about a settlement",
+            "Two further planned truces make peace much likelier",
+            "US backing means later truces should hold firm",
+            "Markets can now largely ignore European conflict risk"
+          ],
+          "answer": 0,
+          "explanation": "Fighting restarted as soon as the truce expired, so such pauses are poor signs that the war is ending.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+          "source": "France 24"
+        },
+        {
+          "id": "2026-12-27-s214b8e7a",
+          "story_id": "s214b8e7a",
+          "topic": "top_headlines",
+          "question": "Which expectation about Eisenkot's government does the killing of the Hezbollah commander most support?",
+          "options": [
+            "It will seek an early negotiated truce instead",
+            "It will leave such operations to its allies",
+            "It will confine attacks to lower-ranking fighters",
+            "It is willing to target the group's leadership"
+          ],
+          "answer": 3,
+          "explanation": "Killing the top military commander shows a readiness to go after the highest ranks of the group.",
+          "concept": null,
+          "headline": "Hezbollah's top military commander killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-27-s9446a9b2",
+          "story_id": "s9446a9b2",
+          "topic": "top_headlines",
+          "question": "According to Netanyahu, what would have to happen for the rallies to stop?",
+          "options": [
+            "The new government would need to be removed",
+            "An inquiry would need to examine the injuries",
+            "Police would need to free all detained protesters",
+            "Ministers would need to open talks with him"
+          ],
+          "answer": 0,
+          "explanation": "Netanyahu tied the end of the rallies to the removal of Eisenkot's government.",
+          "concept": null,
+          "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-27-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "In the proposed UK relative-value trade, which outcome would leave it losing money even if the whole market rose?",
+          "options": [
+            "Takeover bids lifting many mid-sized share prices",
+            "Activist-led changes boosting mid-sized share prices",
+            "Mid-sized firms rising far more than large ones",
+            "Large firms rising more than mid-sized ones"
+          ],
+          "answer": 3,
+          "explanation": "The trade buys mid-sized companies and shorts large ones, so it loses when the large ones do better, whatever the market's direction.",
+          "concept": {
+            "id": "relative_value",
+            "label": "Relative-value spreads"
+          },
+          "headline": "UK mid-caps against large-caps: a valuation-gap trade",
+          "url": "https://www.cityam.com/the-american-armada-activists-are-laying-siege-to-londons-stock-market/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

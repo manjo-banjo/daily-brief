@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T12:04:16+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 4,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "sa896b485",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+      "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-27T02:00:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sad93e26b",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "Sport in 2027: Subscription costs, AI, World Cups and Hyrox",
+      "url": "https://www.cityam.com/sport-in-2027-subscription-costs-ai-world-cups-and-hyrox/",
+      "source": "City AM",
+      "published": "2026-12-27T05:00:00Z",
+      "headline_only": false,
+      "summary": "A look ahead to sport in 2027 points to fragmented subscriptions and AI-driven fan communities as themes that could shape the year. A new Uefa club competition rights cycle starts in August, and fans wanting full access to elite football will need multiple subscriptions across several broadcasters and streaming platforms. AI could help clubs, leagues and governing bodies personalise fan experiences and understand preferences in far more detail.",
+      "why_it_matters": "For rights holders, AI offers richer audience data, but dividing rights across platforms risks pushing cost-conscious fans elsewhere.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sc8308520",
+      "topic": "macro_markets",
+      "subtopic": "credit",
+      "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+      "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-27T10:30:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "se15780f7",
+      "topic": "macro_markets",
+      "subtopic": "equities",
+      "title": "The American Armada – activists are laying siege to London’s stock market",
+      "url": "https://www.cityam.com/the-american-armada-activists-are-laying-siege-to-londons-stock-market/",
+      "source": "City AM",
+      "published": "2026-12-27T06:00:00Z",
+      "headline_only": false,
+      "summary": "Shareholder activism in London increased by 15 per cent over the course of 2026, according to market intelligence firm Diligent, with industry figures expecting more next year. US-based activists were behind one in three moves against London-listed companies and have won eight of the 25 board seats secured at UK targets, compared with none two years earlier. They include Boaz Weinstein, whose Saba Capital hedge fund has been campaigning against British investment trusts.",
+      "why_it_matters": "Persistently low London valuations are drawing activists and bidders, which could shake up boards, strategy and ownership at UK companies and investment trusts you may hold.",
+      "access_note": "UK retail investors can get exposure to London-listed equities through shares held directly, investment trusts, funds, equity ETFs, options, futures, spread bets and CFDs.",
+      "concept": null
+    },
+    {
+      "id": "s0e98460a",
+      "topic": "geopolitics",
+      "subtopic": "middle_east_energy",
+      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T11:24:35Z",
+      "headline_only": false,
+      "summary": "Israel pounded Lebanon's Bekaa after killing a top Hezbollah commander. President Joseph Aoun condemned the attacks. He called them a \"dangerous escalation and a flagrant violation of Lebanon's sovereignty\".",
+      "why_it_matters": "A widening Israel-Hezbollah confrontation would raise Middle East risk, with possible knock-on effects for energy prices and demand for safe-haven assets.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "sf7977c91",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+      "source": "France 24",
+      "published": "2026-12-26T21:11:33Z",
+      "headline_only": false,
+      "summary": "Russian missile attacks on Kyiv killed one person and wounded 13 after a Christmas ceasefire ended, Ukrainian authorities said. The 48-hour, US-backed truce expired late on Friday. Two more holiday truces are planned, although President Volodymyr Zelensky claimed on Saturday that Moscow is preparing a \"massive\" new strike.",
+      "why_it_matters": "The quick return to strikes suggests holiday truces are a weak guide to lasting peace, so European security risk remains live for markets.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s214b8e7a",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+      "source": "BBC top stories",
+      "published": "2026-12-27T06:48:17Z",
+      "headline_only": false,
+      "summary": "Hezbollah's top military commander has been killed in an Israeli air strike. It is the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister. Eisenkot took office earlier this month.",
+      "why_it_matters": "The killing is an early sign that Israel's new government is prepared to strike at the most senior levels of Hezbollah.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s9446a9b2",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
+      "source": "BBC top stories",
+      "published": "2026-12-27T07:58:57Z",
+      "headline_only": false,
+      "summary": "Scores of people have been injured as protesters supporting Benjamin Netanyahu clashed with Israeli police. Netanyahu, a former prime minister, said the rallies would continue. He said they would go on until Gadi Eisenkot's new government was ousted.",
+      "why_it_matters": "Netanyahu's pledge to keep rallying points to continued political instability and a risk of further unrest for Israel's new government.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": {
+    "id": "idea",
+    "topic": "macro_markets",
+    "title": "UK mid-caps against large-caps: a valuation-gap trade",
+    "based_on": "se15780f7",
+    "url": "https://www.cityam.com/the-american-armada-activists-are-laying-siege-to-londons-stock-market/",
+    "source": "City AM",
+    "what_the_trade_is": "A view that low valuations, activist pressure and takeover interest could help London's mid-sized companies do better than its largest ones. It rests on reported activity among activists targeting companies valued at £400m to £2bn.",
+    "how_it_is_expressed": "A relative-value spread: a long position in a basket or index of UK mid-sized companies, matched by a short position of similar value in a UK large-company index. The aim is to reduce exposure to the overall market and isolate the gap between the two.",
+    "retail_access": "The long side could use shares or an equity ETF, and the short side a spread bet or CFD, although an index may not closely match the £400m to £2bn range. Short positions on margin can trigger margin calls, while spread bet profits are generally free of capital gains tax and losses cannot be offset against gains.",
+    "what_makes_it_work": "Mid-sized companies need to outperform large ones by more than dealing and financing costs, for example through bids or activist-led changes that lift share prices.",
+    "what_breaks_it": "Large companies could outperform, for instance if investors turn cautious on smaller firms or expected bids fail to appear, leaving the spread losing money whichever way the overall market moves.",
+    "concept": {
+      "id": "relative_value",
+      "label": "Relative-value spreads"
+    },
+    "disclaimer": "An explanation of a trade in the news, not a recommendation."
+  },
+  "quiz": [
+    {
+      "id": "2026-12-27-sad93e26b",
+      "story_id": "sad93e26b",
+      "topic": "ai_markets",
+      "question": "As the new Uefa club rights cycle spreads elite football across more services, what danger does this create for those selling the rights?",
+      "options": [
+        "Price-sensitive supporters may drift elsewhere",
+        "Clubs may lose control of fan communities",
+        "Broadcasters may team up and bid less",
+        "Audience data may become too thin to use"
+      ],
+      "answer": 0,
+      "explanation": "Needing several subscriptions raises costs for fans, so some who watch their spending may turn to other things.",
+      "evidence": "dividing rights across platforms risks pushing cost-conscious fans elsewhere.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-27-se15780f7",
+      "story_id": "se15780f7",
+      "topic": "macro_markets",
+      "question": "What is pulling activist investors and would-be buyers towards UK-listed companies?",
+      "options": [
+        "Share prices that have stayed persistently cheap",
+        "A sharp rise in UK dividend payouts",
+        "A weak pound that lowers takeover costs",
+        "New rules that make board seats easier"
+      ],
+      "answer": 0,
+      "explanation": "London companies have been valued cheaply for a sustained period, which attracts investors seeking change or a purchase.",
+      "evidence": "Persistently low London valuations are drawing activists and bidders",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-27-s0e98460a",
+      "story_id": "s0e98460a",
+      "topic": "geopolitics",
+      "question": "If the fighting that has now hit the Bekaa spreads further, which market effects could follow?",
+      "options": [
+        "Wider European bond spreads and a weaker euro",
+        "Shifts in fuel costs and safety-seeking flows",
+        "Higher shipping rates and weaker grain exports",
+        "Cheaper crude and fading interest in gold"
+      ],
+      "answer": 1,
+      "explanation": "A broader conflict would raise regional risk, which could affect energy prices and demand for assets seen as safe.",
+      "evidence": "with possible knock-on effects for energy prices and demand for safe-haven assets.",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-27-sf7977c91",
+      "story_id": "sf7977c91",
+      "topic": "geopolitics",
+      "question": "What should investors take from how soon the attacks on Kyiv resumed?",
+      "options": [
+        "Short festive pauses say little about a settlement",
+        "Two further planned truces make peace much likelier",
+        "US backing means later truces should hold firm",
+        "Markets can now largely ignore European conflict risk"
+      ],
+      "answer": 0,
+      "explanation": "Fighting restarted as soon as the truce expired, so such pauses are poor signs that the war is ending.",
+      "evidence": "The quick return to strikes suggests holiday truces are a weak guide to lasting peace",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-27-s214b8e7a",
+      "story_id": "s214b8e7a",
+      "topic": "top_headlines",
+      "question": "Which expectation about Eisenkot's government does the killing of the Hezbollah commander most support?",
+      "options": [
+        "It will seek an early negotiated truce instead",
+        "It will leave such operations to its allies",
+        "It will confine attacks to lower-ranking fighters",
+        "It is willing to target the group's leadership"
+      ],
+      "answer": 3,
+      "explanation": "Killing the top military commander shows a readiness to go after the highest ranks of the group.",
+      "evidence": "Israel's new government is prepared to strike at the most senior levels of Hezbollah.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-27-s9446a9b2",
+      "story_id": "s9446a9b2",
+      "topic": "top_headlines",
+      "question": "According to Netanyahu, what would have to happen for the rallies to stop?",
+      "options": [
+        "The new government would need to be removed",
+        "An inquiry would need to examine the injuries",
+        "Police would need to free all detained protesters",
+        "Ministers would need to open talks with him"
+      ],
+      "answer": 0,
+      "explanation": "Netanyahu tied the end of the rallies to the removal of Eisenkot's government.",
+      "evidence": "He said they would go on until Gadi Eisenkot's new government was ousted.",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-27-idea",
+      "story_id": "idea",
+      "topic": "macro_markets",
+      "question": "In the proposed UK relative-value trade, which outcome would leave it losing money even if the whole market rose?",
+      "options": [
+        "Takeover bids lifting many mid-sized share prices",
+        "Activist-led changes boosting mid-sized share prices",
+        "Mid-sized firms rising far more than large ones",
+        "Large firms rising more than mid-sized ones"
+      ],
+      "answer": 3,
+      "explanation": "The trade buys mid-sized companies and shorts large ones, so it loses when the large ones do better, whatever the market's direction.",
+      "evidence": "Large companies could outperform, for instance if investors turn cautious on smaller firms or expected bids fail to appear",
+      "tests": "why",
+      "concept": {
+        "id": "relative_value",
+        "label": "Relative-value spreads"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 5
+  },
+  "issues": []
+}

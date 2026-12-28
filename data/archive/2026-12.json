@@ -6653,6 +6653,200 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "stories": [
+        {
+          "id": "s767956d7",
+          "topic": "insurance",
+          "headline": "Can Asda turn itself around – and should it take over a rival?",
+          "url": "https://www.cityam.com/can-asda-turn-itself-around-and-should-it-take-over-a-rival/",
+          "source": "City AM"
+        },
+        {
+          "id": "s06aeb940",
+          "topic": "insurance",
+          "headline": "Best of Artemis, week ending December 27th 2026",
+          "url": "https://www.artemis.bm/news/best-of-artemis-week-ending-december-27th-2026/",
+          "source": "Artemis"
+        },
+        {
+          "id": "sa42817fc",
+          "topic": "ai_markets",
+          "headline": "These Chip Stocks Offer AI Rewards Without All the Risk",
+          "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "seb5ade32",
+          "topic": "ai_markets",
+          "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s54503ea6",
+          "topic": "macro_markets",
+          "headline": "Stocks Slip, Dollar Strengthens After U.S. Strikes Cuba",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s11ac829a",
+          "topic": "macro_markets",
+          "headline": "U.S. Natural Gas Futures Fall on Warmer Weather Forecasts",
+          "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s5937aa70",
+          "topic": "geopolitics",
+          "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+          "source": "BBC World"
+        },
+        {
+          "id": "s0770c7db",
+          "topic": "geopolitics",
+          "headline": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
+          "url": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews",
+          "source": "WSJ world"
+        },
+        {
+          "id": "sce7dce10",
+          "topic": "top_headlines",
+          "headline": "What we know so far about US attack on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s91ca134e",
+          "topic": "top_headlines",
+          "headline": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+          "source": "Guardian world"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-28-s767956d7",
+          "story_id": "s767956d7",
+          "topic": "insurance",
+          "question": "How has Asda's market share changed compared with a year earlier?",
+          "options": [
+            "It rose from 11.0% to 11.2%",
+            "It slipped from 11.4% to 11.0%",
+            "It slipped from 11.8% to 11.2%",
+            "It slipped from 11.4% to 11.2%"
+          ],
+          "answer": 3,
+          "explanation": "Asda's share fell by 0.2 points over the year, from 11.4% to 11.2%.",
+          "concept": null,
+          "headline": "Can Asda turn itself around – and should it take over a rival?",
+          "url": "https://www.cityam.com/can-asda-turn-itself-around-and-should-it-take-over-a-rival/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-28-s06aeb940",
+          "story_id": "s06aeb940",
+          "topic": "insurance",
+          "question": "What do Allianz and AXA both gain from their new Lloyd's arrangements?",
+          "options": [
+            "Extra traditional cover bought from rival global reinsurers",
+            "Outside investors' money to help carry reinsurance risk",
+            "Retrocession from catastrophe bonds sold to fund managers",
+            "Full control of risks previously shared with outside investors"
+          ],
+          "answer": 1,
+          "explanation": "Both insurers are using sidecar-style syndicates to bring third-party capital into their reinsurance.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "Best of Artemis, week ending December 27th 2026",
+          "url": "https://www.artemis.bm/news/best-of-artemis-week-ending-december-27th-2026/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-28-seb5ade32",
+          "story_id": "seb5ade32",
+          "topic": "ai_markets",
+          "question": "What has changed in the Megaspeed affair with Singapore's latest move?",
+          "options": [
+            "Suspicions are now being tested through criminal prosecution",
+            "American authorities have now taken over the whole investigation",
+            "Suspicions have now been settled through a civil penalty",
+            "Nvidia itself now faces prosecution over the chip shipments"
+          ],
+          "answer": 0,
+          "explanation": "By charging the firm, Singapore has turned allegations of chip smuggling into a criminal legal case.",
+          "concept": {
+            "id": "chip_supply_chain",
+            "label": "The chip and compute supply chain"
+          },
+          "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-28-s5937aa70",
+          "story_id": "s5937aa70",
+          "topic": "geopolitics",
+          "question": "Ukraine reports a strike using only its own missiles. What could follow for investors in European energy?",
+          "options": [
+            "Moscow gains an edge, as Ukraine's air defences thin",
+            "Kyiv leans harder on allies, straining European public budgets",
+            "Kyiv gains more ways to attack, risking a flare-up",
+            "Kyiv loses some reach, making an early ceasefire likelier"
+          ],
+          "answer": 2,
+          "explanation": "A home-made ballistic capability gives Ukraine more strike options, which raises the risk of escalation.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+          "source": "BBC World"
+        },
+        {
+          "id": "2026-12-28-sce7dce10",
+          "story_id": "sce7dce10",
+          "topic": "top_headlines",
+          "question": "What makes the announcement about Havana a significant turn in US policy toward Cuba?",
+          "options": [
+            "Talk of force has turned into real force",
+            "A naval blockade has replaced months of economic pressure",
+            "Cuba's navy has gone from warnings to open attack",
+            "Expected military action has been shelved in favour of talks"
+          ],
+          "answer": 0,
+          "explanation": "The US has gone beyond the possibility of military action and, according to the President, has actually struck Cuba.",
+          "concept": null,
+          "headline": "What we know so far about US attack on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-28-s91ca134e",
+          "story_id": "s91ca134e",
+          "topic": "top_headlines",
+          "question": "What political effect have the strikes on Havana had in Australia?",
+          "options": [
+            "They have prompted the government to suspend a defence pact",
+            "They have put ties with Washington under fresh question",
+            "They have led state leaders to ban planned street protests",
+            "They have united federal politicians behind American military action"
+          ],
+          "answer": 1,
+          "explanation": "The strikes drew condemnation, warnings about the US alliance and calls to end Aukus.",
+          "concept": null,
+          "headline": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+          "source": "Guardian world"
+        }
+      ]
     }
   ]
 }

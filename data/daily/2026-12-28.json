@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T14:49:34+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 3,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "s767956d7",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "Can Asda turn itself around – and should it take over a rival?",
+      "url": "https://www.cityam.com/can-asda-turn-itself-around-and-should-it-take-over-a-rival/",
+      "source": "City AM",
+      "published": "2026-12-28T08:00:00Z",
+      "headline_only": false,
+      "summary": "Asda's new chief executive, David Potts, has ordered staff to open more full-service checkouts, spend more time helping customers and keep shelves better stocked. The supermarket is carrying billions in debt, and its sales fell by eight per cent to £4bn in the 12 weeks to the end of November. Its market share is 11.2 per cent, down from 11.4 per cent a year ago, as it faces pressure from Tesco, Sainsbury's, Aldi and Lidl.",
+      "why_it_matters": "This is a grocery story with no reported insurance angle, though it bears on a heavily indebted UK retailer facing stronger rivals.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s06aeb940",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "Best of Artemis, week ending December 27th 2026",
+      "url": "https://www.artemis.bm/news/best-of-artemis-week-ending-december-27th-2026/",
+      "source": "Artemis",
+      "published": "2026-12-28T07:30:46Z",
+      "headline_only": false,
+      "summary": "Allianz and AXA have each announced sidecar-style reinsurance syndicates at Lloyd's, which bring in capital from outside investors. Oaktree is backing AXA's syndicate 2030, while GIC, Gallatin Point Capital and Henry Costa Partners are set to back Allianz's syndicate 1891, which will write a quota share of Allianz Re's third-party reinsurance portfolio. Separately, Pelagos Insurance Capital priced its $100 million Herbie Re 2027-1 catastrophe bond at the top end of guidance, securing retrocessional protection, which is reinsurance for reinsurance.",
+      "why_it_matters": "Large global insurers are using Lloyd's as a route to third-party capital, widening their sources of reinsurance beyond traditional arrangements.",
+      "access_note": null,
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "sa42817fc",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
+      "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-28T10:30:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "seb5ade32",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+      "source": "BBC top stories",
+      "published": "2026-12-28T03:37:58Z",
+      "headline_only": false,
+      "summary": "Singapore has become the first country to charge Megaspeed in a scandal involving Nvidia chips. The firm is under scrutiny over alleged chip smuggling. The scrutiny also covers a former executive's affair with Jensen Huang.",
+      "why_it_matters": "A criminal charge moves the chip-smuggling allegations into legal action, raising enforcement and reputational risk around the supply of Nvidia's AI chips.",
+      "access_note": null,
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "s54503ea6",
+      "topic": "macro_markets",
+      "subtopic": "fx",
+      "title": "Stocks Slip, Dollar Strengthens After U.S. Strikes Cuba",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-28T14:45:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s11ac829a",
+      "topic": "macro_markets",
+      "subtopic": "commodities",
+      "title": "U.S. Natural Gas Futures Fall on Warmer Weather Forecasts",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-28T14:28:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s5937aa70",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+      "source": "BBC World",
+      "published": "2026-12-27T23:05:52Z",
+      "headline_only": false,
+      "summary": "Ukraine's President Zelensky has hailed a strike on Russia that used only Ukrainian ballistic and cruise missiles. He says the country has achieved its goal of putting home-made ballistic missiles into operational use. The target had been to do so before the end of the year.",
+      "why_it_matters": "A home-made ballistic strike capability could widen Ukraine's options for hitting Russia, raising escalation risk that investors in European assets and energy may need to price.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s0770c7db",
+      "topic": "geopolitics",
+      "subtopic": "us_china",
+      "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
+      "url": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews",
+      "source": "WSJ world",
+      "published": "2026-12-28T12:33:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sce7dce10",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "What we know so far about US attack on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+      "source": "BBC top stories",
+      "published": "2026-12-28T14:23:43Z",
+      "headline_only": false,
+      "summary": "President Trump says the US has struck Cuba. He says the target was a naval facility in Havana. The attack came after days of speculation that military action would be launched.",
+      "why_it_matters": "Direct US military action against Cuba marks a serious escalation, moving from speculation about force to its actual use.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s91ca134e",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "source": "Guardian world",
+      "published": "2026-12-28T12:18:18Z",
+      "headline_only": false,
+      "summary": "Rallies in support of Cuba are planned in Sydney, Melbourne, Brisbane and Perth after US strikes on Havana. US President Donald Trump celebrated “precision strikes” to “eliminate” Cuba’s drone and missile programme. Australia’s Greens leader, David Shoebridge, condemned the strikes as “another criminal act” by the US military, while federal politicians warned about the dangers of the US alliance.",
+      "why_it_matters": "The strikes are causing political strain for a US ally, with calls to end the Aukus pact in retaliation.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": null,
+  "quiz": [
+    {
+      "id": "2026-12-28-s767956d7",
+      "story_id": "s767956d7",
+      "topic": "insurance",
+      "question": "How has Asda's market share changed compared with a year earlier?",
+      "options": [
+        "It rose from 11.0% to 11.2%",
+        "It slipped from 11.4% to 11.0%",
+        "It slipped from 11.8% to 11.2%",
+        "It slipped from 11.4% to 11.2%"
+      ],
+      "answer": 3,
+      "explanation": "Asda's share fell by 0.2 points over the year, from 11.4% to 11.2%.",
+      "evidence": "Its market share is 11.2 per cent, down from 11.4 per cent a year ago",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2026-12-28-s06aeb940",
+      "story_id": "s06aeb940",
+      "topic": "insurance",
+      "question": "What do Allianz and AXA both gain from their new Lloyd's arrangements?",
+      "options": [
+        "Extra traditional cover bought from rival global reinsurers",
+        "Outside investors' money to help carry reinsurance risk",
+        "Retrocession from catastrophe bonds sold to fund managers",
+        "Full control of risks previously shared with outside investors"
+      ],
+      "answer": 1,
+      "explanation": "Both insurers are using sidecar-style syndicates to bring third-party capital into their reinsurance.",
+      "evidence": "sidecar-style reinsurance syndicates at Lloyd's, which bring in capital from outside investors",
+      "tests": "why",
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "2026-12-28-seb5ade32",
+      "story_id": "seb5ade32",
+      "topic": "ai_markets",
+      "question": "What has changed in the Megaspeed affair with Singapore's latest move?",
+      "options": [
+        "Suspicions are now being tested through criminal prosecution",
+        "American authorities have now taken over the whole investigation",
+        "Suspicions have now been settled through a civil penalty",
+        "Nvidia itself now faces prosecution over the chip shipments"
+      ],
+      "answer": 0,
+      "explanation": "By charging the firm, Singapore has turned allegations of chip smuggling into a criminal legal case.",
+      "evidence": "Singapore has become the first country to charge Megaspeed",
+      "tests": "why",
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "2026-12-28-s5937aa70",
+      "story_id": "s5937aa70",
+      "topic": "geopolitics",
+      "question": "Ukraine reports a strike using only its own missiles. What could follow for investors in European energy?",
+      "options": [
+        "Moscow gains an edge, as Ukraine's air defences thin",
+        "Kyiv leans harder on allies, straining European public budgets",
+        "Kyiv gains more ways to attack, risking a flare-up",
+        "Kyiv loses some reach, making an early ceasefire likelier"
+      ],
+      "answer": 2,
+      "explanation": "A home-made ballistic capability gives Ukraine more strike options, which raises the risk of escalation.",
+      "evidence": "could widen Ukraine's options for hitting Russia, raising escalation risk that investors in European assets and energy may need to price",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-28-sce7dce10",
+      "story_id": "sce7dce10",
+      "topic": "top_headlines",
+      "question": "What makes the announcement about Havana a significant turn in US policy toward Cuba?",
+      "options": [
+        "Talk of force has turned into real force",
+        "A naval blockade has replaced months of economic pressure",
+        "Cuba's navy has gone from warnings to open attack",
+        "Expected military action has been shelved in favour of talks"
+      ],
+      "answer": 0,
+      "explanation": "The US has gone beyond the possibility of military action and, according to the President, has actually struck Cuba.",
+      "evidence": "moving from speculation about force to its actual use",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-28-s91ca134e",
+      "story_id": "s91ca134e",
+      "topic": "top_headlines",
+      "question": "What political effect have the strikes on Havana had in Australia?",
+      "options": [
+        "They have prompted the government to suspend a defence pact",
+        "They have put ties with Washington under fresh question",
+        "They have led state leaders to ban planned street protests",
+        "They have united federal politicians behind American military action"
+      ],
+      "answer": 1,
+      "explanation": "The strikes drew condemnation, warnings about the US alliance and calls to end Aukus.",
+      "evidence": "federal politicians warned about the dangers of the US alliance",
+      "tests": "why",
+      "concept": null
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 6
+  },
+  "issues": []
+}

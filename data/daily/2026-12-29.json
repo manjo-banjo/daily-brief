@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:57:19+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 7,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "s82f481b5",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "Alternative reinsurance capital growth outpaces forecast, to hit $146bn in 2026: Marsh Re, AM Best",
+      "url": "https://www.artemis.bm/news/alternative-reinsurance-capital-growth-outpaces-forecast-to-hit-146bn-in-2026-marsh-re-am-best/",
+      "source": "Artemis",
+      "published": "2026-12-29T10:45:35Z",
+      "headline_only": false,
+      "summary": "Marsh Re and AM Best now expect dedicated alternative reinsurance capital to reach a record $146 billion by the end of 2026. That is 19% growth over the year, up from an earlier forecast of 6% growth to around $130 billion, with much of the increase apparently coming through differentiated structures, alongside record catastrophe bond issuance. Traditional reinsurer capital is now estimated to end 2026 at $550 billion, below the $575 billion forecast in August.",
+      "why_it_matters": "Investors are finding new routes into reinsurance risk, and the plentiful capital is shaping the market just as traditional reinsurer capital comes in below forecast.",
+      "access_note": null,
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "s0b65c61e",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "International casualty sees more favourable January renewals than US: Marsh Re",
+      "url": "https://www.reinsurancene.ws/international-casualty-sees-more-favourable-january-renewals-than-us-marsh-re/",
+      "source": "Reinsurance News",
+      "published": "2026-12-29T13:00:28Z",
+      "headline_only": false,
+      "summary": "International casualty reinsurance buyers got more favourable terms than US buyers at the 1 January 2027 renewals, according to Marsh Re. UK (including international) rates were flat to down 10%, with straightforward excess-of-loss motor and liability portfolios achieving 10% reductions, while Continental Europe was broadly flat on a risk-adjusted basis. Excess-of-loss rates ranged from flat to down 10% in Asia Pacific, and Latin American casualty outcomes were flat to down 5%.",
+      "why_it_matters": "Reinsurers' appetite for diversification is softening international casualty pricing despite ongoing social inflation, lowering costs for many cedents, particularly those with simpler portfolios.",
+      "access_note": null,
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "s6d55451e",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge AI",
+      "published": "2026-12-29T13:57:14Z",
+      "headline_only": false,
+      "summary": "Sony may have been using personal data automatically collected from PlayStation accounts to train its AI systems for the last few months, despite only telling users of the change last week. Its updated privacy policy allows personal information to be used to develop and train \"artificial intelligence and machine learning models\". The changes are effective from September 29th, 2026, and PlayStation owners have been notified by email.",
+      "why_it_matters": "Consumer data is becoming AI training material, and applying policy changes before telling users could expose companies to privacy and trust risks.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s54db0f10",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-29T10:00:00Z",
+      "headline_only": false,
+      "summary": "A run of outages, breaches and cyberattacks in late 2026 has raised concern about how AI is changing cybersecurity as 2027 approaches. Over one week in November, outages linked to software updates, some rushed out to fix AI-discovered flaws, hit organisations including Microsoft, Amazon Web Services, JPMorgan Chase, Apple and the Federal Aviation Administration. One prediction for 2027 is that the race to patch software will cause more outages.",
+      "why_it_matters": "AI's speed and scale in exposing old software flaws creates operational risk for banks and major tech suppliers, even when disruption comes from fixes rather than attacks.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sc4c96bfb",
+      "topic": "macro_markets",
+      "subtopic": "central_banks",
+      "title": "The interest rate and mortgage pain that awaits in 2027",
+      "url": "https://www.cityam.com/the-interest-rate-and-mortgage-pain-that-awaits-in-2027/",
+      "source": "City AM",
+      "published": "2026-12-29T13:09:11Z",
+      "headline_only": false,
+      "summary": "The Bank of England kept interest rates unchanged a week before Christmas, leaving the base rate to finish 2026 at 4 per cent, 25 basis points higher than it began. The Monetary Policy Committee said a further increase was possible as soon as February, depending on the evidence on inflationary pressures, including pay settlements and pricing. Moneyfacts expects average new mortgage rates to hover close to six per cent for much of 2027, while two-year swap rates have swung between 4.56 per cent and 4.82 per cent over the last month.",
+      "why_it_matters": "Inflation risk from the Iran war energy shock is keeping further rate rises in play, which feeds through swap rates into the cost of fixed-rate mortgages.",
+      "access_note": "UK retail investors can get exposure to sterling interest rates through gilts held directly, gilt and money market funds or ETFs, interest rate and gilt futures, spread bets and CFDs.",
+      "concept": {
+        "id": "central_bank_policy",
+        "label": "Central bank policy"
+      }
+    },
+    {
+      "id": "sd4e735f6",
+      "topic": "macro_markets",
+      "subtopic": "rates",
+      "title": "Will there be a sovereign debt crisis in 2027? We ask the experts",
+      "url": "https://www.cityam.com/will-there-be-a-sovereign-debt-crisis-in-2027-we-ask-the-experts/",
+      "source": "City AM",
+      "published": "2026-12-29T05:00:00Z",
+      "headline_only": false,
+      "summary": "Six experts have been asked whether 2027 will be the year that long-running warnings of a sovereign debt crisis come true. IMF chief Kristalina Georgieva and OECD chief Mathias Cormann both raised concerns in 2026, with Cormann warning of higher borrowing costs for governments, businesses and households. The Iran war, which began in February, set off a global bond sell-off, and US Treasury Secretary Scott Bessent responded to strain by buying longer-dated bonds and issuing more short-term Treasury bills.",
+      "why_it_matters": "When investors demand higher yields on government debt, existing bond prices fall and borrowing becomes dearer for states, companies and households.",
+      "access_note": "UK retail investors can get exposure to government bonds through gilts and some overseas government bonds held directly, bond funds and ETFs, futures, options, spread bets and CFDs.",
+      "concept": {
+        "id": "bond_prices_yields",
+        "label": "Bond prices versus yields"
+      }
+    },
+    {
+      "id": "s22fcf601",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Putin admits 'responsibility' for missile entering Finland",
+      "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
+      "source": "France 24",
+      "published": "2026-12-29T11:28:48Z",
+      "headline_only": false,
+      "summary": "President Vladimir Putin took responsibility on Monday for a Russian cruise missile violating Finnish airspace, blaming a \"technical malfunction\". The incursion occurred on December 23 and alarmed Helsinki's NATO and EU partners. Putin spoke by telephone with Finnish President Alexander Stubb, and later made comments to journalists that were aired by state channel Russia 24.",
+      "why_it_matters": "A Russian missile entering an EU and NATO member's airspace is a European security risk, although Putin's acceptance of responsibility may help limit escalation.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s9bc94634",
+      "topic": "geopolitics",
+      "subtopic": "middle_east_energy",
+      "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
+      "url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-29T13:03:00Z",
+      "headline_only": false,
+      "summary": "Former Israeli Prime Minister Naftali Bennett has submitted a bill to designate Qatar as an \"enemy state\". He claims Qatar is running a worldwide propaganda campaign against Israel. He has offered no evidence for that claim.",
+      "why_it_matters": "The proposal points to pressure within Israeli politics for a harder line on Qatar, though a submitted bill does not itself change Qatar's status.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s429d0ab5",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+      "source": "Guardian world",
+      "published": "2026-12-29T13:00:54Z",
+      "headline_only": false,
+      "summary": "Misinformation spread quickly online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage, including fake fiery explosions. Some clips falsely showed Cubans in Havana celebrating, waving flags and wearing identical white T-shirts that said “Libertad”.",
+      "why_it_matters": "Early footage of the strike may be unreliable, so treat images of its scale and of Cuban public reaction with caution.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "scd668a34",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+      "source": "Guardian world",
+      "published": "2026-12-29T11:00:51Z",
+      "headline_only": false,
+      "summary": "A new analysis finds that the US Environmental Protection Agency (EPA) plan to scrap Biden-era methane pollution limits would cause about 8,350 US deaths. The estimated economic damages are reported as both $129bn and $159bn, so the exact figure is unclear. Former EPA air division officials, now with the Environmental Protection Network, carried out the work using the agency’s peer-reviewed modelling tools.",
+      "why_it_matters": "The estimated damages are more than triple the industry savings projected by the Trump administration, whose EPA no longer estimates the health and economic costs of such rollbacks.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": {
+    "id": "idea",
+    "topic": "macro_markets",
+    "title": "A gilt curve flattener around further Bank Rate rises",
+    "based_on": "sc4c96bfb",
+    "url": "https://www.cityam.com/the-interest-rate-and-mortgage-pain-that-awaits-in-2027/",
+    "source": "City AM",
+    "what_the_trade_is": "This expresses the view that short-dated gilt yields will rise more, or fall less, than long-dated yields. The story behind it is that the Bank of England has left the door open to another increase as soon as February.",
+    "how_it_is_expressed": "A curve flattener pairs a short position in short-dated gilts with a long position in long-dated gilts. The two sides are sized for similar sensitivity to yield changes, so the result depends mainly on the gap between them rather than the overall direction of rates.",
+    "retail_access": "Gilt or interest rate futures, spread bets and CFDs can provide long and short exposure, though the choice of maturities may be limited. These are leveraged products, so small moves can produce large losses and margin calls, and tax treatment differs between them and depends on personal circumstances.",
+    "what_makes_it_work": "The gap between long-dated and short-dated yields has to narrow by more than markets already expect, enough to cover dealing and financing costs.",
+    "what_breaks_it": "The curve could steepen instead, for example if the Bank signals fewer rises than markets price or government debt worries push long-dated yields sharply higher.",
+    "concept": {
+      "id": "curve_trades",
+      "label": "Curve steepeners and flatteners"
+    },
+    "disclaimer": "An explanation of a trade in the news, not a recommendation."
+  },
+  "quiz": [
+    {
+      "id": "2026-12-29-s82f481b5",
+      "story_id": "s82f481b5",
+      "topic": "insurance",
+      "question": "How have the 2026 year-end estimates for the two kinds of reinsurance capital shifted?",
+      "options": [
+        "Both alternative and traditional were revised down",
+        "Both alternative and traditional were revised up",
+        "Alternative was revised up, traditional revised down",
+        "Alternative was revised down, traditional revised up"
+      ],
+      "answer": 2,
+      "explanation": "The alternative capital forecast rose to $146 billion, while the traditional estimate fell from $575 billion to $550 billion.",
+      "evidence": "Traditional reinsurer capital is now estimated to end 2026 at $550 billion, below the $575 billion forecast in August.",
+      "tests": "fact",
+      "concept": {
+        "id": "cat_bonds_ils",
+        "label": "Cat bonds and ILS"
+      }
+    },
+    {
+      "id": "2026-12-29-s0b65c61e",
+      "story_id": "s0b65c61e",
+      "topic": "insurance",
+      "question": "What is helping many buyers of casualty reinsurance outside the US pay less?",
+      "options": [
+        "Social inflation has largely faded outside the US",
+        "Buyers are keeping far more risk than before",
+        "Claims on motor portfolios have recently fallen sharply",
+        "Reinsurers want to spread their risk more widely"
+      ],
+      "answer": 3,
+      "explanation": "Reinsurers' wish to diversify is pushing international casualty prices down even though social inflation continues.",
+      "evidence": "Reinsurers' appetite for diversification is softening international casualty pricing despite ongoing social inflation",
+      "tests": "why",
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "2026-12-29-s6d55451e",
+      "story_id": "s6d55451e",
+      "topic": "ai_markets",
+      "question": "What about Sony's handling of its AI training change could damage users' trust?",
+      "options": [
+        "Data may have been used before users were told",
+        "Data may have been sold to outside AI developers",
+        "Users were told early but could not opt out",
+        "Data was taken from users who had refused consent"
+      ],
+      "answer": 0,
+      "explanation": "The concern is that the data use may have started months before users were informed.",
+      "evidence": "Sony may have been using personal data automatically collected from PlayStation accounts to train its AI systems for the last few months, despite only telling users of the change last week.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-29-s54db0f10",
+      "story_id": "s54db0f10",
+      "topic": "ai_markets",
+      "question": "How can AI lead to outages at banks even when no attacker strikes?",
+      "options": [
+        "Flaws it finds prompt hurried updates that break things",
+        "Code it writes replaces old software before proper testing",
+        "Automated defences it runs wrongly block legitimate customer traffic",
+        "Its heavy computing demand starves other systems of capacity"
+      ],
+      "answer": 0,
+      "explanation": "AI uncovers old flaws quickly, and rushed fixes for them can themselves cause disruption.",
+      "evidence": "outages linked to software updates, some rushed out to fix AI-discovered flaws",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-29-sc4c96bfb",
+      "story_id": "sc4c96bfb",
+      "topic": "macro_markets",
+      "question": "What chain connects the Iran war to the price of UK fixed-rate mortgages?",
+      "options": [
+        "Energy-driven inflation fears lift rate expectations and swaps",
+        "Heavier war borrowing drains the deposits that fund lenders",
+        "Weaker global demand lowers swaps but widens lender margins",
+        "Slower pay growth raises expected defaults and lending spreads"
+      ],
+      "answer": 0,
+      "explanation": "The energy shock raises inflation risk, which keeps rate rises possible and passes through swap rates to fixed mortgage costs.",
+      "evidence": "Inflation risk from the Iran war energy shock is keeping further rate rises in play, which feeds through swap rates into the cost of fixed-rate mortgages.",
+      "tests": "why",
+      "concept": {
+        "id": "central_bank_policy",
+        "label": "Central bank policy"
+      }
+    },
+    {
+      "id": "2026-12-29-sd4e735f6",
+      "story_id": "sd4e735f6",
+      "topic": "macro_markets",
+      "question": "How did the US Treasury Secretary respond to strain after the global bond sell-off?",
+      "options": [
+        "Bought short-term bills and issued more longer-dated bonds",
+        "Sold longer-dated bonds and issued fewer short-term bills",
+        "Delayed longer-dated bond auctions and drew down cash reserves",
+        "Bought longer-dated bonds and issued more short-term bills"
+      ],
+      "answer": 3,
+      "explanation": "Bessent bought back longer-dated debt and shifted issuance towards short-term bills.",
+      "evidence": "US Treasury Secretary Scott Bessent responded to strain by buying longer-dated bonds and issuing more short-term Treasury bills.",
+      "tests": "fact",
+      "concept": {
+        "id": "bond_prices_yields",
+        "label": "Bond prices versus yields"
+      }
+    },
+    {
+      "id": "2026-12-29-s22fcf601",
+      "story_id": "s22fcf601",
+      "topic": "geopolitics",
+      "question": "What might keep the missile incursion into Finland from spiralling further?",
+      "options": [
+        "Russia's president offering to pull forces from the border",
+        "Finland's president agreeing the missile posed no threat",
+        "NATO and EU partners choosing not to comment",
+        "Russia's president accepting that his side was responsible"
+      ],
+      "answer": 3,
+      "explanation": "Putin taking responsibility may help stop the incident from escalating.",
+      "evidence": "Putin's acceptance of responsibility may help limit escalation",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-29-s9bc94634",
+      "story_id": "s9bc94634",
+      "topic": "geopolitics",
+      "question": "What is the immediate effect of Bennett's move on how Israel officially classifies Qatar?",
+      "options": [
+        "Nothing changes yet, since it is only a proposal",
+        "Qatar is formally an enemy from the filing date",
+        "Qatar is provisionally treated as hostile until a vote",
+        "Qatar gets a fixed period to answer the claims"
+      ],
+      "answer": 0,
+      "explanation": "Submitting a bill does not by itself alter Qatar's status.",
+      "evidence": "a submitted bill does not itself change Qatar's status",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-29-s429d0ab5",
+      "story_id": "s429d0ab5",
+      "topic": "top_headlines",
+      "question": "Why should early online clips about the strike on Cuba be treated with caution?",
+      "options": [
+        "Some were machine-made or wrongly tied to the event",
+        "Platforms had removed genuine ones, leaving mostly older material",
+        "Cuban authorities had edited many to play down damage",
+        "US officials had released staged scenes to justify action"
+      ],
+      "answer": 0,
+      "explanation": "AI-generated and misattributed videos circulated within hours of the strike.",
+      "evidence": "Social media users shared AI-generated videos and misattributed footage, including fake fiery explosions.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-29-scd668a34",
+      "story_id": "scd668a34",
+      "topic": "top_headlines",
+      "question": "How do the estimated harms of scrapping the methane limits compare with the projected gains to industry?",
+      "options": [
+        "Less than half as large as the savings",
+        "About one and a half times the savings",
+        "More than three times as large as savings",
+        "Roughly equal in size to the industry savings"
+      ],
+      "answer": 2,
+      "explanation": "The estimated economic damages exceed three times the projected industry savings.",
+      "evidence": "The estimated damages are more than triple the industry savings projected by the Trump administration",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-29-idea",
+      "story_id": "idea",
+      "topic": "macro_markets",
+      "question": "Which development would most likely hurt the proposed gilt flattener?",
+      "options": [
+        "Fiscal fears send long-end borrowing costs soaring",
+        "The Bank signals more rises than markets expect",
+        "Short-dated gilt yields climb while long ones fall",
+        "Long-dated gilt yields drop while short ones hold"
+      ],
+      "answer": 0,
+      "explanation": "A jump in long-dated yields would steepen the curve, which is the opposite of what the trade needs.",
+      "evidence": "The curve could steepen instead, for example if the Bank signals fewer rises than markets price or government debt worries push long-dated yields sharply higher.",
+      "tests": "why",
+      "concept": {
+        "id": "curve_trades",
+        "label": "Curve steepeners and flatteners"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 7
+  },
+  "issues": []
+}

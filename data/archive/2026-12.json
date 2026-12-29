@@ -6847,6 +6847,302 @@
           "source": "Guardian world"
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "stories": [
+        {
+          "id": "s82f481b5",
+          "topic": "insurance",
+          "headline": "Alternative reinsurance capital growth outpaces forecast, to hit $146bn in 2026: Marsh Re, AM Best",
+          "url": "https://www.artemis.bm/news/alternative-reinsurance-capital-growth-outpaces-forecast-to-hit-146bn-in-2026-marsh-re-am-best/",
+          "source": "Artemis"
+        },
+        {
+          "id": "s0b65c61e",
+          "topic": "insurance",
+          "headline": "International casualty sees more favourable January renewals than US: Marsh Re",
+          "url": "https://www.reinsurancene.ws/international-casualty-sees-more-favourable-january-renewals-than-us-marsh-re/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s6d55451e",
+          "topic": "ai_markets",
+          "headline": "PlayStation has been training AI on your personal data for months",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "source": "The Verge AI"
+        },
+        {
+          "id": "s54db0f10",
+          "topic": "ai_markets",
+          "headline": "Four predictions for cybersecurity in 2027",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "sc4c96bfb",
+          "topic": "macro_markets",
+          "headline": "The interest rate and mortgage pain that awaits in 2027",
+          "url": "https://www.cityam.com/the-interest-rate-and-mortgage-pain-that-awaits-in-2027/",
+          "source": "City AM"
+        },
+        {
+          "id": "sd4e735f6",
+          "topic": "macro_markets",
+          "headline": "Will there be a sovereign debt crisis in 2027? We ask the experts",
+          "url": "https://www.cityam.com/will-there-be-a-sovereign-debt-crisis-in-2027-we-ask-the-experts/",
+          "source": "City AM"
+        },
+        {
+          "id": "s22fcf601",
+          "topic": "geopolitics",
+          "headline": "Putin admits 'responsibility' for missile entering Finland",
+          "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
+          "source": "France 24"
+        },
+        {
+          "id": "s9bc94634",
+          "topic": "geopolitics",
+          "headline": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
+          "url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "s429d0ab5",
+          "topic": "top_headlines",
+          "headline": "Misinformation quickly circulates online in hours after US attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+          "source": "Guardian world"
+        },
+        {
+          "id": "scd668a34",
+          "topic": "top_headlines",
+          "headline": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+          "source": "Guardian world"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-29-s82f481b5",
+          "story_id": "s82f481b5",
+          "topic": "insurance",
+          "question": "How have the 2026 year-end estimates for the two kinds of reinsurance capital shifted?",
+          "options": [
+            "Both alternative and traditional were revised down",
+            "Both alternative and traditional were revised up",
+            "Alternative was revised up, traditional revised down",
+            "Alternative was revised down, traditional revised up"
+          ],
+          "answer": 2,
+          "explanation": "The alternative capital forecast rose to $146 billion, while the traditional estimate fell from $575 billion to $550 billion.",
+          "concept": {
+            "id": "cat_bonds_ils",
+            "label": "Cat bonds and ILS"
+          },
+          "headline": "Alternative reinsurance capital growth outpaces forecast, to hit $146bn in 2026: Marsh Re, AM Best",
+          "url": "https://www.artemis.bm/news/alternative-reinsurance-capital-growth-outpaces-forecast-to-hit-146bn-in-2026-marsh-re-am-best/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-29-s0b65c61e",
+          "story_id": "s0b65c61e",
+          "topic": "insurance",
+          "question": "What is helping many buyers of casualty reinsurance outside the US pay less?",
+          "options": [
+            "Social inflation has largely faded outside the US",
+            "Buyers are keeping far more risk than before",
+            "Claims on motor portfolios have recently fallen sharply",
+            "Reinsurers want to spread their risk more widely"
+          ],
+          "answer": 3,
+          "explanation": "Reinsurers' wish to diversify is pushing international casualty prices down even though social inflation continues.",
+          "concept": {
+            "id": "reinsurance_renewals",
+            "label": "Reinsurance and the 1/1 renewals"
+          },
+          "headline": "International casualty sees more favourable January renewals than US: Marsh Re",
+          "url": "https://www.reinsurancene.ws/international-casualty-sees-more-favourable-january-renewals-than-us-marsh-re/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-29-s6d55451e",
+          "story_id": "s6d55451e",
+          "topic": "ai_markets",
+          "question": "What about Sony's handling of its AI training change could damage users' trust?",
+          "options": [
+            "Data may have been used before users were told",
+            "Data may have been sold to outside AI developers",
+            "Users were told early but could not opt out",
+            "Data was taken from users who had refused consent"
+          ],
+          "answer": 0,
+          "explanation": "The concern is that the data use may have started months before users were informed.",
+          "concept": null,
+          "headline": "PlayStation has been training AI on your personal data for months",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "source": "The Verge AI"
+        },
+        {
+          "id": "2026-12-29-s54db0f10",
+          "story_id": "s54db0f10",
+          "topic": "ai_markets",
+          "question": "How can AI lead to outages at banks even when no attacker strikes?",
+          "options": [
+            "Flaws it finds prompt hurried updates that break things",
+            "Code it writes replaces old software before proper testing",
+            "Automated defences it runs wrongly block legitimate customer traffic",
+            "Its heavy computing demand starves other systems of capacity"
+          ],
+          "answer": 0,
+          "explanation": "AI uncovers old flaws quickly, and rushed fixes for them can themselves cause disruption.",
+          "concept": null,
+          "headline": "Four predictions for cybersecurity in 2027",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "2026-12-29-sc4c96bfb",
+          "story_id": "sc4c96bfb",
+          "topic": "macro_markets",
+          "question": "What chain connects the Iran war to the price of UK fixed-rate mortgages?",
+          "options": [
+            "Energy-driven inflation fears lift rate expectations and swaps",
+            "Heavier war borrowing drains the deposits that fund lenders",
+            "Weaker global demand lowers swaps but widens lender margins",
+            "Slower pay growth raises expected defaults and lending spreads"
+          ],
+          "answer": 0,
+          "explanation": "The energy shock raises inflation risk, which keeps rate rises possible and passes through swap rates to fixed mortgage costs.",
+          "concept": {
+            "id": "central_bank_policy",
+            "label": "Central bank policy"
+          },
+          "headline": "The interest rate and mortgage pain that awaits in 2027",
+          "url": "https://www.cityam.com/the-interest-rate-and-mortgage-pain-that-awaits-in-2027/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-29-sd4e735f6",
+          "story_id": "sd4e735f6",
+          "topic": "macro_markets",
+          "question": "How did the US Treasury Secretary respond to strain after the global bond sell-off?",
+          "options": [
+            "Bought short-term bills and issued more longer-dated bonds",
+            "Sold longer-dated bonds and issued fewer short-term bills",
+            "Delayed longer-dated bond auctions and drew down cash reserves",
+            "Bought longer-dated bonds and issued more short-term bills"
+          ],
+          "answer": 3,
+          "explanation": "Bessent bought back longer-dated debt and shifted issuance towards short-term bills.",
+          "concept": {
+            "id": "bond_prices_yields",
+            "label": "Bond prices versus yields"
+          },
+          "headline": "Will there be a sovereign debt crisis in 2027? We ask the experts",
+          "url": "https://www.cityam.com/will-there-be-a-sovereign-debt-crisis-in-2027-we-ask-the-experts/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-29-s22fcf601",
+          "story_id": "s22fcf601",
+          "topic": "geopolitics",
+          "question": "What might keep the missile incursion into Finland from spiralling further?",
+          "options": [
+            "Russia's president offering to pull forces from the border",
+            "Finland's president agreeing the missile posed no threat",
+            "NATO and EU partners choosing not to comment",
+            "Russia's president accepting that his side was responsible"
+          ],
+          "answer": 3,
+          "explanation": "Putin taking responsibility may help stop the incident from escalating.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Putin admits 'responsibility' for missile entering Finland",
+          "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
+          "source": "France 24"
+        },
+        {
+          "id": "2026-12-29-s9bc94634",
+          "story_id": "s9bc94634",
+          "topic": "geopolitics",
+          "question": "What is the immediate effect of Bennett's move on how Israel officially classifies Qatar?",
+          "options": [
+            "Nothing changes yet, since it is only a proposal",
+            "Qatar is formally an enemy from the filing date",
+            "Qatar is provisionally treated as hostile until a vote",
+            "Qatar gets a fixed period to answer the claims"
+          ],
+          "answer": 0,
+          "explanation": "Submitting a bill does not by itself alter Qatar's status.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
+          "url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": "2026-12-29-s429d0ab5",
+          "story_id": "s429d0ab5",
+          "topic": "top_headlines",
+          "question": "Why should early online clips about the strike on Cuba be treated with caution?",
+          "options": [
+            "Some were machine-made or wrongly tied to the event",
+            "Platforms had removed genuine ones, leaving mostly older material",
+            "Cuban authorities had edited many to play down damage",
+            "US officials had released staged scenes to justify action"
+          ],
+          "answer": 0,
+          "explanation": "AI-generated and misattributed videos circulated within hours of the strike.",
+          "concept": null,
+          "headline": "Misinformation quickly circulates online in hours after US attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-29-scd668a34",
+          "story_id": "scd668a34",
+          "topic": "top_headlines",
+          "question": "How do the estimated harms of scrapping the methane limits compare with the projected gains to industry?",
+          "options": [
+            "Less than half as large as the savings",
+            "About one and a half times the savings",
+            "More than three times as large as savings",
+            "Roughly equal in size to the industry savings"
+          ],
+          "answer": 2,
+          "explanation": "The estimated economic damages exceed three times the projected industry savings.",
+          "concept": null,
+          "headline": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-29-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "Which development would most likely hurt the proposed gilt flattener?",
+          "options": [
+            "Fiscal fears send long-end borrowing costs soaring",
+            "The Bank signals more rises than markets expect",
+            "Short-dated gilt yields climb while long ones fall",
+            "Long-dated gilt yields drop while short ones hold"
+          ],
+          "answer": 0,
+          "explanation": "A jump in long-dated yields would steepen the curve, which is the opposite of what the trade needs.",
+          "concept": {
+            "id": "curve_trades",
+            "label": "Curve steepeners and flatteners"
+          },
+          "headline": "A gilt curve flattener around further Bank Rate rises",
+          "url": "https://www.cityam.com/the-interest-rate-and-mortgage-pain-that-awaits-in-2027/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

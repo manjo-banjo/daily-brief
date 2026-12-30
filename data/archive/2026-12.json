@@ -7143,6 +7143,82 @@
           "source": "City AM"
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "stories": [
+        {
+          "id": "scc13f0d4",
+          "topic": "insurance",
+          "headline": "Property reinsurance rates fell by up to 25% across EMEA and APAC at Jan 1: Aon",
+          "url": "https://www.reinsurancene.ws/property-reinsurance-rates-fell-by-up-to-25-across-emea-and-apac-at-jan-1-aon/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s62feb0a7",
+          "topic": "insurance",
+          "headline": "GIC Re’s debut cat bond “serves as a lever towards capital optimisation”: CEO Joshi",
+          "url": "https://www.artemis.bm/news/gic-res-debut-cat-bond-serves-as-a-lever-towards-capital-optimisation-ceo-joshi/",
+          "source": "Artemis"
+        },
+        {
+          "id": "s7d42b851",
+          "topic": "ai_markets",
+          "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "s03d081c6",
+          "topic": "ai_markets",
+          "headline": "Here are the climate highs and lows of 2026",
+          "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "id": "sd92a660e",
+          "topic": "macro_markets",
+          "headline": "Stock Market Today: Nasdaq Futures Rise Ahead of Fed Minutes",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s7766972d",
+          "topic": "macro_markets",
+          "headline": "Majority of London businesses expect profits to rise next year",
+          "url": "https://www.cityam.com/majority-of-london-businesses-expect-profits-to-rise-next-year/",
+          "source": "City AM"
+        },
+        {
+          "id": "s5a62b4d2",
+          "topic": "geopolitics",
+          "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s6cd216bf",
+          "topic": "geopolitics",
+          "headline": "Tanker hit at Saudi Arabian port",
+          "url": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+          "source": "France 24"
+        },
+        {
+          "id": "s978b3950",
+          "topic": "top_headlines",
+          "headline": "Trump says US talking to Cuba 'on daily basis' after strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s7b358133",
+          "topic": "top_headlines",
+          "headline": "Resident investigated after eight killed in German building collapse",
+          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+          "source": "BBC top stories"
+        }
+      ],
+      "questions": []
     }
   ]
 }

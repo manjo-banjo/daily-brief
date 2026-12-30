@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T13:09:16+00:00",
+  "edition": "daily",
+  "status": "headlines_only",
+  "read_minutes": 1,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "scc13f0d4",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "Property reinsurance rates fell by up to 25% across EMEA and APAC at Jan 1: Aon",
+      "url": "https://www.reinsurancene.ws/property-reinsurance-rates-fell-by-up-to-25-across-emea-and-apac-at-jan-1-aon/",
+      "source": "Reinsurance News",
+      "published": "2026-12-30T10:00:48Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s62feb0a7",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "GIC Re’s debut cat bond “serves as a lever towards capital optimisation”: CEO Joshi",
+      "url": "https://www.artemis.bm/news/gic-res-debut-cat-bond-serves-as-a-lever-towards-capital-optimisation-ceo-joshi/",
+      "source": "Artemis",
+      "published": "2026-12-30T10:45:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s7d42b851",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "source": "CNBC technology",
+      "published": "2026-12-30T06:23:11Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s03d081c6",
+      "topic": "ai_markets",
+      "subtopic": "market_implications",
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-30T10:00:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sd92a660e",
+      "topic": "macro_markets",
+      "subtopic": "equities",
+      "title": "Stock Market Today: Nasdaq Futures Rise Ahead of Fed Minutes",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-30T10:08:56Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s7766972d",
+      "topic": "macro_markets",
+      "subtopic": "economy",
+      "title": "Majority of London businesses expect profits to rise next year",
+      "url": "https://www.cityam.com/majority-of-london-businesses-expect-profits-to-rise-next-year/",
+      "source": "City AM",
+      "published": "2026-12-30T02:00:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s5a62b4d2",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+      "source": "BBC top stories",
+      "published": "2026-12-30T11:29:11Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s6cd216bf",
+      "topic": "geopolitics",
+      "subtopic": "middle_east_energy",
+      "title": "Tanker hit at Saudi Arabian port",
+      "url": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+      "source": "France 24",
+      "published": "2026-12-30T09:34:05Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s978b3950",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+      "source": "BBC top stories",
+      "published": "2026-12-30T07:34:28Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s7b358133",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Resident investigated after eight killed in German building collapse",
+      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+      "source": "BBC top stories",
+      "published": "2026-12-30T11:30:30Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": null,
+  "quiz": [],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 12
+  },
+  "issues": [
+    "Insurance: call failed: claude CLI failed (exit 1): You've hit your 5-hour limit · resets 2:50pm (UTC) {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"772c5527-4d89-47ff-a0d8-204288970de6\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_sear",
+    "AI and markets: call failed: claude CLI failed (exit 1): You've hit your 5-hour limit · resets 2:50pm (UTC) {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"3acaa5a1-4461-4ca5-bf67-e0051d1c4faa\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_sear",
+    "Macro and markets: call failed: claude CLI failed (exit 1): You've hit your 5-hour limit · resets 2:50pm (UTC) {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"11c1d51a-e68a-453d-9cc4-fffa7448cff4\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_sear",
+    "Geopolitics: call failed: claude CLI failed (exit 1): You've hit your 5-hour limit · resets 2:50pm (UTC) {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"a41334d9-8d8b-4857-91a9-f21867e03f72\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_sear",
+    "Top headlines: call failed: claude CLI failed (exit 1): You've hit your 5-hour limit · resets 2:50pm (UTC) {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"73efab95-e638-4e32-9e8a-3679294caab5\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_sear"
+  ]
+}

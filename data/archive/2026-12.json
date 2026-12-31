@@ -7219,6 +7219,287 @@
         }
       ],
       "questions": []
+    },
+    {
+      "date": "2026-12-31",
+      "stories": [
+        {
+          "id": "sef5cb659",
+          "topic": "insurance",
+          "headline": "US casualty concerns drive global reinsurance market shift as alternative capital expands: Gallagher Re",
+          "url": "https://www.reinsurancene.ws/us-casualty-concerns-drive-global-reinsurance-market-shift-as-alternative-capital-expands-gallagher-re/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s0b8e2106",
+          "topic": "insurance",
+          "headline": "Property cat pricing falls up to 20%, retrocession declines 15% at Jan 2027 renewal: Howden",
+          "url": "https://www.artemis.bm/news/property-cat-pricing-falls-up-to-20-retrocession-declines-15-at-jan-2027-renewal-howden/",
+          "source": "Artemis"
+        },
+        {
+          "id": "s090dcfa0",
+          "topic": "ai_markets",
+          "headline": "Did the AI bubble burst in 2026? We ask the experts",
+          "url": "https://www.cityam.com/did-the-ai-bubble-burst-in-2026-we-ask-the-experts/",
+          "source": "City AM"
+        },
+        {
+          "id": "s9821530a",
+          "topic": "ai_markets",
+          "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "source": "The Verge AI"
+        },
+        {
+          "id": "s6997cc9d",
+          "topic": "macro_markets",
+          "headline": "Healey told tweak fiscal rules to ramp up borrowing for AI",
+          "url": "https://www.cityam.com/healey-told-tweak-fiscal-rules-to-ramp-up-borrowing-for-ai/",
+          "source": "City AM"
+        },
+        {
+          "id": "s18296891",
+          "topic": "macro_markets",
+          "headline": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "s1b5a88b3",
+          "topic": "geopolitics",
+          "headline": "Russia-Ukraine New Year's truce appears to hold",
+          "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
+          "source": "France 24"
+        },
+        {
+          "id": "sbc53b58d",
+          "topic": "geopolitics",
+          "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s1f39b1ee",
+          "topic": "top_headlines",
+          "headline": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "sb1a1d763",
+          "topic": "top_headlines",
+          "headline": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+          "source": "Guardian world"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2026-12-31-sef5cb659",
+          "story_id": "sef5cb659",
+          "topic": "insurance",
+          "question": "What links American casualty claims experience to pricing at Lloyd's?",
+          "options": [
+            "Higher US ceding commissions draw capacity home, lifting London rates",
+            "Reinsurers cover US losses by withdrawing London capacity, lifting rates",
+            "US losses spill into London, pushing excess rates up",
+            "Nervous reinsurers shift appetite abroad, pushing rates down"
+          ],
+          "answer": 3,
+          "explanation": "Concern about US claims sends reinsurers looking for business elsewhere, and the extra competition lowers prices.",
+          "concept": {
+            "id": "reinsurance_renewals",
+            "label": "Reinsurance and the 1/1 renewals"
+          },
+          "headline": "US casualty concerns drive global reinsurance market shift as alternative capital expands: Gallagher Re",
+          "url": "https://www.reinsurancene.ws/us-casualty-concerns-drive-global-reinsurance-market-shift-as-alternative-capital-expands-gallagher-re/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2026-12-31-s0b8e2106",
+          "story_id": "s0b8e2106",
+          "topic": "insurance",
+          "question": "What is mainly behind property reinsurance buyers getting a better deal at the January 2027 renewals?",
+          "options": [
+            "Plentiful money chasing risk after strong profits",
+            "Retreating catastrophe bond investors, leaving reinsurers to cut rates",
+            "Falling demand from buyers after several costly loss years",
+            "Tighter policy wording that sharply reduces reinsurers' expected losses"
+          ],
+          "answer": 0,
+          "explanation": "Abundant capital, good earnings and keen investors have increased competition to provide cover.",
+          "concept": {
+            "id": "reinsurance_renewals",
+            "label": "Reinsurance and the 1/1 renewals"
+          },
+          "headline": "Property cat pricing falls up to 20%, retrocession declines 15% at Jan 2027 renewal: Howden",
+          "url": "https://www.artemis.bm/news/property-cat-pricing-falls-up-to-20-retrocession-declines-15-at-jan-2027-renewal-howden/",
+          "source": "Artemis"
+        },
+        {
+          "id": "2026-12-31-s090dcfa0",
+          "story_id": "s090dcfa0",
+          "topic": "ai_markets",
+          "question": "Which developments coincided with the AI share sell-off getting worse in October?",
+          "options": [
+            "Rising central bank rates and an Nvidia leadership change",
+            "New US chip export curbs and an Oracle leadership change",
+            "A Republican midterm victory and a CoreWeave debt default",
+            "Falling central bank rates and an Nvidia earnings miss"
+          ],
+          "answer": 0,
+          "explanation": "The sell-off worsened as rate rises resumed and Nvidia removed its leader, alongside the Democrats' midterm win.",
+          "concept": {
+            "id": "ai_and_markets",
+            "label": "How AI moves markets"
+          },
+          "headline": "Did the AI bubble burst in 2026? We ask the experts",
+          "url": "https://www.cityam.com/did-the-ai-bubble-burst-in-2026-we-ask-the-experts/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-31-s9821530a",
+          "story_id": "s9821530a",
+          "topic": "ai_markets",
+          "question": "Why could neoclouds be especially exposed if Nvidia pulled back from them?",
+          "options": [
+            "It guarantees their bank loans and sets their rental prices",
+            "AI labs pay them only through contracts that it controls",
+            "One firm can be their funder, vendor and client",
+            "Their chips are leased from it and can be reclaimed"
+          ],
+          "answer": 2,
+          "explanation": "Because Nvidia invests in them, sells to them and can also buy from them, losing its support could hurt on several fronts.",
+          "concept": {
+            "id": "chip_supply_chain",
+            "label": "The chip and compute supply chain"
+          },
+          "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "source": "The Verge AI"
+        },
+        {
+          "id": "2026-12-31-s6997cc9d",
+          "story_id": "s6997cc9d",
+          "topic": "macro_markets",
+          "question": "Under the proposed infrastructure borrowing plan, how much of each £1 invested is growth expected to recoup?",
+          "options": [
+            "70p",
+            "55p",
+            "85p",
+            "95p"
+          ],
+          "answer": 0,
+          "explanation": "The think tank estimates growth would recover 70p per pound, with rail fares and land values covering the rest.",
+          "concept": {
+            "id": "bond_prices_yields",
+            "label": "Bond prices versus yields"
+          },
+          "headline": "Healey told tweak fiscal rules to ramp up borrowing for AI",
+          "url": "https://www.cityam.com/healey-told-tweak-fiscal-rules-to-ramp-up-borrowing-for-ai/",
+          "source": "City AM"
+        },
+        {
+          "id": "2026-12-31-s1b5a88b3",
+          "story_id": "s1b5a88b3",
+          "topic": "geopolitics",
+          "question": "Why would it be premature for investors to treat the New Year ceasefire as a turning point for European security?",
+          "options": [
+            "It expires after two days and followed fresh bloodshed",
+            "It has already broken down, with strikes from both sides",
+            "It covers only energy sites and leaves front lines active",
+            "It was arranged without Washington and lacks any outside backing"
+          ],
+          "answer": 0,
+          "explanation": "A 48-hour pause that came straight after deadly strikes says little about lasting peace.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Russia-Ukraine New Year's truce appears to hold",
+          "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
+          "source": "France 24"
+        },
+        {
+          "id": "2026-12-31-sbc53b58d",
+          "story_id": "sbc53b58d",
+          "topic": "geopolitics",
+          "question": "Through what route could the Iran standoff affect markets beyond crude itself?",
+          "options": [
+            "Costlier energy raising forecasts of future price rises",
+            "New sanctions on Iranian banks squeezing global dollar funding",
+            "Emergency central bank rate cuts to cushion energy users",
+            "Cheaper crude lowering forecasts of future price rises"
+          ],
+          "answer": 0,
+          "explanation": "A higher oil price can raise expected inflation and hit assets that are sensitive to energy costs.",
+          "concept": {
+            "id": "geopolitics_and_markets",
+            "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+          },
+          "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-31-s1f39b1ee",
+          "story_id": "s1f39b1ee",
+          "topic": "top_headlines",
+          "question": "Why might the human cost of the Kashmir avalanche still climb considerably?",
+          "options": [
+            "Those unaccounted for outnumber the known fatalities",
+            "Further slides have since struck several neighbouring villages",
+            "Hundreds of injured survivors remain without any medical care",
+            "Rescue teams have not yet managed to reach the valley"
+          ],
+          "answer": 0,
+          "explanation": "More than 60 people are missing against at least 28 confirmed dead.",
+          "concept": null,
+          "headline": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2026-12-31-sb1a1d763",
+          "story_id": "sb1a1d763",
+          "topic": "top_headlines",
+          "question": "What leaves the next step in the US-Cuba confrontation unclear?",
+          "options": [
+            "Rubio has suspended contacts while Trump rules out strikes",
+            "Cuba is requesting talks while Washington refuses any contact",
+            "Congress opposes further strikes while Trump insists on them",
+            "Trump threatens more strikes while praising ongoing talks"
+          ],
+          "answer": 3,
+          "explanation": "Washington is signalling both possible military action and progress in negotiations.",
+          "concept": null,
+          "headline": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2026-12-31-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "Which development would be most likely to work against the suggested gilt trade?",
+          "options": [
+            "Ministers holding firm on their budget limits",
+            "Investors demanding extra yield on long-dated debt",
+            "Demand for long-dated gilts weakening among buyers",
+            "Ministers adopting the think tank's borrowing plan"
+          ],
+          "answer": 0,
+          "explanation": "Sticking to the fiscal rules could narrow the gap between long and short yields, while the trade needs it to widen.",
+          "concept": {
+            "id": "curve_trades",
+            "label": "Curve steepeners and flatteners"
+          },
+          "headline": "Gilt curve steepener on a looser borrowing path",
+          "url": "https://www.cityam.com/healey-told-tweak-fiscal-rules-to-ramp-up-borrowing-for-ai/",
+          "source": "City AM"
+        }
+      ]
     }
   ]
 }

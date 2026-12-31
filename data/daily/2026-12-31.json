@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T13:28:41+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 6,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "sef5cb659",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "US casualty concerns drive global reinsurance market shift as alternative capital expands: Gallagher Re",
+      "url": "https://www.reinsurancene.ws/us-casualty-concerns-drive-global-reinsurance-market-shift-as-alternative-capital-expands-gallagher-re/",
+      "source": "Reinsurance News",
+      "published": "2026-12-31T13:00:27Z",
+      "headline_only": false,
+      "summary": "Gallagher Re says casualty reinsurance conditions are diverging at the 1 January 2027 renewals, with worsening US loss experience weighing on reinsurer appetite while better international results encourage competition. US General Liability and Financial Lines quota share ceding commissions were largely unchanged, while excess of loss placements saw both risk-adjusted reductions and increases. In Lloyd's and EMEA, excess of loss pricing fell by up to double digits, and overall casualty capacity and reinsurer appetite continued to increase.",
+      "why_it_matters": "Worries about US claims are pushing reinsurers to diversify geographically, intensifying price competition for international casualty business, including at Lloyd's.",
+      "access_note": null,
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "s0b8e2106",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "Property cat pricing falls up to 20%, retrocession declines 15% at Jan 2027 renewal: Howden",
+      "url": "https://www.artemis.bm/news/property-cat-pricing-falls-up-to-20-retrocession-declines-15-at-jan-2027-renewal-howden/",
+      "source": "Artemis",
+      "published": "2026-12-31T12:40:28Z",
+      "headline_only": false,
+      "summary": "Howden estimates that risk-adjusted property catastrophe reinsurance pricing fell by 15-20% across North America and Europe at the January 2027 renewals. Property retrocession pricing fell by approximately 15%, while year-on-year industry loss warranty rate reductions generally ranged from 5% to 25% amid competition from catastrophe bonds. The broker attributes the widespread reductions to record levels of capital, strong earnings and continued investor appetite, with buyers also securing broader coverage, additional limits and more flexible programme design.",
+      "why_it_matters": "Surplus capital is shifting bargaining power to reinsurance buyers, lowering prices and loosening terms as the market enters a more competitive phase.",
+      "access_note": null,
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "s090dcfa0",
+      "topic": "ai_markets",
+      "subtopic": "market_implications",
+      "title": "Did the AI bubble burst in 2026? We ask the experts",
+      "url": "https://www.cityam.com/did-the-ai-bubble-burst-in-2026-we-ask-the-experts/",
+      "source": "City AM",
+      "published": "2026-12-31T12:39:26Z",
+      "headline_only": false,
+      "summary": "Many AI-linked shares have fallen sharply in the second half of 2026, with some losing as much as half their value, raising the question of whether a bubble has burst or the market has corrected. The sell-off deepened in October as Western central banks began raising rates again, Democrats won the US midterms and Nvidia ousted its leader Jensen Huang. Oracle has shed over half its value since its June high, while CoreWeave, which rents computing infrastructure to AI labs, is down more than 60% since its April peak.",
+      "why_it_matters": "Higher rates, heavy borrowing and the prospect of tougher oversight are testing the valuations behind an AI boom that had lifted US stocks and supported UK and US economic growth.",
+      "access_note": null,
+      "concept": {
+        "id": "ai_and_markets",
+        "label": "How AI moves markets"
+      }
+    },
+    {
+      "id": "s9821530a",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "published": "2026-12-30T13:00:00Z",
+      "headline_only": false,
+      "summary": "Neoclouds, which buy Nvidia chips and rent out the computing power to AI companies, are expected to face a turbulent 2027. Nvidia has invested in firms including CoreWeave, Crusoe, Lambda, Nebius and Nscale, according to Pitchbook data. At the time of CoreWeave's IPO, Nvidia was both an investor and its fourth-biggest customer, and it stepped in to rescue the listing when it was in danger of failing.",
+      "why_it_matters": "Nvidia's overlapping roles as supplier, investor and customer mean neoclouds' finances may depend heavily on its continued support, a concentration risk for anyone exposed to the sector.",
+      "access_note": null,
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "s6997cc9d",
+      "topic": "macro_markets",
+      "subtopic": "rates",
+      "title": "Healey told tweak fiscal rules to ramp up borrowing for AI",
+      "url": "https://www.cityam.com/healey-told-tweak-fiscal-rules-to-ramp-up-borrowing-for-ai/",
+      "source": "City AM",
+      "published": "2026-12-31T02:02:00Z",
+      "headline_only": false,
+      "summary": "The Institute for Public Policy and Research (IPPR) has urged Chancellor John Healey to borrow an extra £15bn a year for infrastructure, including electricity grids, transport links and clean energy. The think tank estimates the plan would leave the UK economy 0.55 per cent larger after a decade, with growth recouping 70p of every £1 invested and rail fares and rising land values covering the rest. Healey has so far stuck to fiscal rules requiring tax receipts to cover day-to-day spending and debt to fall as a share of GDP by 2029/30.",
+      "why_it_matters": "Extra borrowing on this scale would mean more gilt issuance while UK borrowing costs have been at multi-year highs, although this is a think tank proposal, not government policy.",
+      "access_note": "UK retail investors can get exposure to government borrowing costs through gilts held directly, gilt funds and ETFs, gilt futures, spread bets and CFDs.",
+      "concept": {
+        "id": "bond_prices_yields",
+        "label": "Bond prices versus yields"
+      }
+    },
+    {
+      "id": "s18296891",
+      "topic": "macro_markets",
+      "subtopic": "commodities",
+      "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-31T10:06:36Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s1b5a88b3",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Russia-Ukraine New Year's truce appears to hold",
+      "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
+      "source": "France 24",
+      "published": "2026-12-31T11:51:23Z",
+      "headline_only": false,
+      "summary": "A US-brokered, 48-hour New Year ceasefire between Russia and Ukraine began late Wednesday and appears to be holding. It started at 2101 GMT and is due to last until the same time on January 1, according to the Russian and Ukrainian militaries. Before it began, Moscow and Kyiv accused each other of deadly strikes that killed more than 20 people.",
+      "why_it_matters": "The truce is time-limited and followed deadly exchanges, so on its own it is weak grounds for pricing in a lasting fall in European security risk.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "sbc53b58d",
+      "topic": "geopolitics",
+      "subtopic": "middle_east_energy",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+      "source": "BBC top stories",
+      "published": "2026-12-31T12:33:17Z",
+      "headline_only": false,
+      "summary": "Iran has warned it is \"locked and loaded\" as President Trump reportedly weighs major US strikes. The US president is reported to have discussed resuming major combat operations at a meeting on Wednesday. Oil prices jumped more than 6% on the reports.",
+      "why_it_matters": "Markets are already adding a sizeable risk premium to oil, which could feed into inflation expectations and energy-sensitive assets if the threat of conflict persists.",
+      "access_note": null,
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "s1f39b1ee",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+      "source": "BBC top stories",
+      "published": "2026-12-31T11:19:18Z",
+      "headline_only": false,
+      "summary": "A massive avalanche has struck a remote Kashmir valley, burying a village. At least 28 people have been killed. More than 60 are missing.",
+      "why_it_matters": "With more people missing than confirmed dead, the toll from the disaster could rise considerably.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sb1a1d763",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+      "source": "Guardian world",
+      "published": "2026-12-31T11:56:18Z",
+      "headline_only": false,
+      "summary": "Cuba's president, Miguel Díaz-Canel, has accused the US of seeking geopolitical domination and using “lies, slander and manipulation” to justify bombing a naval shipyard this week. President Trump has reserved the right to order fresh airstrikes, but has also hailed “extremely good talks” happening hourly between Secretary of State Marco Rubio and Cuban officials. The US embassy in Cuba has advised Americans to consider leaving, while Trump maintains that Cuba possesses a menacing arsenal.",
+      "why_it_matters": "Mixed signals from Washington leave both further military action and a negotiated way out open, while global protests underline the Trump administration's diplomatic isolation.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": {
+    "id": "idea",
+    "topic": "macro_markets",
+    "title": "Gilt curve steepener on a looser borrowing path",
+    "based_on": "s6997cc9d",
+    "url": "https://www.cityam.com/healey-told-tweak-fiscal-rules-to-ramp-up-borrowing-for-ai/",
+    "source": "City AM",
+    "what_the_trade_is": "This expresses the view that pressure for more infrastructure borrowing could make investors demand relatively more yield to lend to the government for longer periods. The IPPR proposal is the story behind it, but it has not been adopted.",
+    "how_it_is_expressed": "A curve steepener takes a long position in shorter-dated gilts and a short position in longer-dated gilts, sized so that a similar yield move in both roughly cancels out. The result depends mainly on the gap between the two yields rather than their overall level.",
+    "retail_access": "Both sides can be set up using spread bets or CFDs on government bond markets, where available, while gilts held directly or through ETFs do not easily provide the short side. These leveraged products can magnify losses, require margin and incur financing costs.",
+    "what_makes_it_work": "Longer-dated yields need to rise more, or fall less, than shorter-dated yields by enough to cover dealing and financing costs.",
+    "what_breaks_it": "The curve could flatten if the government keeps to its fiscal rules, markets expect higher Bank of England rates or demand for long-dated gilts strengthens.",
+    "concept": {
+      "id": "curve_trades",
+      "label": "Curve steepeners and flatteners"
+    },
+    "disclaimer": "An explanation of a trade in the news, not a recommendation."
+  },
+  "quiz": [
+    {
+      "id": "2026-12-31-sef5cb659",
+      "story_id": "sef5cb659",
+      "topic": "insurance",
+      "question": "What links American casualty claims experience to pricing at Lloyd's?",
+      "options": [
+        "Higher US ceding commissions draw capacity home, lifting London rates",
+        "Reinsurers cover US losses by withdrawing London capacity, lifting rates",
+        "US losses spill into London, pushing excess rates up",
+        "Nervous reinsurers shift appetite abroad, pushing rates down"
+      ],
+      "answer": 3,
+      "explanation": "Concern about US claims sends reinsurers looking for business elsewhere, and the extra competition lowers prices.",
+      "evidence": "Worries about US claims are pushing reinsurers to diversify geographically, intensifying price competition for international casualty business, including at Lloyd's.",
+      "tests": "why",
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "2026-12-31-s0b8e2106",
+      "story_id": "s0b8e2106",
+      "topic": "insurance",
+      "question": "What is mainly behind property reinsurance buyers getting a better deal at the January 2027 renewals?",
+      "options": [
+        "Plentiful money chasing risk after strong profits",
+        "Retreating catastrophe bond investors, leaving reinsurers to cut rates",
+        "Falling demand from buyers after several costly loss years",
+        "Tighter policy wording that sharply reduces reinsurers' expected losses"
+      ],
+      "answer": 0,
+      "explanation": "Abundant capital, good earnings and keen investors have increased competition to provide cover.",
+      "evidence": "The broker attributes the widespread reductions to record levels of capital, strong earnings and continued investor appetite",
+      "tests": "why",
+      "concept": {
+        "id": "reinsurance_renewals",
+        "label": "Reinsurance and the 1/1 renewals"
+      }
+    },
+    {
+      "id": "2026-12-31-s090dcfa0",
+      "story_id": "s090dcfa0",
+      "topic": "ai_markets",
+      "question": "Which developments coincided with the AI share sell-off getting worse in October?",
+      "options": [
+        "Rising central bank rates and an Nvidia leadership change",
+        "New US chip export curbs and an Oracle leadership change",
+        "A Republican midterm victory and a CoreWeave debt default",
+        "Falling central bank rates and an Nvidia earnings miss"
+      ],
+      "answer": 0,
+      "explanation": "The sell-off worsened as rate rises resumed and Nvidia removed its leader, alongside the Democrats' midterm win.",
+      "evidence": "The sell-off deepened in October as Western central banks began raising rates again, Democrats won the US midterms and Nvidia ousted its leader Jensen Huang.",
+      "tests": "why",
+      "concept": {
+        "id": "ai_and_markets",
+        "label": "How AI moves markets"
+      }
+    },
+    {
+      "id": "2026-12-31-s9821530a",
+      "story_id": "s9821530a",
+      "topic": "ai_markets",
+      "question": "Why could neoclouds be especially exposed if Nvidia pulled back from them?",
+      "options": [
+        "It guarantees their bank loans and sets their rental prices",
+        "AI labs pay them only through contracts that it controls",
+        "One firm can be their funder, vendor and client",
+        "Their chips are leased from it and can be reclaimed"
+      ],
+      "answer": 2,
+      "explanation": "Because Nvidia invests in them, sells to them and can also buy from them, losing its support could hurt on several fronts.",
+      "evidence": "Nvidia's overlapping roles as supplier, investor and customer mean neoclouds' finances may depend heavily on its continued support",
+      "tests": "why",
+      "concept": {
+        "id": "chip_supply_chain",
+        "label": "The chip and compute supply chain"
+      }
+    },
+    {
+      "id": "2026-12-31-s6997cc9d",
+      "story_id": "s6997cc9d",
+      "topic": "macro_markets",
+      "question": "Under the proposed infrastructure borrowing plan, how much of each £1 invested is growth expected to recoup?",
+      "options": [
+        "70p",
+        "55p",
+        "85p",
+        "95p"
+      ],
+      "answer": 0,
+      "explanation": "The think tank estimates growth would recover 70p per pound, with rail fares and land values covering the rest.",
+      "evidence": "with growth recouping 70p of every £1 invested",
+      "tests": "fact",
+      "concept": {
+        "id": "bond_prices_yields",
+        "label": "Bond prices versus yields"
+      }
+    },
+    {
+      "id": "2026-12-31-s1b5a88b3",
+      "story_id": "s1b5a88b3",
+      "topic": "geopolitics",
+      "question": "Why would it be premature for investors to treat the New Year ceasefire as a turning point for European security?",
+      "options": [
+        "It expires after two days and followed fresh bloodshed",
+        "It has already broken down, with strikes from both sides",
+        "It covers only energy sites and leaves front lines active",
+        "It was arranged without Washington and lacks any outside backing"
+      ],
+      "answer": 0,
+      "explanation": "A 48-hour pause that came straight after deadly strikes says little about lasting peace.",
+      "evidence": "The truce is time-limited and followed deadly exchanges",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2026-12-31-sbc53b58d",
+      "story_id": "sbc53b58d",
+      "topic": "geopolitics",
+      "question": "Through what route could the Iran standoff affect markets beyond crude itself?",
+      "options": [
+        "Costlier energy raising forecasts of future price rises",
+        "New sanctions on Iranian banks squeezing global dollar funding",
+        "Emergency central bank rate cuts to cushion energy users",
+        "Cheaper crude lowering forecasts of future price rises"
+      ],
+      "answer": 0,
+      "explanation": "A higher oil price can raise expected inflation and hit assets that are sensitive to energy costs.",
+      "evidence": "Markets are already adding a sizeable risk premium to oil, which could feed into inflation expectations and energy-sensitive assets",
+      "tests": "why",
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "2026-12-31-s1f39b1ee",
+      "story_id": "s1f39b1ee",
+      "topic": "top_headlines",
+      "question": "Why might the human cost of the Kashmir avalanche still climb considerably?",
+      "options": [
+        "Those unaccounted for outnumber the known fatalities",
+        "Further slides have since struck several neighbouring villages",
+        "Hundreds of injured survivors remain without any medical care",
+        "Rescue teams have not yet managed to reach the valley"
+      ],
+      "answer": 0,
+      "explanation": "More than 60 people are missing against at least 28 confirmed dead.",
+      "evidence": "With more people missing than confirmed dead, the toll from the disaster could rise considerably.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-31-sb1a1d763",
+      "story_id": "sb1a1d763",
+      "topic": "top_headlines",
+      "question": "What leaves the next step in the US-Cuba confrontation unclear?",
+      "options": [
+        "Rubio has suspended contacts while Trump rules out strikes",
+        "Cuba is requesting talks while Washington refuses any contact",
+        "Congress opposes further strikes while Trump insists on them",
+        "Trump threatens more strikes while praising ongoing talks"
+      ],
+      "answer": 3,
+      "explanation": "Washington is signalling both possible military action and progress in negotiations.",
+      "evidence": "President Trump has reserved the right to order fresh airstrikes, but has also hailed “extremely good talks”",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2026-12-31-idea",
+      "story_id": "idea",
+      "topic": "macro_markets",
+      "question": "Which development would be most likely to work against the suggested gilt trade?",
+      "options": [
+        "Ministers holding firm on their budget limits",
+        "Investors demanding extra yield on long-dated debt",
+        "Demand for long-dated gilts weakening among buyers",
+        "Ministers adopting the think tank's borrowing plan"
+      ],
+      "answer": 0,
+      "explanation": "Sticking to the fiscal rules could narrow the gap between long and short yields, while the trade needs it to widen.",
+      "evidence": "The curve could flatten if the government keeps to its fiscal rules",
+      "tests": "why",
+      "concept": {
+        "id": "curve_trades",
+        "label": "Curve steepeners and flatteners"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 6
+  },
+  "issues": []
+}

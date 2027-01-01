@@ -1,0 +1,277 @@
+{
+  "month": "2027-01",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "stories": [
+        {
+          "id": "s7f0a019c",
+          "topic": "insurance",
+          "headline": "AM Best places Lion Re’s credit ratings under review with developing implications",
+          "url": "https://www.reinsurancene.ws/am-best-places-lion-res-credit-ratings-under-review-with-developing-implications/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s64db2ca6",
+          "topic": "insurance",
+          "headline": "Facultative renewal outcomes diverge across US and international markets: Marsh Re",
+          "url": "https://www.reinsurancene.ws/facultative-renewal-outcomes-diverge-across-us-and-international-markets-marsh-re/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "s5fc7b2c0",
+          "topic": "ai_markets",
+          "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "sf81a7878",
+          "topic": "ai_markets",
+          "headline": "Hotel Chocolat and Richer Sounds founders named in New Year Honours list",
+          "url": "https://www.cityam.com/hotel-chocolat-and-richer-sounds-founders-named-in-new-year-honours-list/",
+          "source": "City AM"
+        },
+        {
+          "id": "s74e0e887",
+          "topic": "macro_markets",
+          "headline": "FTSE 100 ends the year on a high as London outpaces Wall Street",
+          "url": "https://www.cityam.com/ftse-100-ends-the-year-on-a-high-as-london-outpaces-wall-street/",
+          "source": "City AM"
+        },
+        {
+          "id": "s4825e10c",
+          "topic": "macro_markets",
+          "headline": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+          "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+          "source": "WSJ markets"
+        },
+        {
+          "id": "sf2453b39",
+          "topic": "geopolitics",
+          "headline": "Russia violated New Year ceasefire killing six people, says Ukraine",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+          "source": "Guardian world"
+        },
+        {
+          "id": "sf6bf4ce1",
+          "topic": "geopolitics",
+          "headline": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "seb711d65",
+          "topic": "top_headlines",
+          "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "s03262f1e",
+          "topic": "top_headlines",
+          "headline": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+          "source": "Guardian world"
+        }
+      ],
+      "questions": [
+        {
+          "id": "2027-01-01-s7f0a019c",
+          "story_id": "s7f0a019c",
+          "topic": "insurance",
+          "question": "What led AM Best to put Lion Re's ratings under review?",
+          "options": [
+            "A fall in the reinsurer's recent underwriting results",
+            "Chubb's deal to buy its parent group",
+            "Grupo ASSA's plan to inject fresh capital",
+            "Regulators' refusal to approve a planned merger"
+          ],
+          "answer": 1,
+          "explanation": "The review follows Chubb's agreement to buy the insurance group that Lion Re belongs to.",
+          "concept": null,
+          "headline": "AM Best places Lion Re’s credit ratings under review with developing implications",
+          "url": "https://www.reinsurancene.ws/am-best-places-lion-res-credit-ratings-under-review-with-developing-implications/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2027-01-01-s64db2ca6",
+          "story_id": "s64db2ca6",
+          "topic": "insurance",
+          "question": "Which combination of facultative trends matters for London Market exposure?",
+          "options": [
+            "Property prices falling, Lloyd's cyber share shrinking",
+            "Property prices firming, Lloyd's cyber share growing",
+            "Property prices falling, Lloyd's cyber share growing",
+            "Property prices firming, Lloyd's cyber share shrinking"
+          ],
+          "answer": 2,
+          "explanation": "Property rates are softening, led by London, while Lloyd's now writes far more of the financial lines and cyber book.",
+          "concept": {
+            "id": "underwriting_cycle",
+            "label": "The underwriting cycle"
+          },
+          "headline": "Facultative renewal outcomes diverge across US and international markets: Marsh Re",
+          "url": "https://www.reinsurancene.ws/facultative-renewal-outcomes-diverge-across-us-and-international-markets-marsh-re/",
+          "source": "Reinsurance News"
+        },
+        {
+          "id": "2027-01-01-s5fc7b2c0",
+          "story_id": "s5fc7b2c0",
+          "topic": "ai_markets",
+          "question": "What changes for major AI labs under New York's RAISE Act?",
+          "options": [
+            "Mandatory state approval before releasing new models",
+            "Tighter duties when reporting safety incidents",
+            "New levies on revenue earned from state residents",
+            "Yearly independent audits of their training data"
+          ],
+          "answer": 1,
+          "explanation": "The law makes the rules on reporting safety incidents stricter for six major labs.",
+          "concept": null,
+          "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "source": "CNBC technology"
+        },
+        {
+          "id": "2027-01-01-sf81a7878",
+          "story_id": "sf81a7878",
+          "topic": "ai_markets",
+          "question": "What does the funding of David Silver's new venture suggest about investors?",
+          "options": [
+            "They prefer established labs over newly formed spinouts",
+            "They readily back startups led by lab veterans",
+            "They now demand revenue before backing AI startups",
+            "They are marking down valuations for young AI firms"
+          ],
+          "answer": 1,
+          "explanation": "A quick $5bn valuation points to strong demand for ventures run by well-known former lab staff.",
+          "concept": null,
+          "headline": "Hotel Chocolat and Richer Sounds founders named in New Year Honours list",
+          "url": "https://www.cityam.com/hotel-chocolat-and-richer-sounds-founders-named-in-new-year-honours-list/",
+          "source": "City AM"
+        },
+        {
+          "id": "2027-01-01-s74e0e887",
+          "story_id": "s74e0e887",
+          "topic": "macro_markets",
+          "question": "What feature of London's main index helped it beat major US indices in 2026?",
+          "options": [
+            "It drew support from a sharply weaker pound",
+            "It benefited from a rapid series of rate cuts",
+            "It leans heavily on fast-growing computer chip makers",
+            "It carries relatively little weight in big technology"
+          ],
+          "answer": 3,
+          "explanation": "With few technology giants, the London index offered shelter when tech shares were turbulent.",
+          "concept": {
+            "id": "relative_value",
+            "label": "Relative-value spreads"
+          },
+          "headline": "FTSE 100 ends the year on a high as London outpaces Wall Street",
+          "url": "https://www.cityam.com/ftse-100-ends-the-year-on-a-high-as-london-outpaces-wall-street/",
+          "source": "City AM"
+        },
+        {
+          "id": "2027-01-01-sf2453b39",
+          "story_id": "sf2453b39",
+          "topic": "geopolitics",
+          "question": "What follows for investors from Ukraine's account of the New Year truce?",
+          "options": [
+            "A lasting peace settlement now looks much closer",
+            "It is too early to count on calmer conditions",
+            "Any further short truces are now firmly ruled out",
+            "European security risk has already largely faded away"
+          ],
+          "answer": 1,
+          "explanation": "The reported breaches are a reason not to assume that European security risk will ease soon.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Russia violated New Year ceasefire killing six people, says Ukraine",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2027-01-01-sf6bf4ce1",
+          "story_id": "sf6bf4ce1",
+          "topic": "geopolitics",
+          "question": "Which pairing explains why the Gaza conflict remains a live risk for investors?",
+          "options": [
+            "Occasional strikes and a goal of sharing power",
+            "Regular strikes and a goal of removing Hamas",
+            "Regular strikes and a goal of sharing power",
+            "Occasional strikes and a goal of removing Hamas"
+          ],
+          "answer": 1,
+          "explanation": "Attacks are happening almost every day and the prime minister has vowed to end Hamas's rule.",
+          "concept": {
+            "id": "flashpoints",
+            "label": "Key flashpoints"
+          },
+          "headline": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2027-01-01-seb711d65",
+          "story_id": "seb711d65",
+          "topic": "top_headlines",
+          "question": "How widely could the damage from the new US levies on Canada spread?",
+          "options": [
+            "To carmaking across the continent, beyond Canada alone",
+            "Mainly to Chinese firms exporting by way of Canada",
+            "Chiefly to European brands that sell into America",
+            "Only to Canadian plants that ship into America"
+          ],
+          "answer": 0,
+          "explanation": "The disruption could hit the car industry throughout North America, not just in Canada.",
+          "concept": null,
+          "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "source": "BBC top stories"
+        },
+        {
+          "id": "2027-01-01-s03262f1e",
+          "story_id": "s03262f1e",
+          "topic": "top_headlines",
+          "question": "What policy question have the Altona Beach deaths raised?",
+          "options": [
+            "Whether teenagers should be kept out of deep water",
+            "Whether penalties for drink-driving should be much higher",
+            "Whether busy beaches need more lifeguards on duty",
+            "Whether personal water craft need tighter rules"
+          ],
+          "answer": 3,
+          "explanation": "The deaths led to a call for stronger regulation of water craft such as jetskis.",
+          "concept": null,
+          "headline": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+          "source": "Guardian world"
+        },
+        {
+          "id": "2027-01-01-idea",
+          "story_id": "idea",
+          "topic": "macro_markets",
+          "question": "The FTSE 100 goes up, yet the suggested pair trade still loses money. What could explain this?",
+          "options": [
+            "Both indices fall, with the Nasdaq falling much further",
+            "Both indices stay flat while dealing costs steadily shrink",
+            "Miners and banks lift London far above the Nasdaq",
+            "US tech shares rally well ahead of London"
+          ],
+          "answer": 3,
+          "explanation": "The trade is short the Nasdaq 100, so it loses if that index rises far more than the FTSE 100.",
+          "concept": {
+            "id": "relative_value",
+            "label": "Relative-value spreads"
+          },
+          "headline": "Relative value: FTSE 100 against Nasdaq 100",
+          "url": "https://www.cityam.com/ftse-100-ends-the-year-on-a-high-as-london-outpaces-wall-street/",
+          "source": "City AM"
+        }
+      ]
+    }
+  ]
+}

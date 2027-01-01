@@ -1,0 +1,394 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T13:57:03+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 6,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "s7f0a019c",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "AM Best places Lion Re’s credit ratings under review with developing implications",
+      "url": "https://www.reinsurancene.ws/am-best-places-lion-res-credit-ratings-under-review-with-developing-implications/",
+      "source": "Reinsurance News",
+      "published": "2026-12-31T15:00:40Z",
+      "headline_only": false,
+      "summary": "AM Best has placed Lion Reinsurance Company's A (Excellent) financial strength rating and \"a\" long-term issuer credit rating under review with developing implications. The move follows Chubb's 22 December 2026 agreement to buy ASSA Compañía Tenedora, the Bermuda-based reinsurer's insurance group, from Grupo ASSA for approximately $1.2 billion in cash. The deal is expected to close in 2027, subject to regulatory approvals and customary conditions, and the ratings will stay under review while AM Best assesses its impact.",
+      "why_it_matters": "Most Chubb subsidiaries are rated A++, above Lion Re's A, but AM Best is still uncertain how the change of ownership will affect the reinsurer.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s64db2ca6",
+      "topic": "insurance",
+      "subtopic": "specialty",
+      "title": "Facultative renewal outcomes diverge across US and international markets: Marsh Re",
+      "url": "https://www.reinsurancene.ws/facultative-renewal-outcomes-diverge-across-us-and-international-markets-marsh-re/",
+      "source": "Reinsurance News",
+      "published": "2026-12-31T17:00:03Z",
+      "headline_only": false,
+      "summary": "Marsh Re's January 2027 renewal report says facultative reinsurance conditions are diverging, with further property rate cuts expected in US and international markets while US casualty remains comparatively firm. US property facultative rates are expected to fall by 10% to 20% in 2027, after London pricing fell in the region of 20% to 30% for 2026. Facultative purchasing across financial lines and cyber has risen by 35%, and Lloyd's participation in that book has grown from around 30% in 2024 to approximately 85%–90% heading into 2027.",
+      "why_it_matters": "London is leading the property softening while Lloyd's takes a much larger share of financial lines and cyber facultative, making both trends directly relevant to London Market exposure.",
+      "access_note": null,
+      "concept": {
+        "id": "underwriting_cycle",
+        "label": "The underwriting cycle"
+      }
+    },
+    {
+      "id": "s5fc7b2c0",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC technology",
+      "published": "2027-01-01T11:00:01Z",
+      "headline_only": false,
+      "summary": "New York's RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter requirements for reporting safety incidents. OpenAI, Anthropic, Google and Meta are among the AI companies that will be regulated under the law.",
+      "why_it_matters": "State-level rules now add a compliance obligation for leading AI developers, making New York one to watch when assessing regulatory risk around them.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sf81a7878",
+      "topic": "ai_markets",
+      "subtopic": "market_implications",
+      "title": "Hotel Chocolat and Richer Sounds founders named in New Year Honours list",
+      "url": "https://www.cityam.com/hotel-chocolat-and-richer-sounds-founders-named-in-new-year-honours-list/",
+      "source": "City AM",
+      "published": "2026-12-31T12:18:52Z",
+      "headline_only": false,
+      "summary": "The 2027 New Year Honours list includes the founders of Hotel Chocolat and Richer Sounds, as well as David Silver, a former Google Deepmind executive. Silver left to launch a spinout, Ineffable Intelligence, which quickly secured a $5bn valuation in a funding round. Julian Richer received a knighthood, while Hotel Chocolat's Peter Harris and Angus Thirlwell were each awarded CBEs.",
+      "why_it_matters": "The AI angle is capital: a $5bn valuation secured quickly by a new spinout points to strong investor appetite for ventures led by prominent lab alumni.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s74e0e887",
+      "topic": "macro_markets",
+      "subtopic": "equities",
+      "title": "FTSE 100 ends the year on a high as London outpaces Wall Street",
+      "url": "https://www.cityam.com/ftse-100-ends-the-year-on-a-high-as-london-outpaces-wall-street/",
+      "source": "City AM",
+      "published": "2026-12-31T16:02:42Z",
+      "headline_only": false,
+      "summary": "The FTSE 100 closed at 10,954.1 points on Thursday, the last trading day of 2026, up 0.05 per cent on the day and 10.3 per cent higher than the prior year. It was the index's ninth consecutive daily climb, leaving it just short of its record closing high of 10,978.2 set on 9 December. Its yearly gain beat the 7.6 per cent for the Nasdaq 100 and 5.8 per cent for the S&P 500, with Thursday's risers led by miners including Antofagasta, up 6.2 per cent.",
+      "why_it_matters": "London's limited exposure to technology giants, and its mix of banks, energy, miners and consumer stocks, helped it offer shelter from turbulence in the tech market.",
+      "access_note": "UK retail investors can get exposure to equity indices and their constituents through index tracker funds, exchange-traded funds, individual shares, futures, options, spread bets and CFDs.",
+      "concept": {
+        "id": "relative_value",
+        "label": "Relative-value spreads"
+      }
+    },
+    {
+      "id": "s4825e10c",
+      "topic": "macro_markets",
+      "subtopic": "rates",
+      "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+      "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+      "source": "WSJ markets",
+      "published": "2026-12-31T20:09:00Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sf2453b39",
+      "topic": "geopolitics",
+      "subtopic": "russia_ukraine_europe",
+      "title": "Russia violated New Year ceasefire killing six people, says Ukraine",
+      "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+      "source": "Guardian world",
+      "published": "2027-01-01T13:26:36Z",
+      "headline_only": false,
+      "summary": "Ukraine says Russia violated a New Year ceasefire and killed six people. The army reported local attacks across the frontline, while Volodymyr Zelenskyy praised Ukrainian resolve despite what he called “betrayal” by “some people”. The truce is due to end at 9.01pm GMT on Friday, and a third ceasefire is due from 6-8 January to coincide with Russian Orthodox Christmas celebrations.",
+      "why_it_matters": "Reported breaches of a short truce are a reason for caution about pricing in any near-term easing of European security risk.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "sf6bf4ce1",
+      "topic": "geopolitics",
+      "subtopic": "middle_east_energy",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+      "source": "BBC top stories",
+      "published": "2027-01-01T11:03:29Z",
+      "headline_only": false,
+      "summary": "Rescuers say Israeli strikes have killed 13 Palestinians in Gaza. There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office. He took office vowing to end Hamas rule.",
+      "why_it_matters": "Near daily attacks and a pledge to end Hamas rule suggest Middle East risk remains live for investors watching the region and energy markets.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "seb711d65",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+      "source": "BBC top stories",
+      "published": "2027-01-01T04:10:27Z",
+      "headline_only": false,
+      "summary": "Trump has raised US tariffs on Canada's car industry, escalating the trade war. The levies could disrupt the automotive sector across North America. That sector is the second-largest in the world, behind China.",
+      "why_it_matters": "The escalation creates a risk for businesses and investors exposed to North American carmaking.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s03262f1e",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+      "source": "Guardian world",
+      "published": "2027-01-01T05:27:42Z",
+      "headline_only": false,
+      "summary": "The mother of a 16-year-old girl killed by a jetski at a Melbourne beach has called for tougher rules on the craft, while saying she forgives the men arrested. Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after the collision at Altona Beach in Victoria on Monday. Two other people were injured.",
+      "why_it_matters": "The deaths have prompted a call for greater regulation of water craft, putting jetski safety rules under scrutiny.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": {
+    "id": "idea",
+    "topic": "macro_markets",
+    "title": "Relative value: FTSE 100 against Nasdaq 100",
+    "based_on": "s74e0e887",
+    "url": "https://www.cityam.com/ftse-100-ends-the-year-on-a-high-as-london-outpaces-wall-street/",
+    "source": "City AM",
+    "what_the_trade_is": "This expresses a view that London's mix of banks, energy, miners and consumer stocks will do better than the tech-heavy Nasdaq 100. The story behind it is the FTSE 100's 10.3 per cent yearly gain against 7.6 per cent for the Nasdaq 100, as investors sought shelter from tech turbulence.",
+    "how_it_is_expressed": "It is a relative-value spread: a long position in the FTSE 100 paired with a short position of similar size in the Nasdaq 100. The result depends mainly on the gap between the two indices rather than on whether markets rise or fall overall.",
+    "retail_access": "Both legs can be built with spread bets or CFDs, which use leverage, so losses are magnified and a margin call can arise on a losing leg even if the other is gaining. Spread bet profits are generally free of UK capital gains tax, while CFD profits are generally taxable, and a US index position may also carry currency exposure depending on how it is priced.",
+    "what_makes_it_work": "The FTSE 100 has to rise more, or fall less, than the Nasdaq 100 by enough to cover dealing and financing costs, after any currency effect.",
+    "what_breaks_it": "A strong rebound in technology shares could send the Nasdaq 100 well ahead of the FTSE 100, causing a loss on the spread even if London rises.",
+    "concept": {
+      "id": "relative_value",
+      "label": "Relative-value spreads"
+    },
+    "disclaimer": "An explanation of a trade in the news, not a recommendation."
+  },
+  "quiz": [
+    {
+      "id": "2027-01-01-s7f0a019c",
+      "story_id": "s7f0a019c",
+      "topic": "insurance",
+      "question": "What led AM Best to put Lion Re's ratings under review?",
+      "options": [
+        "A fall in the reinsurer's recent underwriting results",
+        "Chubb's deal to buy its parent group",
+        "Grupo ASSA's plan to inject fresh capital",
+        "Regulators' refusal to approve a planned merger"
+      ],
+      "answer": 1,
+      "explanation": "The review follows Chubb's agreement to buy the insurance group that Lion Re belongs to.",
+      "evidence": "The move follows Chubb's 22 December 2026 agreement to buy ASSA Compañía Tenedora, the Bermuda-based reinsurer's insurance group",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2027-01-01-s64db2ca6",
+      "story_id": "s64db2ca6",
+      "topic": "insurance",
+      "question": "Which combination of facultative trends matters for London Market exposure?",
+      "options": [
+        "Property prices falling, Lloyd's cyber share shrinking",
+        "Property prices firming, Lloyd's cyber share growing",
+        "Property prices falling, Lloyd's cyber share growing",
+        "Property prices firming, Lloyd's cyber share shrinking"
+      ],
+      "answer": 2,
+      "explanation": "Property rates are softening, led by London, while Lloyd's now writes far more of the financial lines and cyber book.",
+      "evidence": "London is leading the property softening while Lloyd's takes a much larger share of financial lines and cyber facultative",
+      "tests": "why",
+      "concept": {
+        "id": "underwriting_cycle",
+        "label": "The underwriting cycle"
+      }
+    },
+    {
+      "id": "2027-01-01-s5fc7b2c0",
+      "story_id": "s5fc7b2c0",
+      "topic": "ai_markets",
+      "question": "What changes for major AI labs under New York's RAISE Act?",
+      "options": [
+        "Mandatory state approval before releasing new models",
+        "Tighter duties when reporting safety incidents",
+        "New levies on revenue earned from state residents",
+        "Yearly independent audits of their training data"
+      ],
+      "answer": 1,
+      "explanation": "The law makes the rules on reporting safety incidents stricter for six major labs.",
+      "evidence": "Six major AI labs will have stricter requirements for reporting safety incidents.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2027-01-01-sf81a7878",
+      "story_id": "sf81a7878",
+      "topic": "ai_markets",
+      "question": "What does the funding of David Silver's new venture suggest about investors?",
+      "options": [
+        "They prefer established labs over newly formed spinouts",
+        "They readily back startups led by lab veterans",
+        "They now demand revenue before backing AI startups",
+        "They are marking down valuations for young AI firms"
+      ],
+      "answer": 1,
+      "explanation": "A quick $5bn valuation points to strong demand for ventures run by well-known former lab staff.",
+      "evidence": "a $5bn valuation secured quickly by a new spinout points to strong investor appetite for ventures led by prominent lab alumni",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2027-01-01-s74e0e887",
+      "story_id": "s74e0e887",
+      "topic": "macro_markets",
+      "question": "What feature of London's main index helped it beat major US indices in 2026?",
+      "options": [
+        "It drew support from a sharply weaker pound",
+        "It benefited from a rapid series of rate cuts",
+        "It leans heavily on fast-growing computer chip makers",
+        "It carries relatively little weight in big technology"
+      ],
+      "answer": 3,
+      "explanation": "With few technology giants, the London index offered shelter when tech shares were turbulent.",
+      "evidence": "London's limited exposure to technology giants, and its mix of banks, energy, miners and consumer stocks, helped it offer shelter from turbulence in the tech market.",
+      "tests": "why",
+      "concept": {
+        "id": "relative_value",
+        "label": "Relative-value spreads"
+      }
+    },
+    {
+      "id": "2027-01-01-sf2453b39",
+      "story_id": "sf2453b39",
+      "topic": "geopolitics",
+      "question": "What follows for investors from Ukraine's account of the New Year truce?",
+      "options": [
+        "A lasting peace settlement now looks much closer",
+        "It is too early to count on calmer conditions",
+        "Any further short truces are now firmly ruled out",
+        "European security risk has already largely faded away"
+      ],
+      "answer": 1,
+      "explanation": "The reported breaches are a reason not to assume that European security risk will ease soon.",
+      "evidence": "Reported breaches of a short truce are a reason for caution about pricing in any near-term easing of European security risk.",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2027-01-01-sf6bf4ce1",
+      "story_id": "sf6bf4ce1",
+      "topic": "geopolitics",
+      "question": "Which pairing explains why the Gaza conflict remains a live risk for investors?",
+      "options": [
+        "Occasional strikes and a goal of sharing power",
+        "Regular strikes and a goal of removing Hamas",
+        "Regular strikes and a goal of sharing power",
+        "Occasional strikes and a goal of removing Hamas"
+      ],
+      "answer": 1,
+      "explanation": "Attacks are happening almost every day and the prime minister has vowed to end Hamas's rule.",
+      "evidence": "Near daily attacks and a pledge to end Hamas rule suggest Middle East risk remains live",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2027-01-01-seb711d65",
+      "story_id": "seb711d65",
+      "topic": "top_headlines",
+      "question": "How widely could the damage from the new US levies on Canada spread?",
+      "options": [
+        "To carmaking across the continent, beyond Canada alone",
+        "Mainly to Chinese firms exporting by way of Canada",
+        "Chiefly to European brands that sell into America",
+        "Only to Canadian plants that ship into America"
+      ],
+      "answer": 0,
+      "explanation": "The disruption could hit the car industry throughout North America, not just in Canada.",
+      "evidence": "The levies could disrupt the automotive sector across North America.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2027-01-01-s03262f1e",
+      "story_id": "s03262f1e",
+      "topic": "top_headlines",
+      "question": "What policy question have the Altona Beach deaths raised?",
+      "options": [
+        "Whether teenagers should be kept out of deep water",
+        "Whether penalties for drink-driving should be much higher",
+        "Whether busy beaches need more lifeguards on duty",
+        "Whether personal water craft need tighter rules"
+      ],
+      "answer": 3,
+      "explanation": "The deaths led to a call for stronger regulation of water craft such as jetskis.",
+      "evidence": "The deaths have prompted a call for greater regulation of water craft",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2027-01-01-idea",
+      "story_id": "idea",
+      "topic": "macro_markets",
+      "question": "The FTSE 100 goes up, yet the suggested pair trade still loses money. What could explain this?",
+      "options": [
+        "Both indices fall, with the Nasdaq falling much further",
+        "Both indices stay flat while dealing costs steadily shrink",
+        "Miners and banks lift London far above the Nasdaq",
+        "US tech shares rally well ahead of London"
+      ],
+      "answer": 3,
+      "explanation": "The trade is short the Nasdaq 100, so it loses if that index rises far more than the FTSE 100.",
+      "evidence": "A strong rebound in technology shares could send the Nasdaq 100 well ahead of the FTSE 100, causing a loss on the spread even if London rises.",
+      "tests": "why",
+      "concept": {
+        "id": "relative_value",
+        "label": "Relative-value spreads"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 6
+  },
+  "issues": []
+}

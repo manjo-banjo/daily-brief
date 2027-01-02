@@ -1,0 +1,346 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T12:38:08+00:00",
+  "edition": "daily",
+  "status": "full",
+  "read_minutes": 5,
+  "topics": [
+    {
+      "id": "insurance",
+      "label": "Insurance"
+    },
+    {
+      "id": "ai_markets",
+      "label": "AI and markets"
+    },
+    {
+      "id": "macro_markets",
+      "label": "Macro and markets"
+    },
+    {
+      "id": "geopolitics",
+      "label": "Geopolitics"
+    },
+    {
+      "id": "top_headlines",
+      "label": "Top headlines"
+    }
+  ],
+  "stories": [
+    {
+      "id": "sdda67903",
+      "topic": "insurance",
+      "subtopic": "corporate",
+      "title": "How new Employment Rights Act will hit Premier League from today",
+      "url": "https://www.cityam.com/how-new-employment-rights-act-will-hit-premier-league-from-today/",
+      "source": "City AM",
+      "published": "2027-01-01T13:00:00Z",
+      "headline_only": false,
+      "summary": "The Employment Rights Act 2025 reduces the service needed for unfair dismissal protection from 2 years to 6 months from 1 January 2027, changing how Premier League clubs can sack managers. Many more managers and coaches will be covered, and although performance is a fair reason for dismissal, clubs will also need to follow a fair, formal performance improvement process. League Manager Association figures show nine managers left in the 2025-2026 Premier League season, with an average tenure of approximately 10 months.",
+      "why_it_matters": "Managers generally have the same statutory rights as other employees, so the shorter qualifying period is a signal for any employer dismissing relatively new staff.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sdc6f60dd",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "source": "CNBC technology",
+      "published": "2027-01-02T05:01:01Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "sd35dfff3",
+      "topic": "ai_markets",
+      "subtopic": "market_development",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "source": "Hacker News",
+      "published": "2027-01-02T11:48:35Z",
+      "headline_only": true,
+      "summary": null,
+      "why_it_matters": null,
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s6c1d2190",
+      "topic": "macro_markets",
+      "subtopic": "central_banks",
+      "title": "All roads in 2027 lead to John Healey’s Spending Review",
+      "url": "https://www.cityam.com/all-roads-in-2027-lead-to-john-healeys-spending-review/",
+      "source": "City AM",
+      "published": "2027-01-02T05:00:00Z",
+      "headline_only": false,
+      "summary": "John Healey has confirmed that the government's Spending Review will take place in autumn 2027, despite business groups including the Confederation of British Industry urging the Chancellor to hold it in the first half of the year. The consensus of independent forecasts compiled by the Treasury puts 2027 GDP growth at about 1.3 per cent, while the Office for Budget Responsibility predicted just one per cent. Price growth could come near to five per cent year on year, and the Resolution Foundation has warned that households face a \"grisly\" real-terms pay cut.",
+      "why_it_matters": "Higher inflation could squeeze consumer spending and sharpen pay disputes, while a later review leaves defence, welfare and debt interest trade-offs unresolved for longer.",
+      "access_note": "UK retail investors can get exposure through conventional and index-linked gilts held directly, gilt and UK equity funds or ETFs, sterling FX, and futures, spread bets and CFDs.",
+      "concept": {
+        "id": "inflation",
+        "label": "Inflation"
+      }
+    },
+    {
+      "id": "s56f90c23",
+      "topic": "macro_markets",
+      "subtopic": "economy",
+      "title": "Trump: Iran war ‘not finished by a long shot’ – as economic fears mount",
+      "url": "https://www.cityam.com/trump-iran-war-not-finished-by-a-long-shot-as-economic-fears-mount/",
+      "source": "City AM",
+      "published": "2027-01-02T11:24:32Z",
+      "headline_only": false,
+      "summary": "The US and Israel launched strikes on Tehran and Mashhad, and President Donald Trump warned that military action against Iran was \"not finished by a long shot\". Iranian missiles or drones were launched against Israel, Saudi Arabia, Qatar, the UAE, Jordan, Kuwait and Oman, while Prime Minister Andy Burnham called for \"restraint on all sides\". Oil prices have climbed north of $90 a barrel, with warnings of a return to $100 amid the threat of renewed disruption to shipping in the Strait of Hormuz.",
+      "why_it_matters": "Dearer oil can feed into inflation, which matters for interest rate expectations, gilt prices and household budgets.",
+      "access_note": "UK retail investors can get exposure to oil through commodity ETFs or exchange-traded commodities, energy shares and funds, futures, options, spread bets and CFDs.",
+      "concept": {
+        "id": "commodities",
+        "label": "Commodities basics"
+      }
+    },
+    {
+      "id": "s56c28667",
+      "topic": "geopolitics",
+      "subtopic": "middle_east_energy",
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "url": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+      "source": "BBC World",
+      "published": "2027-01-02T11:15:04Z",
+      "headline_only": false,
+      "summary": "Fresh US and Israeli attacks on Iran have sparked a new wave of hostilities across the Gulf. Explosions have been heard in Dubai, Qatar, Bahrain and Saudi Arabia. Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "why_it_matters": "Hostilities reaching several Gulf states raise the risk to energy supplies, which could push up oil and gas prices and drive investors towards safe havens.",
+      "access_note": null,
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "s3d036100",
+      "topic": "geopolitics",
+      "subtopic": "us_china",
+      "title": "Taiwan's vice president visits Austria amid China tensions",
+      "url": "https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-top-1022-rdf",
+      "source": "DW",
+      "published": "2027-01-02T10:51:00Z",
+      "headline_only": false,
+      "summary": "Taiwan's Vice President Hsiao Bi-khim has visited Austria amid tensions with China. She described the trip as \"cultural diplomacy\" after returning to Taipei on Saturday. Beijing often reacts sharply to meetings between Taiwanese leaders and foreign officials.",
+      "why_it_matters": "Any sharp response from Beijing could add to China-Taiwan tension, a risk for chip supply chains and for Europe's relations with China.",
+      "access_note": null,
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "s2c704453",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "source": "Guardian world",
+      "published": "2027-01-02T09:01:35Z",
+      "headline_only": false,
+      "summary": "President Donald Trump has ordered a bombing raid on the Port of Havana and a new round of airstrikes on Iran in the same week. The raid is the first US military action against Cuba in 65 years, while the attacks on Iran involve both the US and Israel. The strikes follow heavy Republican defeats in congressional elections, and Democrats are due to take control of both chambers on Sunday.",
+      "why_it_matters": "Electoral defeat has not curbed Trump's readiness to use force, which points to a continuing risk of sudden geopolitical shocks.",
+      "access_note": null,
+      "concept": null
+    },
+    {
+      "id": "s6d8227d7",
+      "topic": "top_headlines",
+      "subtopic": null,
+      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "source": "Guardian world",
+      "published": "2027-01-02T02:24:40Z",
+      "headline_only": false,
+      "summary": "Donald Trump declared on Friday that he was renewing his war on Iran, as the US and Israel attacked the country. He made the announcement in a 572-word post on his Truth Social platform, with 56 words written entirely in capital letters. It came days after a US missile strike on Cuba and days before a Democratic-controlled Congress starts.",
+      "why_it_matters": "A renewed conflict with Iran adds a major source of uncertainty for energy and financial markets, just as Trump faces a Congress controlled by his opponents.",
+      "access_note": null,
+      "concept": null
+    }
+  ],
+  "market_idea": {
+    "id": "idea",
+    "topic": "macro_markets",
+    "title": "Inflation breakeven: index-linked against conventional gilts",
+    "based_on": "s6c1d2190",
+    "url": "https://www.cityam.com/all-roads-in-2027-lead-to-john-healeys-spending-review/",
+    "source": "City AM",
+    "what_the_trade_is": "This expresses the view that inflation will run higher than the gap between conventional and index-linked gilt yields implies. The story behind it is the warning that UK price growth could come near to five per cent.",
+    "how_it_is_expressed": "It is a relative-value spread: long an index-linked gilt and short a conventional gilt of similar maturity, sized so that a general move in yields largely cancels out. What remains is mainly exposure to the inflation rate priced by the market, known as the breakeven.",
+    "retail_access": "Both kinds of gilt can be held directly, but the short leg usually needs futures, CFDs or spread bets, which use margin and can lose more than the initial deposit. Capital gains on directly held gilts are exempt from UK capital gains tax for individuals, although interest is taxable, and losses on one leg may not offset gains on the other for tax.",
+    "what_makes_it_work": "Breakeven inflation has to rise, or realised inflation has to exceed the level priced at entry by enough to cover costs if held to maturity.",
+    "what_breaks_it": "Inflation expectations fall, for example if oil prices retreat or demand weakens, and index-linked gilts underperform conventional ones.",
+    "concept": {
+      "id": "relative_value",
+      "label": "Relative-value spreads"
+    },
+    "disclaimer": "An explanation of a trade in the news, not a recommendation."
+  },
+  "quiz": [
+    {
+      "id": "2027-01-02-sdda67903",
+      "story_id": "sdda67903",
+      "topic": "insurance",
+      "question": "After 1 January 2027, a Premier League club wants to sack a manager of about last season's average tenure for poor results. What does the new law require?",
+      "options": [
+        "It must pay out the remainder of his contract",
+        "It must wait until he has served two years",
+        "It must run a structured improvement procedure first",
+        "It must drop poor results as grounds for dismissal"
+      ],
+      "answer": 2,
+      "explanation": "A manager with about 10 months' service passes the new 6-month threshold, so the club must follow a fair, formal process even though performance is a valid reason.",
+      "evidence": "although performance is a fair reason for dismissal, clubs will also need to follow a fair, formal performance improvement process",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2027-01-02-s6c1d2190",
+      "story_id": "s6c1d2190",
+      "topic": "macro_markets",
+      "question": "The government has set the timing of its 2027 Spending Review. What follows from that choice?",
+      "options": [
+        "Defence funding gets settled well ahead of welfare spending",
+        "Business groups get the early certainty they had sought",
+        "Choices between competing budget pressures stay open for longer",
+        "Departmental budgets get fixed before pay disputes can build"
+      ],
+      "answer": 2,
+      "explanation": "Holding the review in autumn rather than the first half of the year delays decisions on how to balance defence, welfare and debt interest.",
+      "evidence": "a later review leaves defence, welfare and debt interest trade-offs unresolved for longer",
+      "tests": "why",
+      "concept": {
+        "id": "inflation",
+        "label": "Inflation"
+      }
+    },
+    {
+      "id": "2027-01-02-s56f90c23",
+      "story_id": "s56f90c23",
+      "topic": "macro_markets",
+      "question": "By what route could the conflict with Iran most directly move UK gilt prices, as the story sets it out?",
+      "options": [
+        "Costlier crude stokes price rises, shifting the rate outlook",
+        "Higher defence spending swells borrowing, increasing government debt supply",
+        "Weaker Gulf trade slows growth, bringing rate cuts closer",
+        "Safe-haven buying lifts demand, pushing state borrowing costs down"
+      ],
+      "answer": 0,
+      "explanation": "Higher oil prices can raise inflation, which changes expectations for interest rates and so affects gilts.",
+      "evidence": "Dearer oil can feed into inflation, which matters for interest rate expectations, gilt prices and household budgets.",
+      "tests": "why",
+      "concept": {
+        "id": "commodities",
+        "label": "Commodities basics"
+      }
+    },
+    {
+      "id": "2027-01-02-s56c28667",
+      "story_id": "s56c28667",
+      "topic": "geopolitics",
+      "question": "As the fresh attacks on Iran unfolded, which group of countries said they were responding to missile threats?",
+      "options": [
+        "Jordan, Kuwait and Saudi Arabia",
+        "Qatar, Bahrain and Saudi Arabia",
+        "Israel, Jordan and Kuwait",
+        "Israel, Qatar and Bahrain"
+      ],
+      "answer": 2,
+      "explanation": "Israel, Jordan and Kuwait reported responding to missile threats, while explosions were heard in places including Qatar, Bahrain and Saudi Arabia.",
+      "evidence": "Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "tests": "fact",
+      "concept": {
+        "id": "geopolitics_and_markets",
+        "label": "How geopolitics reaches markets (energy, risk premia, safe havens)"
+      }
+    },
+    {
+      "id": "2027-01-02-s3d036100",
+      "story_id": "s3d036100",
+      "topic": "geopolitics",
+      "question": "How could the Taiwanese vice president's trip to Austria end up affecting companies that buy semiconductors?",
+      "options": [
+        "An angry Beijing reaction raises strains that threaten supply",
+        "Austria answers Chinese pressure by curbing chipmaking equipment exports",
+        "Taipei shifts semiconductor investment towards Europe through new agreements",
+        "Europe sides with Beijing by limiting imports from Taiwan"
+      ],
+      "answer": 0,
+      "explanation": "The risk runs through China's reaction, which could worsen tension with Taiwan and so endanger chip supply chains.",
+      "evidence": "Any sharp response from Beijing could add to China-Taiwan tension, a risk for chip supply chains and for Europe's relations with China.",
+      "tests": "why",
+      "concept": {
+        "id": "flashpoints",
+        "label": "Key flashpoints"
+      }
+    },
+    {
+      "id": "2027-01-02-s2c704453",
+      "story_id": "s2c704453",
+      "topic": "top_headlines",
+      "question": "Taken together, what do the congressional election results and the strikes on Cuba and Iran suggest for investors?",
+      "options": [
+        "Republican gains have given him a mandate for further strikes",
+        "Losing Congress has forced him to scale back military action",
+        "Incoming Democrats are pushing him to take action abroad",
+        "Losing at the polls has not made him more cautious"
+      ],
+      "answer": 3,
+      "explanation": "He ordered strikes despite heavy Republican defeats, so the risk of sudden shocks remains.",
+      "evidence": "Electoral defeat has not curbed Trump's readiness to use force, which points to a continuing risk of sudden geopolitical shocks.",
+      "tests": "why",
+      "concept": null
+    },
+    {
+      "id": "2027-01-02-s6d8227d7",
+      "story_id": "s6d8227d7",
+      "topic": "top_headlines",
+      "question": "Where did Trump's declaration that he was renewing war on Iran fall in the sequence of events?",
+      "options": [
+        "After both the Cuba strike and new Congress",
+        "Before the Cuba strike, after the new Congress",
+        "Before both the Cuba strike and new Congress",
+        "After the Cuba strike, before the new Congress"
+      ],
+      "answer": 3,
+      "explanation": "The declaration followed the strike on Cuba and preceded the start of the Democratic-controlled Congress.",
+      "evidence": "It came days after a US missile strike on Cuba and days before a Democratic-controlled Congress starts.",
+      "tests": "fact",
+      "concept": null
+    },
+    {
+      "id": "2027-01-02-idea",
+      "story_id": "idea",
+      "topic": "macro_markets",
+      "question": "Suppose you hold the inflation breakeven trade and oil prices then slide, dragging down inflation expectations. What is the likely result?",
+      "options": [
+        "It loses, as the linker lags the conventional gilt",
+        "It gains, as the linker outpaces the conventional gilt",
+        "It gains, as both gilts rally on cheaper oil",
+        "It breaks even, as the two legs fully offset"
+      ],
+      "answer": 0,
+      "explanation": "The trade is long the index-linked gilt and short the conventional one, so it loses when the index-linked gilt underperforms.",
+      "evidence": "Inflation expectations fall, for example if oil prices retreat or demand weakens, and index-linked gilts underperform conventional ones.",
+      "tests": "why",
+      "concept": {
+        "id": "relative_value",
+        "label": "Relative-value spreads"
+      }
+    }
+  ],
+  "llm": {
+    "provider": "claude_code",
+    "model": "default",
+    "calls": 5
+  },
+  "issues": []
+}
